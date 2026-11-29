@@ -1,42 +1,14 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "corriges": 0,
- "a_verifier": [
-  {
-   "fichier": "ig-eddisco/2026-11-26-for-our-next-live-experiment-session-we-welcome-a-tunisian-a.md",
-   "source": "ig-eddisco",
-   "titre": "For our next Live Experiment session, we welcome , a Tunisian artist and multi-instrumenta",
-   "date": "2026-11-26",
-   "lien": "https://www.instagram.com/p/DgIBDcKDWLi/",
-   "problemes": [
-    "titre trop long (début d'une légende ?)"
-   ]
-  },
-  {
-   "fichier": "ig-nf-event/2026-11-28-walid-salhi-debarque-au-jetset-pour-une-soiree-pleine-de-ryt.md",
-   "source": "ig-nf-event",
-   "titre": "Walid Salhi débarque au Jetset pour une soirée pleine de rythme et de folie. Une ambiance",
-   "date": "2026-11-28",
-   "lien": "https://www.instagram.com/p/Df45cUTNNnw/",
-   "problemes": [
-    "titre trop long (début d'une légende ?)"
-   ]
-  }
- ],
+ "a_verifier": [],
  "granularite": {
   "sources": {
    "ig-eddisco": {
-    "n": 3,
+    "n": 2,
     "precis": 2,
-    "pourcent": 67,
-    "defauts": [
-     {
-      "code": "lieu_vague",
-      "texte": "lieu à préciser",
-      "n": 1,
-      "exemple": "For our next Live Experiment session, we welcome , a Tunisian artist a"
-     }
-    ],
+    "pourcent": 100,
+    "defauts": [],
     "manques": []
    },
    "ig-habibi-downtown": {
@@ -45,46 +17,6 @@
     "pourcent": 100,
     "defauts": [],
     "manques": []
-   },
-   "ig-hamdi-ryder": {
-    "n": 1,
-    "precis": 1,
-    "pourcent": 100,
-    "defauts": [],
-    "manques": []
-   },
-   "ig-nf-event": {
-    "n": 1,
-    "precis": 1,
-    "pourcent": 100,
-    "defauts": [],
-    "manques": [
-     {
-      "code": "sans_heure",
-      "texte": "heure",
-      "n": 1
-     }
-    ]
-   },
-   "ig-tn-techno-community": {
-    "n": 1,
-    "precis": 0,
-    "pourcent": 0,
-    "defauts": [
-     {
-      "code": "lieu_vague",
-      "texte": "lieu à préciser",
-      "n": 1,
-      "exemple": "You’ve been waiting for it. We’re back !"
-     }
-    ],
-    "manques": [
-     {
-      "code": "sans_heure",
-      "texte": "heure",
-      "n": 1
-     }
-    ]
    },
    "recurrentes": {
     "n": 2,
@@ -107,9 +39,9 @@
     ]
    },
    "resident-advisor": {
-    "n": 2,
-    "precis": 1,
-    "pourcent": 50,
+    "n": 1,
+    "precis": 0,
+    "pourcent": 0,
     "defauts": [
      {
       "code": "lieu_vague",
@@ -120,22 +52,9 @@
     ],
     "manques": []
    },
-   "teskerti": {
+   "tunis-events": {
     "n": 1,
     "precis": 1,
-    "pourcent": 100,
-    "defauts": [],
-    "manques": [
-     {
-      "code": "sans_image",
-      "texte": "image",
-      "n": 1
-     }
-    ]
-   },
-   "tunis-events": {
-    "n": 2,
-    "precis": 2,
     "pourcent": 100,
     "defauts": [],
     "manques": []
@@ -163,9 +82,9 @@
     ]
    },
    "resident_advisor": {
-    "n": 2,
-    "precis": 1,
-    "pourcent": 50,
+    "n": 1,
+    "precis": 0,
+    "pourcent": 0,
     "defauts": [
      {
       "code": "lieu_vague",
@@ -177,44 +96,18 @@
     "manques": []
    },
    "instagram": {
-    "n": 7,
-    "precis": 5,
-    "pourcent": 71,
-    "defauts": [
-     {
-      "code": "lieu_vague",
-      "texte": "lieu à préciser",
-      "n": 2,
-      "exemple": "For our next Live Experiment session, we welcome , a Tunisian artist a"
-     }
-    ],
-    "manques": [
-     {
-      "code": "sans_heure",
-      "texte": "heure",
-      "n": 2
-     }
-    ]
-   },
-   "tunis_events": {
-    "n": 2,
-    "precis": 2,
+    "n": 3,
+    "precis": 3,
     "pourcent": 100,
     "defauts": [],
     "manques": []
    },
-   "teskerti": {
+   "tunis_events": {
     "n": 1,
     "precis": 1,
     "pourcent": 100,
     "defauts": [],
-    "manques": [
-     {
-      "code": "sans_image",
-      "texte": "image",
-      "n": 1
-     }
-    ]
+    "manques": []
    }
   }
  }

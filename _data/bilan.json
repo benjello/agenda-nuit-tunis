@@ -144,40 +144,39 @@
  },
  {
   "semaine": "2026-S48",
-  "date": "2026-11-28",
-  "a_venir": 12,
-  "sept_jours": 10,
+  "date": "2026-11-29",
+  "a_venir": 7,
+  "sept_jours": 5,
   "sources_actives": 12,
-  "sources_avec_evenements": 8,
+  "sources_avec_evenements": 5,
   "sources_muettes": [
    "ig-fabrika",
    "ig-hamdi-ryder",
    "ig-jaou-tunis",
-   "ig-rock-n-rolla"
+   "ig-nf-event",
+   "ig-rock-n-rolla",
+   "ig-tn-techno-community",
+   "teskerti"
   ],
   "par_ville": {
-   "tunis": 10
+   "tunis": 5
   },
   "par_categorie": {
-   "concert": 4,
-   "club": 3,
-   "festival": 2,
-   "cabaret": 1
+   "concert": 3,
+   "club": 1,
+   "festival": 1
   },
   "par_genre": {
-   "agenda": 6,
-   "collectif": 3,
+   "agenda": 3,
+   "collectif": 1,
    "lieu": 1
   },
   "par_source": {
-   "resident-advisor": 2,
-   "tunis-events": 2,
    "ig-eddisco": 1,
    "ig-habibi-downtown": 1,
-   "ig-nf-event": 1,
-   "ig-tn-techno-community": 1,
    "recurrentes": 1,
-   "teskerti": 1
+   "resident-advisor": 1,
+   "tunis-events": 1
   }
  }
 ]
