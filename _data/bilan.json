@@ -178,5 +178,40 @@
    "resident-advisor": 1,
    "tunis-events": 1
   }
+ },
+ {
+  "semaine": "2026-S49",
+  "date": "2026-11-30",
+  "a_venir": 5,
+  "sept_jours": 3,
+  "sources_actives": 12,
+  "sources_avec_evenements": 3,
+  "sources_muettes": [
+   "ig-fabrika",
+   "ig-habibi-downtown",
+   "ig-hamdi-ryder",
+   "ig-jaou-tunis",
+   "ig-nf-event",
+   "ig-rock-n-rolla",
+   "ig-tn-techno-community",
+   "teskerti",
+   "tunis-events"
+  ],
+  "par_ville": {
+   "tunis": 3
+  },
+  "par_categorie": {
+   "concert": 2,
+   "festival": 1
+  },
+  "par_genre": {
+   "agenda": 2,
+   "collectif": 1
+  },
+  "par_source": {
+   "ig-eddisco": 1,
+   "recurrentes": 1,
+   "resident-advisor": 1
+  }
  }
 ]
