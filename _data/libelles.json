@@ -269,6 +269,11 @@
   "ar": "نادي كاليبسو هاممت",
   "en": "Calypso Club Hammamet"
  },
+ "Calypso Club Hammamet (Instagram)": {
+  "de": "fr",
+  "ar": "نادي كاليبسو حميمت (Instagram)",
+  "en": "Calypso Club Hammamet (Instagram)"
+ },
  "Captain's bar": {
   "de": "fr",
   "ar": "حانة الكابتن",
@@ -438,6 +443,11 @@
   "de": "fr",
   "ar": "الرمز",
   "en": "Discotheque"
+ },
+ "Downtown Vibes (Instagram)": {
+  "de": "fr",
+  "ar": "فيبيز وسط المدينة (Instagram)",
+  "en": "Downtown Vibes (Instagram)"
  },
  "Délégations régionales de la culture": {
   "de": "fr",
@@ -673,6 +683,11 @@
   "de": "fr",
   "ar": "عصير الفواكه الطازجة",
   "en": "Fresh fruit juices Nabeul"
+ },
+ "Kadhem (Instagram)": {
+  "de": "fr",
+  "ar": "كادهيم (Instagram)",
+  "en": "Kadhem (Instagram)"
  },
  "Kairouan": {
   "de": "fr",
@@ -1054,6 +1069,11 @@
   "ar": "نادي أوزيريس ديربا",
   "en": "Osiris Club Djerba"
  },
+ "Osiris Club Djerba (Instagram)": {
+  "de": "fr",
+  "ar": "نادي أوزيريس ديربا (Instagram)",
+  "en": "Osiris Club Djerba (Instagram)"
+ },
  "Pachuca Beach Hammamet": {
   "de": "fr",
   "ar": "بيتشوكا بيتش هاممت",
@@ -1324,6 +1344,11 @@
   "ar": "الوقوف والكوميديا في المساء",
   "en": "Stand-up and comedy in the evening"
  },
+ "Steppers Sound System": {
+  "de": "fr",
+  "ar": "النظام الصوتي",
+  "en": "Steppers Sound System"
+ },
  "Sud (Djerba, Gabès, Tozeur…)": {
   "de": "fr",
   "ar": "جنوب (ديربا، غابس، توزور)",
@@ -1358,6 +1383,11 @@
   "de": "fr",
   "ar": "حانة تاو سوشي",
   "en": "Tao Sushi bar"
+ },
+ "Techno Tunisia (Instagram)": {
+  "de": "fr",
+  "ar": "Techno Tunisia (Instagram)",
+  "en": "Techno Tunisia (Instagram)"
  },
  "Teskerti": {
   "de": "fr",
@@ -1423,6 +1453,11 @@
   "de": "fr",
   "ar": "ثلاثمائة وستون",
   "en": "Three hundred and sixty"
+ },
+ "Tunisia Comedy Festival (Instagram)": {
+  "de": "en",
+  "fr": "Festival de la comédie tunisienne (Instagram)",
+  "ar": "مهرجان كوميدي تونس (Instagram)"
  },
  "Tunisian Techno Community (Instagram)": {
   "de": "fr",
@@ -1648,6 +1683,16 @@
   "de": "fr",
   "ar": "رطبة",
   "en": "wet flamingo"
+ },
+ "Échos Électrik (Instagram)": {
+  "de": "fr",
+  "ar": "Echos Electrok (Instagram)",
+  "en": "Echos Electrok (Instagram)"
+ },
+ "Événements Facebook (recherche « soirées »)": {
+  "de": "fr",
+  "ar": "أحداث فيسبوك (البحث عن مغامرات)",
+  "en": "Facebook events (search \"Events\")"
  },
  "ساحة فرحات حشاد, سوسة": {
   "de": "ar",

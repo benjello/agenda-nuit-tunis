@@ -12,8 +12,8 @@
   "fb-recherche-soirees": {
     "attente": null,
     "dernier_non_vide": "2026-11-08T11:49:35",
-    "dernier_passage": "2026-11-23T16:03:04",
-    "dernier_succes": "2026-11-23T16:03:04",
+    "dernier_passage": "2026-12-01T20:03:36",
+    "dernier_succes": "2026-12-01T20:03:36",
     "erreur": null,
     "nb": 0,
     "ok": true,
@@ -138,8 +138,8 @@
   },
   "ig-techno-tunisia": {
     "attente": null,
-    "dernier_passage": "2026-11-23T16:03:04",
-    "dernier_succes": "2026-11-23T16:03:04",
+    "dernier_passage": "2026-12-01T20:03:36",
+    "dernier_succes": "2026-12-01T20:03:36",
     "erreur": null,
     "nb": 0,
     "ok": true,
