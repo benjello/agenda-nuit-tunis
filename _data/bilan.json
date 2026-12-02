@@ -182,10 +182,10 @@
  {
   "semaine": "2026-S49",
   "date": "2026-12-01",
-  "a_venir": 5,
-  "sept_jours": 3,
+  "a_venir": 4,
+  "sept_jours": 2,
   "sources_actives": 21,
-  "sources_avec_evenements": 3,
+  "sources_avec_evenements": 2,
   "sources_muettes": [
    "fb-61595612945174",
    "fb-recherche-soirees",
@@ -203,24 +203,23 @@
    "ig-techno-tunisia",
    "ig-tn-techno-community",
    "ig-tunisia-comedy-festival",
+   "resident-advisor",
    "teskerti",
    "tunis-events"
   ],
   "par_ville": {
-   "tunis": 3
+   "tunis": 2
   },
   "par_categorie": {
-   "concert": 2,
-   "festival": 1
+   "concert": 2
   },
   "par_genre": {
-   "agenda": 2,
-   "collectif": 1
+   "collectif": 1,
+   "agenda": 1
   },
   "par_source": {
    "ig-eddisco": 1,
-   "recurrentes": 1,
-   "resident-advisor": 1
+   "recurrentes": 1
   }
  }
 ]

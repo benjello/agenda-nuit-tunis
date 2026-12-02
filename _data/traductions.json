@@ -1,9 +1,5 @@
 {
  "titres": {
-  "Nōmad Man Festival 2026": {
-   "fr": "Nōmad Man Festival 2026",
-   "ar": "Nmad Man Festival 2026"
-  },
   "Opening Act: kicks off Tunis Is a Frequency with a live modular set!": {
    "fr": "Acte d'ouverture : commence Tunis est une fréquence avec un ensemble modulaire en direct !",
    "ar": "القانون الافتتاحي: إن الركلات قبالة تونس هي تواتر مع مجموعة نموذجية حية!"
@@ -42,11 +38,6 @@
    "cle": "58a3b23bf707",
    "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
    "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
-  },
-  "_events/auto/resident-advisor/2026-11-27-nomad-man-festival-2026.md": {
-   "cle": "074fdd79fce1",
-   "fr": "Linéaire : Emine (2), Harrison Guyett, Kian OK, Omar Fayyad, Pan-J, Picasso\nPas de précipitation, pas de signal, juste être pleinement présent dans les dunes avec de bonnes personnes.\nNous avons réuni quatre jours d'écoute profonde, de matinées lentes, de pratiques somatiques et de lumière du désert, en gardant les choses simples et intentionnelles.\nFait par des amis, pour des amis.\nNé d'un amour partagé pour le Sahara, Nōmad Man est une retraite intime et sélective où les âmes se rencontrent et se connectent sans aucune distraction extérieure.",
-   "ar": "Line-up : Emine (2), harrison manett, Kian OK, Omar Fayyad, Pan-J, Picasso\nلا داعي للعجلة، لا اشارة، مجرد وجود كامل في الكثبان مع الناس الطيبين.\nلقد جمعنا أربعة أيام من الإستماع العميق، وبطء الصباح، والممارسات الصوفية، وضوء الصحراء، وبقينا الأمور بسيطة ومتعمدة.\nمصنوعة من قبل الأصدقاء، للأصدقاء.\nوُلد من حب مشترك للصحراء، إنّ (ناماد مان) هو معتكفٌ عنيف وانتقائي حيث تلتقي الأرواح وتتواصل بدون أيّ إلهاء خارجي."
   }
  }
 }
