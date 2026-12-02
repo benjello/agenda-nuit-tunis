@@ -181,9 +181,9 @@
  },
  {
   "semaine": "2026-S49",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "a_venir": 4,
-  "sept_jours": 2,
+  "sept_jours": 3,
   "sources_actives": 21,
   "sources_avec_evenements": 2,
   "sources_muettes": [
@@ -208,18 +208,18 @@
    "tunis-events"
   ],
   "par_ville": {
-   "tunis": 2
+   "tunis": 3
   },
   "par_categorie": {
-   "concert": 2
+   "concert": 3
   },
   "par_genre": {
-   "collectif": 1,
-   "agenda": 1
+   "agenda": 2,
+   "collectif": 1
   },
   "par_source": {
-   "ig-eddisco": 1,
-   "recurrentes": 1
+   "recurrentes": 2,
+   "ig-eddisco": 1
   }
  }
 ]
