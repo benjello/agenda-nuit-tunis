@@ -10,8 +10,8 @@ source: "ig-rock-n-rolla"
 source_name: "Rock'n'Rolla La Goulette (Instagram)"
 image: "assets/programmes/ig-rock-n-rolla/2d25417ebc6a.jpg"
 ajoute: "2026-12-03"
-auto: true
 reservation: "+216 28 306 587"
+auto: true
 ---
 
 Ce jeudi, ZANZANA rendent hommage à Muse & à Pink Floyd 🔥
