@@ -74,6 +74,11 @@
   "ar": "جداول الأعمال والتذاكر",
   "en": "Agendas and ticketing"
  },
+ "Ariana": {
+  "de": "fr",
+  "ar": "Ariana",
+  "en": "Ariana"
+ },
  "Autre soirée": {
   "de": "fr",
   "ar": "مساء آخر",
@@ -108,6 +113,11 @@
   "de": "fr",
   "ar": "(أكسل دي) Bodega",
   "en": "Axel D. Bodega"
+ },
+ "AÏNA": {
+  "de": "fr",
+  "ar": "AINA",
+  "en": "AINA"
  },
  "BORA BORA Disco": {
   "de": "fr",
@@ -309,6 +319,11 @@
   "ar": "نادي الدائرة",
   "en": "Circle Club"
  },
+ "Cette semaine, Habibi Downtown change de fréquence et navigue entre les styles, les influe": {
+  "de": "fr",
+  "ar": "هذا الإسبوعِ، حابي وسط المدينة يَتغيّرُ الترددَ والملاحةَ بين النمطِ، يَأْثرُ عليهم",
+  "en": "This week, Habibi Downtown changes frequency and navigates between styles, influences them"
+ },
  "Chez Soi": {
   "de": "fr",
   "ar": "في \"سلف\"",
@@ -323,6 +338,11 @@
   "de": "fr",
   "ar": "عند (زاك)",
   "en": "At Zak's"
+ },
+ "ChichBich Au Sous-Sol 5 Décembre": {
+  "de": "fr",
+  "ar": "شيش بيخ آو سوس - سول 5 كانون الأول/ديسمبر",
+  "en": "ChichBich Au Sous-Sol 5 December"
  },
  "China Town Resto": {
   "de": "fr",
@@ -584,6 +604,11 @@
   "ar": "Galleries",
   "en": "Galleries"
  },
+ "Gammarth": {
+  "de": "fr",
+  "ar": "Gammarth",
+  "en": "Gammarth"
+ },
  "Goa Private Beach": {
   "de": "fr",
   "ar": "Goa Private Beach",
@@ -624,10 +649,25 @@
   "ar": "Habi Downtown, Instagram",
   "en": "Habibi Downtown, Instagram"
  },
+ "Habibi Downtown (av. de Paris": {
+  "de": "fr",
+  "ar": "(هابي داون تاون) of Paris",
+  "en": "Habibi Downtown (av. of Paris"
+ },
+ "Habibi Downtown (av. de Paris, Tunis)": {
+  "de": "fr",
+  "ar": "(هابي داون تاون) باريس، تونس",
+  "en": "Habibi Downtown (av. Paris, Tunis)"
+ },
  "Hamdi RydEr (Instagram)": {
   "de": "fr",
   "ar": "حمدي ريدير (Instagram)",
   "en": "Hamdi RydEr (Instagram)"
+ },
+ "Hamdi Ryder lands in Bangkok for one night only": {
+  "de": "en",
+  "fr": "Hamdi Ryder atterrit à Bangkok pour une seule nuit",
+  "ar": "أرض هامدي رايدر في بانكوك لليلة واحدة فقط"
  },
  "Havana Club": {
   "de": "fr",
@@ -773,6 +813,11 @@
   "de": "fr",
   "ar": "The Farfalle Suite",
   "en": "The Farfalle Suite"
+ },
+ "La Verrière (Le sous-sol)- Café Resto": {
+  "de": "fr",
+  "ar": "La Verrière (The basement) - Café Resto",
+  "en": "La Verrière (The basement) - Café Resto"
  },
  "La Villa Beach": {
   "de": "fr",
@@ -928,6 +973,11 @@
   "de": "fr",
   "ar": "الموقع",
   "en": "Location"
+ },
+ "Lieu à préciser": {
+  "de": "fr",
+  "ar": "المكان المحدد",
+  "en": "Place to be specified"
  },
  "Lieux": {
   "de": "fr",
@@ -1118,11 +1168,6 @@
   "de": "fr",
   "ar": "قناديل رمضان",
   "en": "Qanadil Ramadan"
- },
- "RAÏ IS NOT DEAD CHEB REZGUI EDITION": {
-  "de": "fr",
-  "ar": "(راي) ليس (تشابي)",
-  "en": "RAI IS NOT DEAD CHEB REZGUI EDITION"
  },
  "Ramadan du Beït ech-chaâr": {
   "de": "fr",
@@ -1424,6 +1469,11 @@
   "ar": "مطاعم تورزيانا - مقهى",
   "en": "Tozeriana Restaurant - café"
  },
+ "Tri-City pres. HearThug": {
+  "de": "fr",
+  "ar": "(تري سيتي) قريب. Hearthug",
+  "en": "Tri-City near. HearThug"
+ },
  "Trois Cent Soixante": {
   "de": "fr",
   "ar": "ثلاثمائة وستون",
@@ -1464,6 +1514,11 @@
   "fr": "Unidos Club par El Pacha",
   "ar": "نادي (إل باشا)"
  },
+ "V532+42X, Ariana, Ariana": {
+  "de": "fr",
+  "ar": "V532+42X, Ariana, Ariana",
+  "en": "V532+42X, Ariana, Ariana"
+ },
  "Vape - Store": {
   "de": "fr",
   "ar": "Vape - Store",
@@ -1473,6 +1528,11 @@
   "de": "fr",
   "ar": "Via Mercato",
   "en": "Via Mercato"
+ },
+ "W7CQ+4W5, Gammarth, Gammarth": {
+  "de": "fr",
+  "ar": "W7CQ+4W5, Gammarth, Gammarth",
+  "en": "W7CQ+4W5, Gammarth, Gammarth"
  },
  "Yasmine Hammamet Bar": {
   "de": "fr",
@@ -1488,6 +1548,11 @@
   "de": "fr",
   "ar": "يوكا تونس",
   "en": "Yüka Tunis"
+ },
+ "ZANZANA rendent hommage à Muse & à Pink Floyd": {
+  "de": "fr",
+  "ar": "ZANZANA pays commend to Muse &quot; Pink Floyd",
+  "en": "ZANZANA pays tribute to Muse & Pink Floyd"
  },
  "burgers, chicken, fish, Italian, italian pizza, kebab, Mediterranean": {
   "de": "fr",
@@ -1553,11 +1618,6 @@
   "de": "fr",
   "ar": "البنزين، الفرنسية",
   "en": "gastronomic, French"
- },
- "habibidowntown_ Tunis": {
-  "de": "fr",
-  "ar": "habibidowntown_ Tunis",
-  "en": "habibidowntown_ Tunis"
  },
  "japonaise, sushis": {
   "de": "fr",

@@ -1,16 +1,32 @@
 {
  "titres": {
+  "Cette semaine, Habibi Downtown change de fréquence et navigue entre les styles, les influe": {
+   "ar": "هذا الإسبوعِ، حابي وسط المدينة يَتغيّرُ الترددَ والملاحةَ بين النمطِ، يَأْثرُ عليهم",
+   "en": "This week, Habibi Downtown changes frequency and navigates between styles, influences them"
+  },
+  "ChichBich Au Sous-Sol 5 Décembre": {
+   "ar": "شيش بيخ آو سوس - سول 5 كانون الأول/ديسمبر",
+   "en": "ChichBich Au Sous-Sol 5 December"
+  },
+  "Hamdi Ryder lands in Bangkok for one night only": {
+   "fr": "Hamdi Ryder atterrit à Bangkok pour une seule nuit",
+   "ar": "أرض هامدي رايدر في بانكوك لليلة واحدة فقط"
+  },
   "Opening Act: kicks off Tunis Is a Frequency with a live modular set!": {
    "fr": "Acte d'ouverture : commence Tunis est une fréquence avec un ensemble modulaire en direct !",
    "ar": "القانون الافتتاحي: إن الركلات قبالة تونس هي تواتر مع مجموعة نموذجية حية!"
   },
-  "RAÏ IS NOT DEAD CHEB REZGUI EDITION": {
-   "ar": "(راي) ليس (تشابي)",
-   "en": "RAI IS NOT DEAD CHEB REZGUI EDITION"
-  },
   "Rywa Live Band": {
    "fr": "Rywa Bande en direct",
    "ar": "Rywa Live Band"
+  },
+  "Tri-City pres. HearThug": {
+   "ar": "(تري سيتي) قريب. Hearthug",
+   "en": "Tri-City near. HearThug"
+  },
+  "ZANZANA rendent hommage à Muse & à Pink Floyd": {
+   "ar": "ZANZANA pays commend to Muse &quot; Pink Floyd",
+   "en": "ZANZANA pays tribute to Muse & Pink Floyd"
   }
  },
  "notices": {
@@ -24,20 +40,45 @@
    "fr": "L'acte d'ouverture : @blitz.40s lance Tunis est une fréquence avec un ensemble modulaire en direct !\nCurated by @eddisco_records - Hôted by @lecurie.tn\nLiens de billets dans la bio\nSamedi 5 décembre 2026\nUn billet.\nUne nuit.\nCinq lieux.\nUne fréquence.\n* *\nLafayette Tunis\nTunis est une fréquence !\nUn festival multi-places par Tunis Nouveau Club.\n\\#TunisIsAFrequency #TnNvClb #Tunis #ElectronicMusic #TunisianScene",
    "ar": "القانون الافتتاحي: @blitz.40s يركل من تونس هو تواتر مع مجموعة نموذجية حية!\nمن إعداد @eddisco_records - Hosted by @lecurie.tn\n<unk> Tickets link in the bio <unk>\nالسبت 5 ديسمبر 2026\nتذكرة واحدة\nليلة واحدة\nخمسة أماكن\nتردد واحد\n?\n<unk> Lafayette Tunis\n\"تونس\" هي التردد!\nA Festival multi-venues by Tunis Nouveau Club.\n#TunisIsAFrequency #TnvClb #Tunis #ElectronicMusic #TunisianScene"
   },
-  "_events/auto/ig-habibi-downtown/2026-11-29-rai-is-not-dead-cheb-rezgui-edition.md": {
-   "cle": "540a5888279f",
-   "fr": "L'ÉDITION DE LA CHEB REZGUI\nDe Casablanca au cœur des amoureux de Raï, Cheb Rezgui a marqué une génération.\nLa voix derrière Ana Al Ghaltan, un catalogue de succès intemporels, d'émotions brutes et de mélodies qui continuent de vivre.\nCe dimanche, nous revisitons son héritage à travers des classiques, des joyaux cachés et des découvertes.\n- Oui, oui.\n29 novembre à partir de 17h\nLa ville de Tunis, c'est la ville.\nEntrée libre\nCouvert par @alymrabet\nRaï hier, aujourd'hui et demain.\nRaï n'est pas mort !\nC'est vrai.",
-   "ar": "<unk> RA ليست ديدة - ChEB REZGUI EDITION <unk>\nمن الدار البيضاء إلى قلوب عشاق راي، ترك تشيب رزغي علامته على جيل.\nالصوت الذي خلف (آنا الغالتان) فهرس من الضربات التي لا تتوقّف، العواطف الخام والمليارات التي ما زالت تعيش\nهذا الأحد، نعيد النظر في إرثه من خلال الكلاسيكيات، المجوهرات الخفية والاكتشافات.\n?\n<unk> November 29 <unk> from 5 PM\n<unk> @habibidowntown_ Tunis\n<unk> Free entry\n<unk> Curated by @alymrabet\nراي أمس، اليوم وغدا.\n(راي) ليس ميتاً!\n?"
+  "_events/auto/ig-habibi-downtown/2026-12-30-cette-semaine-habibi-downtown-change-de-frequence-et-navigue.md": {
+   "cle": "7f209c3a71c0",
+   "ar": "هذا الأسبوع، يغيّر (حبيبي) في وسط المدينة الترددات والملاحة بين الأساليب والنفوذ والاكتشافات.\nالمادتان\nمن الراب الفرنسي إلى إختيارات الجاز من جلسات حية إلى منزل (غروفس) و (أفرو) إلى أصوات الغجر بين (راجستان) و (أندلسيا)\nأسبوع جديد من الموسيقى والاجتماعات على السطح\nتعال، تَدْخلُ ويَتمتّعُ بالجولةِ.\nمفتوح من 4PM - دخول مجاني\nالموسيقى من 8 إم بي إلى 01: 30 صباحاً",
+   "en": "This week, Habibi Downtown changes frequency and navigates between styles, influences and discoveries.\n的\nFrom French rap to jazz selections, from live sessions to grooves house and Afro, to gypsy sounds between Rajasthan and Andalusia...\na new week of music and meetings on the rooftop.\nCome by, tune in and enjoy the ride.\nOpen from 4PM – Free entry\nMusic from 8PM to 00:30AM."
   },
-  "_events/auto/recurrentes/2026-12-02-rywa-live-band.md": {
-   "cle": "58a3b23bf707",
-   "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
-   "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
+  "_events/auto/ig-hamdi-ryder/2026-12-03-hamdi-ryder-lands-in-bangkok-for-one-night-only.md": {
+   "cle": "4f5bd4100d94",
+   "fr": "Hamdi Ryder atterrit à Bangkok pour une seule nuit.\nPionnier de la scène électronique tunisienne, il est le fondateur de Downtown Vibes et le cofondateur d'Eddisco Records.\nUne décennie de musique house selon ses propres termes, des clubs européens aux plus grands festivals de la MENA.\nCe jeudi au Bar Temp.\n9h–3h\n- 300 - 500\nPied égal sur le plancher l",
+   "ar": "(هاندي رايدر) تهبط في (بانكوك) لليلة واحدة فقط\nرائد في مسرح (تونس) الإلكتروني، إنه مؤسس (فيبيز) في وسط المدينة، وشريك في إدارة سجلات (إديسكو).\nعقد من الموسيقى المنزلية بشروطه الخاصة، من نوادي أوروبية إلى أكبر مهرجانات وزارة الدفاع الوطني.\nهذا الخميس في (بار تيمب)\n9PM-3AM\n<unk>300-500\nقدم متساوٍ على سطح الأرض"
+  },
+  "_events/auto/ig-rock-n-rolla/2026-12-03-zanzana-rendent-hommage-a-muse-a-pink-floyd.md": {
+   "cle": "8f6a6a18eef6",
+   "ar": "هذا الخميس، تشيد زانانا بموسى بينك فلويد\nساعة سعيدة للجعة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
+   "en": "This Thursday, ZANZANA pays tribute to Muse & Pink Floyd\nHappy Hour for beers until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
   },
   "_events/auto/recurrentes/2026-12-09-rywa-live-band.md": {
    "cle": "58a3b23bf707",
    "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
    "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
+  },
+  "_events/auto/recurrentes/2026-12-16-rywa-live-band.md": {
+   "cle": "58a3b23bf707",
+   "ar": "الفرقة الحية كل يوم الأربعاء في رولا، ساعة سعيدة على البيرة حتى الساعة التاسعة مساء. التحفظ الموصى به",
+   "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
+  },
+  "_events/auto/tunis-events/2026-12-05-chichbich-au-sous-sol-5-decembre.md": {
+   "cle": "1c3b116fe628",
+   "ar": "سيّدي، سنتجه إلى (سبورسول)!\nفرقة (تشيتش بيك) الحية ستصل لمساء مليء بالموسيقى والمزاج الجيد والتشارك\nالفرقة الحية يوم السبت الخامس من الساعة الثامنة مساء إلى الساعة 00/11 لا فيريري - منضه 7 بييس\nبالنسبة لتحفظات شخصين، يمكنك أن تتشارك طاولة مع زوجين آخرين.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\nالمادتان\nو دائماً في روح الـ (سوبر سول) مهرجان و ودّي",
+   "en": "SAY, WE'RE GOING BACK TO SUBSOL!\nChichBich Live Band arrives for an evening full of music, good mood and sharing!\nLive Band Saturday December 5th From 8pm to 11pm La Verrière – Menzah 7 Bis\nNB: For reservations of 2 people, you may share your table with another couple.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\n的\nAnd always in the spirit of the Sub-Sol: a festive, friendly and"
+  },
+  "_events/auto/tunis-events/2026-12-12-connivences-12-12-26.md": {
+   "cle": "556b3641e78c",
+   "fr": "Les connivences reviennent à Tunis.\nUn rassemblement hivernal intime à Aïna, réunissant des fréquences électroniques profondes, des rainures minimales et de l'énergie partagée jusqu'à tard.\n12 décembre 22:00–04:00:00 Aïna Tunis\nLinéarité (A à Z)\nEmine\nGusik\nMélkart\nMoez\nSofi aux épices\nConnivences est une série de musique électronique indépendante dédiée à la création d'expériences de dancefloor proches et à la mise en valeur d'authentiques sélecteurs locaux et internationaux.\nPour garder l'ambiance intime, la capacité à Aïna Tunis est strictement limitée.",
+   "ar": "تعود المواثيق إلى تونس.\nتجمع شتاء حميم في آينا، يجمع معا ترددات إلكترونية عميقة، وقليل من الشموع، وطاقة مشتركة حتى وقت متأخر.\nSAT <unk> December 12 <unk> 22:00-04:00 <unk> Aïna Tunis\nرتب )ألف - ز(\nEmine\nGusik\nMelkart\nMoez\nSpicy Sofi\nإن المواثيق عبارة عن سلسلة موسيقية إلكترونية مستقلة مكرسة لخلق تجارب راقصة قريبة من القاع وتسليط الضوء على المختارين المحليين والدوليين الحقيقيين.\nوللحفاظ على اليقظة، فإن القدرة في أينا تونس محدودة للغاية."
+  },
+  "_events/auto/tunis-events/2026-12-23-tri-city-pres-hearthug.md": {
+   "cle": "fb1f0c2367bd",
+   "fr": "Tri-City fait son retour à Aïna Gammarth cette pause d'hiver, ramenant l'équipage pour une autre nuit de musique, d'énergie et de bonnes personnes.\nPour cette édition, nous accueillons HearThug aux côtés de l'équipage de Tri-City pour un voyage à travers des rainures profondes, des rythmes hypnotiques et tout ce qui se trouve entre les deux.\nAttendez le B2B2B habituel de l'équipage, où trois sélecteurs se rencontrent derrière les ponts, se nourrissant mutuellement de l'énergie et laissant la musique prendre sa propre direction.\nUn stand, quatre perspectives, pas de borne",
+   "ar": "(تري سيتي) يعيدها إلى (أينا جامارث) في عطلة الشتاء هذه، ويعيد الطاقم إلى بعضه لليلة أخرى من الموسيقى والطاقة والناس الطيبين.\nمن أجل هذه الطبعة، نرحب بـ (هارتوغ) إلى جانب طاقم (تري سيتي) من أجل رحلة عبر الجاذبية العميقة، الإيقاعات المغناطيسية، وكل شيء بين.\nنتوقع من فريق \"بي2 بي2\" المعتاد من الطاقم، حيث يجتمع ثلاثة مختارين خلف الطوابق، يتغذون على طاقة بعضهم البعض ويسمحون للموسيقى أن تأخذ اتجاهها الخاص.\nكشك واحد، أربعة منظورات، لا حدود"
   }
  }
 }

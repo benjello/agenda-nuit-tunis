@@ -1,19 +1,12 @@
 {
  "index": {
   "Lafayette Tunis": "lafayette-tunis",
-  "habibidowntown_ Tunis": "habibidowntown-tunis",
-  "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette"
+  "Habibi Downtown (av. de Paris, Tunis)": "habibi-downtown-av-de-paris-tunis",
+  "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
+  "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
+  "AÏNA": "aina"
  },
  "carte": [
-  {
-   "slug": "lafayette-tunis",
-   "nom": "Lafayette Tunis",
-   "type": "autre",
-   "ville": "tunis",
-   "lat": 36.81321,
-   "lon": 10.18154,
-   "n": 2
-  },
   {
    "slug": "rock-n-rolla-la-goulette",
    "nom": "Rock'n'Rolla, La Goulette",
@@ -21,6 +14,15 @@
    "ville": "tunis",
    "lat": 36.81597,
    "lon": 10.30597,
+   "n": 3
+  },
+  {
+   "slug": "lafayette-tunis",
+   "nom": "Lafayette Tunis",
+   "type": "autre",
+   "ville": "tunis",
+   "lat": 36.81321,
+   "lon": 10.18154,
    "n": 2
   }
  ]

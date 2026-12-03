@@ -1,7 +1,18 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "corriges": 0,
- "a_verifier": [],
+ "a_verifier": [
+  {
+   "fichier": "ig-habibi-downtown/2026-12-30-cette-semaine-habibi-downtown-change-de-frequence-et-navigue.md",
+   "source": "ig-habibi-downtown",
+   "titre": "Cette semaine, Habibi Downtown change de fréquence et navigue entre les styles, les influe",
+   "date": "2026-12-30",
+   "lien": "https://www.instagram.com/p/DgW4WbilU-q/",
+   "problemes": [
+    "titre trop long (début d'une légende ?)"
+   ]
+  }
+ ],
  "granularite": {
   "sources": {
    "ig-eddisco": {
@@ -12,6 +23,33 @@
     "manques": []
    },
    "ig-habibi-downtown": {
+    "n": 1,
+    "precis": 1,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
+   },
+   "ig-hamdi-ryder": {
+    "n": 1,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 1,
+      "exemple": "Hamdi Ryder lands in Bangkok for one night only"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 1
+     }
+    ]
+   },
+   "ig-rock-n-rolla": {
     "n": 1,
     "precis": 1,
     "pourcent": 100,
@@ -37,6 +75,13 @@
       "n": 2
      }
     ]
+   },
+   "tunis-events": {
+    "n": 3,
+    "precis": 3,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
    }
   },
   "scrapers": {
@@ -61,6 +106,26 @@
     ]
    },
    "instagram": {
+    "n": 5,
+    "precis": 4,
+    "pourcent": 80,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 1,
+      "exemple": "Hamdi Ryder lands in Bangkok for one night only"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 1
+     }
+    ]
+   },
+   "tunis_events": {
     "n": 3,
     "precis": 3,
     "pourcent": 100,
