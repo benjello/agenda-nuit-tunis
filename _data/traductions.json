@@ -16,9 +16,17 @@
    "fr": "Acte d'ouverture : commence Tunis est une fréquence avec un ensemble modulaire en direct !",
    "ar": "القانون الافتتاحي: إن الركلات قبالة تونس هي تواتر مع مجموعة نموذجية حية!"
   },
+  "Ramy Ayach": {
+   "ar": "Ramy Ayach",
+   "en": "Ramy Ayach"
+  },
   "Rywa Live Band": {
    "fr": "Rywa Bande en direct",
    "ar": "Rywa Live Band"
+  },
+  "SAGA - AÏNA": {
+   "ar": "SAGA - AINA",
+   "en": "SAGA - AINA"
   },
   "Tri-City pres. HearThug": {
    "ar": "(تري سيتي) قريب. Hearthug",
@@ -69,6 +77,11 @@
    "cle": "1c3b116fe628",
    "ar": "سيّدي، سنتجه إلى (سبورسول)!\nفرقة (تشيتش بيك) الحية ستصل لمساء مليء بالموسيقى والمزاج الجيد والتشارك\nالفرقة الحية يوم السبت الخامس من الساعة الثامنة مساء إلى الساعة 00/11 لا فيريري - منضه 7 بييس\nبالنسبة لتحفظات شخصين، يمكنك أن تتشارك طاولة مع زوجين آخرين.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\nالمادتان\nو دائماً في روح الـ (سوبر سول) مهرجان و ودّي",
    "en": "SAY, WE'RE GOING BACK TO SUBSOL!\nChichBich Live Band arrives for an evening full of music, good mood and sharing!\nLive Band Saturday December 5th From 8pm to 11pm La Verrière – Menzah 7 Bis\nNB: For reservations of 2 people, you may share your table with another couple.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\n的\nAnd always in the spirit of the Sub-Sol: a festive, friendly and"
+  },
+  "_events/auto/tunis-events/2026-12-05-saga-aina.md": {
+   "cle": "55d0c23f202b",
+   "ar": "SAGA, 5 DECEMBREAINA GAMMARTHCOMPLEXE",
+   "en": "SAGA, 5 DECEMBREAINA GAMMARTHCOMPLEXE CAP"
   },
   "_events/auto/tunis-events/2026-12-12-connivences-12-12-26.md": {
    "cle": "556b3641e78c",

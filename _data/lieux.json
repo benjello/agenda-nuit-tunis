@@ -3,6 +3,7 @@
   "Lafayette Tunis": "lafayette-tunis",
   "Habibi Downtown (av. de Paris, Tunis)": "habibi-downtown-av-de-paris-tunis",
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
+  "Radisson Blu Tunis": "radisson-blu-tunis",
   "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
   "AÏNA": "aina"
  },
@@ -24,6 +25,15 @@
    "lat": 36.81321,
    "lon": 10.18154,
    "n": 2
+  },
+  {
+   "slug": "radisson-blu-tunis",
+   "nom": "Radisson Blu Tunis",
+   "type": "autre",
+   "ville": "tunis",
+   "lat": 36.40266,
+   "lon": 10.63912,
+   "n": 1
   }
  ]
 }

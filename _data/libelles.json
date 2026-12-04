@@ -109,6 +109,16 @@
   "ar": "Hedi Nouira Avenue, Ennasr 2",
   "en": "Hedi Nouira Avenue, Ennasr 2"
  },
+ "Avenue Mohamed V": {
+  "de": "fr",
+  "ar": "Mohamed V Avenue",
+  "en": "Mohamed V Avenue"
+ },
+ "Avenue Mohamed V, Place Des Droits De L'Homme, 1001 Tunis": {
+  "de": "fr",
+  "ar": "Avenue Mohamed V, Place Des Droits De L'Homme, 1001 Tunis",
+  "en": "Avenue Mohamed V, Place Des Droits De L'Homme, 1001 Tunis"
+ },
  "Axel D. Bodega": {
   "de": "fr",
   "ar": "(أكسل دي) Bodega",
@@ -1129,6 +1139,11 @@
   "ar": "Pizza Hot Sousse",
   "en": "Pizza Hot Sousse"
  },
+ "Place Des Droits De L'Homme": {
+  "de": "fr",
+  "ar": "ميدان حقوق الإنسان",
+  "en": "Human Rights Square"
+ },
  "Plancha Avenue": {
   "de": "fr",
   "ar": "Plancha Avenue",
@@ -1169,10 +1184,20 @@
   "ar": "قناديل رمضان",
   "en": "Qanadil Ramadan"
  },
+ "Radisson Blu Tunis": {
+  "de": "fr",
+  "ar": "Radisson Blu Tunis",
+  "en": "Radisson Blu Tunis"
+ },
  "Ramadan du Beït ech-chaâr": {
   "de": "fr",
   "ar": "Ramadan of the Beitech-chaar",
   "en": "Ramadan of the Beitech-chaar"
+ },
+ "Ramy Ayach": {
+  "de": "fr",
+  "ar": "Ramy Ayach",
+  "en": "Ramy Ayach"
  },
  "Resident Advisor (Tunisie)": {
   "de": "fr",
@@ -1258,6 +1283,11 @@
   "de": "en",
   "fr": "Rywa Bande en direct",
   "ar": "Rywa Live Band"
+ },
+ "SAGA - AÏNA": {
+  "de": "fr",
+  "ar": "SAGA - AINA",
+  "en": "SAGA - AINA"
  },
  "Salsa Disco Djerba": {
   "de": "fr",

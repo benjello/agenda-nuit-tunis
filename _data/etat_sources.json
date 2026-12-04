@@ -12,8 +12,8 @@
   "fb-recherche-soirees": {
     "attente": null,
     "dernier_non_vide": "2026-11-08T11:49:35",
-    "dernier_passage": "2026-12-01T20:03:36",
-    "dernier_succes": "2026-12-01T20:03:36",
+    "dernier_passage": "2026-12-04T05:59:43",
+    "dernier_succes": "2026-12-04T05:59:43",
     "erreur": null,
     "nb": 0,
     "ok": true,
@@ -111,8 +111,8 @@
   "ig-nf-event": {
     "attente": null,
     "dernier_non_vide": "2026-11-28T14:14:48",
-    "dernier_passage": "2026-12-03T05:05:42",
-    "dernier_succes": "2026-12-03T05:05:42",
+    "dernier_passage": "2026-12-04T05:59:43",
+    "dernier_succes": "2026-12-04T05:59:43",
     "erreur": null,
     "nb": 0,
     "ok": true,
@@ -168,9 +168,9 @@
   },
   "recurrentes": {
     "attente": null,
-    "dernier_non_vide": "2026-12-03T05:05:42",
-    "dernier_passage": "2026-12-03T05:05:42",
-    "dernier_succes": "2026-12-03T05:05:42",
+    "dernier_non_vide": "2026-12-04T05:59:43",
+    "dernier_passage": "2026-12-04T05:59:43",
+    "dernier_succes": "2026-12-04T05:59:43",
     "erreur": null,
     "nb": 2,
     "ok": true,
@@ -180,8 +180,8 @@
   "resident-advisor": {
     "attente": null,
     "dernier_non_vide": "2026-11-30T16:59:16",
-    "dernier_passage": "2026-12-03T05:05:42",
-    "dernier_succes": "2026-12-03T05:05:42",
+    "dernier_passage": "2026-12-04T05:59:43",
+    "dernier_succes": "2026-12-04T05:59:43",
     "erreur": null,
     "nb": 0,
     "ok": true,
@@ -189,13 +189,14 @@
   },
   "teskerti": {
     "attente": null,
-    "dernier_non_vide": "2026-11-28T14:14:48",
-    "dernier_passage": "2026-12-03T05:05:42",
-    "dernier_succes": "2026-12-03T05:05:42",
+    "dernier_non_vide": "2026-12-04T05:59:43",
+    "dernier_passage": "2026-12-04T05:59:43",
+    "dernier_succes": "2026-12-04T05:59:43",
     "erreur": null,
-    "nb": 0,
+    "nb": 1,
     "ok": true,
-    "premier_passage": "2026-11-08T11:38:40"
+    "premier_passage": "2026-11-08T11:38:40",
+    "sans_heure": 0
   },
   "tn-agenda-du-jour": {
     "attente": null,
@@ -208,11 +209,11 @@
   },
   "tunis-events": {
     "attente": null,
-    "dernier_non_vide": "2026-12-03T05:05:42",
-    "dernier_passage": "2026-12-03T05:05:42",
-    "dernier_succes": "2026-12-03T05:05:42",
+    "dernier_non_vide": "2026-12-04T05:59:43",
+    "dernier_passage": "2026-12-04T05:59:43",
+    "dernier_succes": "2026-12-04T05:59:43",
     "erreur": null,
-    "nb": 3,
+    "nb": 4,
     "ok": true,
     "premier_passage": "2026-11-08T11:38:40",
     "sans_heure": 0
