@@ -1,37 +1,61 @@
 {
  "_bilan": {
   "autre fiche": 0,
-  "cassees": 4,
+  "cassees": 0,
   "categorie": 0,
   "copiees": 0,
-  "date": "2026-12-04T06:03:41",
+  "date": "2026-12-04T19:28:31",
   "images": 8,
-  "lien": 4,
+  "lien": 0,
   "lieu": 0
+ },
+ "assets/images/2b90f5f83ee2.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-04T19:28:31"
+ },
+ "assets/images/331c6d8f8933.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-04T19:28:31"
+ },
+ "assets/images/6a0ce6bb60ba.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-04T19:28:31"
+ },
+ "assets/images/7c3bc8565325.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-04T19:28:31"
  },
  "assets/programmes/ig-eddisco/6f6443516fdb.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-04T06:03:41"
+  "verifiee": "2026-12-04T19:28:31"
  },
  "assets/programmes/ig-habibi-downtown/430a34fdda58.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-04T06:03:41"
+  "verifiee": "2026-12-04T19:28:31"
  },
  "assets/programmes/ig-hamdi-ryder/9cd968c802b5.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-04T06:03:41"
+  "verifiee": "2026-12-04T19:28:31"
  },
  "assets/programmes/ig-rock-n-rolla/2d25417ebc6a.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-04T06:03:41"
+  "verifiee": "2026-12-04T19:28:31"
  },
  "copie:https://tunis.events/og/event/30l2e3/fr.png": "assets/images/946673c6a880.png",
  "copie:https://tunis.events/og/event/3DRWbk/fr.png": "assets/images/7c3bc8565325.png",
@@ -41,30 +65,6 @@
  "copie:https://tunis.events/og/event/kgq4v3/fr.png": "assets/images/331c6d8f8933.png",
  "copie:https://tunis.events/og/event/klvgE3/fr.png": "assets/images/f438a6405157.png",
  "copie:https://tunis.events/og/event/mE2Ov3/fr.png": "assets/images/86836cb9615b.png",
- "https://tunis.events/storage/1594911e5f3cdba8b71f9ab0fe718b77.jpg": {
-  "detail": "HTTP 404",
-  "echecs": 1,
-  "etat": "cassee",
-  "verifiee": "2026-12-04T06:03:41"
- },
- "https://tunis.events/storage/5fb4578c253226ce65290ce7d97e27b6.jpg": {
-  "detail": "HTTP 404",
-  "echecs": 1,
-  "etat": "cassee",
-  "verifiee": "2026-12-04T06:03:41"
- },
- "https://tunis.events/storage/a5f2b3a76f1f5a84629d8d442689c488.jpg": {
-  "detail": "HTTP 404",
-  "echecs": 1,
-  "etat": "cassee",
-  "verifiee": "2026-12-04T06:03:41"
- },
- "https://tunis.events/storage/bbb29bf10e3510ccc774103de2a1879a5ec.jpg": {
-  "detail": "HTTP 404",
-  "echecs": 1,
-  "etat": "cassee",
-  "verifiee": "2026-12-04T06:03:41"
- },
  "lien:https://tunis.events/events/30l2e3/connivences-211126-aina": "assets/images/946673c6a880.png",
  "lien:https://tunis.events/events/3DRWbk/connivences-121226-aina": "assets/images/7c3bc8565325.png",
  "lien:https://tunis.events/events/8KQg0m/saga-aina-aina": "assets/images/2b90f5f83ee2.png",
