@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "corriges": 0,
  "a_verifier": [
   {
@@ -49,6 +49,44 @@
      }
     ]
    },
+   "ig-kadhem": {
+    "n": 1,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 1,
+      "exemple": "KADHEM"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 1
+     }
+    ]
+   },
+   "ig-osiris-djerba": {
+    "n": 1,
+    "precis": 1,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 1
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 1
+     }
+    ]
+   },
    "ig-rock-n-rolla": {
     "n": 1,
     "precis": 1,
@@ -77,20 +115,20 @@
     ]
    },
    "teskerti": {
-    "n": 1,
-    "precis": 1,
+    "n": 2,
+    "precis": 2,
     "pourcent": 100,
     "defauts": [],
     "manques": [
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 1
+      "n": 2
      },
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 1
+      "n": 2
      }
     ]
    },
@@ -124,14 +162,14 @@
     ]
    },
    "instagram": {
-    "n": 5,
-    "precis": 4,
-    "pourcent": 80,
+    "n": 7,
+    "precis": 5,
+    "pourcent": 71,
     "defauts": [
      {
       "code": "lieu_vague",
       "texte": "lieu à préciser",
-      "n": 1,
+      "n": 2,
       "exemple": "Hamdi Ryder lands in Bangkok for one night only"
      }
     ],
@@ -139,6 +177,11 @@
      {
       "code": "sans_heure",
       "texte": "heure",
+      "n": 3
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
       "n": 1
      }
     ]
@@ -151,20 +194,20 @@
     "manques": []
    },
    "teskerti": {
-    "n": 1,
-    "precis": 1,
+    "n": 2,
+    "precis": 2,
     "pourcent": 100,
     "defauts": [],
     "manques": [
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 1
+      "n": 2
      },
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 1
+      "n": 2
      }
     ]
    }

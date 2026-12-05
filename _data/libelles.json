@@ -119,6 +119,16 @@
   "ar": "Avenue Mohamed V, Place Des Droits De L'Homme, 1001 Tunis",
   "en": "Avenue Mohamed V, Place Des Droits De L'Homme, 1001 Tunis"
  },
+ "Avenue de la Promenade les côtes de CARTHAGE": {
+  "de": "fr",
+  "ar": "Avenue de la Promenade the coasts of CARTHAGE",
+  "en": "Avenue de la Promenade the coasts of CARTHAGE"
+ },
+ "Avenue de la Promenade les côtes de CARTHAGE, Marsa 2078": {
+  "de": "fr",
+  "ar": "Avenue de la Promenade the coasts of CARTHAGE, Marsa 2078",
+  "en": "Avenue de la Promenade the coasts of CARTHAGE, Marsa 2078"
+ },
  "Axel D. Bodega": {
   "de": "fr",
   "ar": "(أكسل دي) Bodega",
@@ -474,6 +484,11 @@
   "ar": "الرمز",
   "en": "Discotheque"
  },
+ "Djerba": {
+  "de": "fr",
+  "ar": "Djerba",
+  "en": "Djerba"
+ },
  "Downtown Vibes (Instagram)": {
   "de": "fr",
   "ar": "فيبيز وسط المدينة (Instagram)",
@@ -603,6 +618,11 @@
   "de": "fr",
   "ar": "Frida Bar",
   "en": "Frida Bar"
+ },
+ "GOLDEN CARTHAGE TUNIS": {
+  "de": "fr",
+  "ar": "غنّت (توني)",
+  "en": "GOLDEN TUNIS CARTHAGE"
  },
  "Galerie": {
   "de": "fr",
@@ -1104,6 +1124,11 @@
   "fr": "Acte d'ouverture : commence Tunis est une fréquence avec un ensemble modulaire en direct !",
   "ar": "القانون الافتتاحي: إن الركلات قبالة تونس هي تواتر مع مجموعة نموذجية حية!"
  },
+ "Osiris Club": {
+  "de": "fr",
+  "ar": "نادي أوزيريس",
+  "en": "Osiris Club"
+ },
  "Osiris Club Djerba": {
   "de": "fr",
   "ar": "نادي أوزيريس ديربا",
@@ -1113,6 +1138,11 @@
   "de": "fr",
   "ar": "نادي أوزيريس ديربا (Instagram)",
   "en": "Osiris Club Djerba (Instagram)"
+ },
+ "Osiris Club, Djerba": {
+  "de": "fr",
+  "ar": "نادي أوزيريس، دريبا",
+  "en": "Osiris Club, Djerba"
  },
  "Pachuca Beach Hammamet": {
   "de": "fr",
@@ -1283,6 +1313,11 @@
   "de": "en",
   "fr": "Rywa Bande en direct",
   "ar": "Rywa Live Band"
+ },
+ "Réveillon chic - Golden Carthage": {
+  "de": "fr",
+  "ar": "\"عشية السنة الجديدة\"",
+  "en": "Chic New Year's Eve - Golden Carthage"
  },
  "SAGA - AÏNA": {
   "de": "fr",

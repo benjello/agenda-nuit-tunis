@@ -2,8 +2,10 @@
  "index": {
   "Lafayette Tunis": "lafayette-tunis",
   "Habibi Downtown (av. de Paris, Tunis)": "habibi-downtown-av-de-paris-tunis",
+  "Osiris Club, Djerba": "osiris-club-djerba",
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
   "Radisson Blu Tunis": "radisson-blu-tunis",
+  "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
   "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
   "AÏNA": "aina"
  },
@@ -33,6 +35,15 @@
    "ville": "tunis",
    "lat": 36.40266,
    "lon": 10.63912,
+   "n": 1
+  },
+  {
+   "slug": "golden-carthage-tunis",
+   "nom": "GOLDEN CARTHAGE TUNIS",
+   "type": "autre",
+   "ville": "tunis",
+   "lat": 36.9057,
+   "lon": 10.3116,
    "n": 1
   }
  ]

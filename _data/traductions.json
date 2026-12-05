@@ -24,6 +24,10 @@
    "fr": "Rywa Bande en direct",
    "ar": "Rywa Live Band"
   },
+  "Réveillon chic - Golden Carthage": {
+   "ar": "\"عشية السنة الجديدة\"",
+   "en": "Chic New Year's Eve - Golden Carthage"
+  },
   "SAGA - AÏNA": {
    "ar": "SAGA - AINA",
    "en": "SAGA - AINA"
@@ -57,6 +61,11 @@
    "cle": "4f5bd4100d94",
    "fr": "Hamdi Ryder atterrit à Bangkok pour une seule nuit.\nPionnier de la scène électronique tunisienne, il est le fondateur de Downtown Vibes et le cofondateur d'Eddisco Records.\nUne décennie de musique house selon ses propres termes, des clubs européens aux plus grands festivals de la MENA.\nCe jeudi au Bar Temp.\n9h–3h\n- 300 - 500\nPied égal sur le plancher l",
    "ar": "(هاندي رايدر) تهبط في (بانكوك) لليلة واحدة فقط\nرائد في مسرح (تونس) الإلكتروني، إنه مؤسس (فيبيز) في وسط المدينة، وشريك في إدارة سجلات (إديسكو).\nعقد من الموسيقى المنزلية بشروطه الخاصة، من نوادي أوروبية إلى أكبر مهرجانات وزارة الدفاع الوطني.\nهذا الخميس في (بار تيمب)\n9PM-3AM\n<unk>300-500\nقدم متساوٍ على سطح الأرض"
+  },
+  "_events/auto/ig-kadhem/2027-01-17-kadhem.md": {
+   "cle": "546ec44892b9",
+   "ar": "KADEM\nالتونسية المنتجة الموسيقية\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique fashion through melodic voice and remarkable productions.\nوقد تعاون بنشاط في الموقع الإلكتروني الدولي مع عدة بطاقات معترف بها مثل ستيويوكي، وسجلات أوين، وسجلات سيونا، وشركة Astral.\nDiscography and recent releases:\nOn the Low (2026)\nإلى مكان ما يذهب (2025)\nالحبّ يَقفلُ (2024)\nالوجهة النهائية (2023)",
+   "en": "KADEM\nTunisian DJ & Music Producer\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique style through melodic sounds and remarkable productions.\nActive on the international electronic scene, he has collaborated with several recognized labels such as Steyoyoke, Awen Records, Siona Records and Astral.\nDiscography and recent releases:\nOn the Low (2026)\nSomewhere To Go (2025)\nLove Lockdown (2024)\nFinal Destination (2023)"
   },
   "_events/auto/ig-rock-n-rolla/2026-12-03-zanzana-rendent-hommage-a-muse-a-pink-floyd.md": {
    "cle": "8f6a6a18eef6",
