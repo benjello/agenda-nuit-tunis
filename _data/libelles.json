@@ -74,11 +74,6 @@
   "ar": "جداول الأعمال والتذاكر",
   "en": "Agendas and ticketing"
  },
- "Ariana": {
-  "de": "fr",
-  "ar": "Ariana",
-  "en": "Ariana"
- },
  "Autre soirée": {
   "de": "fr",
   "ar": "مساء آخر",
@@ -358,11 +353,6 @@
   "de": "fr",
   "ar": "عند (زاك)",
   "en": "At Zak's"
- },
- "ChichBich Au Sous-Sol 5 Décembre": {
-  "de": "fr",
-  "ar": "شيش بيخ آو سوس - سول 5 كانون الأول/ديسمبر",
-  "en": "ChichBich Au Sous-Sol 5 December"
  },
  "China Town Resto": {
   "de": "fr",
@@ -694,11 +684,6 @@
   "ar": "حمدي ريدير (Instagram)",
   "en": "Hamdi RydEr (Instagram)"
  },
- "Hamdi Ryder lands in Bangkok for one night only": {
-  "de": "en",
-  "fr": "Hamdi Ryder atterrit à Bangkok pour une seule nuit",
-  "ar": "أرض هامدي رايدر في بانكوك لليلة واحدة فقط"
- },
  "Havana Club": {
   "de": "fr",
   "ar": "نادي هافانا",
@@ -843,11 +828,6 @@
   "de": "fr",
   "ar": "The Farfalle Suite",
   "en": "The Farfalle Suite"
- },
- "La Verrière (Le sous-sol)- Café Resto": {
-  "de": "fr",
-  "ar": "La Verrière (The basement) - Café Resto",
-  "en": "La Verrière (The basement) - Café Resto"
  },
  "La Villa Beach": {
   "de": "fr",
@@ -1214,6 +1194,11 @@
   "ar": "قناديل رمضان",
   "en": "Qanadil Ramadan"
  },
+ "REBIRTH OF THE COOL DOUBLE THE FUN!": {
+  "de": "en",
+  "fr": "Le repos du coin fait le feu !",
+  "ar": "! إعادة الحشد تُدمّر"
+ },
  "Radisson Blu Tunis": {
   "de": "fr",
   "ar": "Radisson Blu Tunis",
@@ -1318,11 +1303,6 @@
   "de": "fr",
   "ar": "\"عشية السنة الجديدة\"",
   "en": "Chic New Year's Eve - Golden Carthage"
- },
- "SAGA - AÏNA": {
-  "de": "fr",
-  "ar": "SAGA - AINA",
-  "en": "SAGA - AINA"
  },
  "Salsa Disco Djerba": {
   "de": "fr",
@@ -1579,11 +1559,6 @@
   "fr": "Unidos Club par El Pacha",
   "ar": "نادي (إل باشا)"
  },
- "V532+42X, Ariana, Ariana": {
-  "de": "fr",
-  "ar": "V532+42X, Ariana, Ariana",
-  "en": "V532+42X, Ariana, Ariana"
- },
  "Vape - Store": {
   "de": "fr",
   "ar": "Vape - Store",
@@ -1613,11 +1588,6 @@
   "de": "fr",
   "ar": "يوكا تونس",
   "en": "Yüka Tunis"
- },
- "ZANZANA rendent hommage à Muse & à Pink Floyd": {
-  "de": "fr",
-  "ar": "ZANZANA pays commend to Muse &quot; Pink Floyd",
-  "en": "ZANZANA pays tribute to Muse & Pink Floyd"
  },
  "burgers, chicken, fish, Italian, italian pizza, kebab, Mediterranean": {
   "de": "fr",

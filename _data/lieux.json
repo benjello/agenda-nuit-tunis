@@ -6,7 +6,6 @@
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
   "Radisson Blu Tunis": "radisson-blu-tunis",
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
-  "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
   "AÏNA": "aina"
  },
  "carte": [
@@ -17,7 +16,7 @@
    "ville": "tunis",
    "lat": 36.81597,
    "lon": 10.30597,
-   "n": 3
+   "n": 2
   },
   {
    "slug": "lafayette-tunis",
@@ -26,7 +25,7 @@
    "ville": "tunis",
    "lat": 36.81321,
    "lon": 10.18154,
-   "n": 2
+   "n": 1
   },
   {
    "slug": "radisson-blu-tunis",

@@ -4,17 +4,13 @@
    "ar": "هذا الإسبوعِ، حابي وسط المدينة يَتغيّرُ الترددَ والملاحةَ بين النمطِ، يَأْثرُ عليهم",
    "en": "This week, Habibi Downtown changes frequency and navigates between styles, influences them"
   },
-  "ChichBich Au Sous-Sol 5 Décembre": {
-   "ar": "شيش بيخ آو سوس - سول 5 كانون الأول/ديسمبر",
-   "en": "ChichBich Au Sous-Sol 5 December"
-  },
-  "Hamdi Ryder lands in Bangkok for one night only": {
-   "fr": "Hamdi Ryder atterrit à Bangkok pour une seule nuit",
-   "ar": "أرض هامدي رايدر في بانكوك لليلة واحدة فقط"
-  },
   "Opening Act: kicks off Tunis Is a Frequency with a live modular set!": {
    "fr": "Acte d'ouverture : commence Tunis est une fréquence avec un ensemble modulaire en direct !",
    "ar": "القانون الافتتاحي: إن الركلات قبالة تونس هي تواتر مع مجموعة نموذجية حية!"
+  },
+  "REBIRTH OF THE COOL DOUBLE THE FUN!": {
+   "fr": "Le repos du coin fait le feu !",
+   "ar": "! إعادة الحشد تُدمّر"
   },
   "Ramy Ayach": {
    "ar": "Ramy Ayach",
@@ -28,49 +24,31 @@
    "ar": "\"عشية السنة الجديدة\"",
    "en": "Chic New Year's Eve - Golden Carthage"
   },
-  "SAGA - AÏNA": {
-   "ar": "SAGA - AINA",
-   "en": "SAGA - AINA"
-  },
   "Tri-City pres. HearThug": {
    "ar": "(تري سيتي) قريب. Hearthug",
    "en": "Tri-City near. HearThug"
-  },
-  "ZANZANA rendent hommage à Muse & à Pink Floyd": {
-   "ar": "ZANZANA pays commend to Muse &quot; Pink Floyd",
-   "en": "ZANZANA pays tribute to Muse & Pink Floyd"
   }
  },
  "notices": {
-  "_events/auto/ig-eddisco/2026-12-05-opening-act-kicks-off-tunis-is-a-frequency-with-a-live-modul.md": {
-   "cle": "4bb8c56f7a80",
-   "fr": "L'acte d'ouverture : @blitz.40s lance Tunis est une fréquence avec un ensemble modulaire en direct !\nCurated by @eddisco_records - Hôted by @lecurie.tn\nLiens de billets dans la bio\nSamedi 5 décembre 2026\nUn billet.\nUne nuit.\nCinq lieux.\nUne fréquence.\n* *\nLafayette Tunis\nTunis est une fréquence !\nUn festival multi-places par Tunis Nouveau Club.\n\\#TunisIsAFrequency #TnNvClb #Tunis #ElectronicMusic #TunisianScene",
-   "ar": "القانون الافتتاحي: @blitz.40s يركل من تونس هو تواتر مع مجموعة نموذجية حية!\nمن إعداد @eddisco_records - Hosted by @lecurie.tn\n<unk> Tickets link in the bio <unk>\nالسبت 5 ديسمبر 2026\nتذكرة واحدة\nليلة واحدة\nخمسة أماكن\nتردد واحد\n?\n<unk> Lafayette Tunis\n\"تونس\" هي التردد!\nA Festival multi-venues by Tunis Nouveau Club.\n#TunisIsAFrequency #TnvClb #Tunis #ElectronicMusic #TunisianScene"
-  },
   "_events/auto/ig-eddisco/2026-12-26-opening-act-kicks-off-tunis-is-a-frequency-with-a-live-modul.md": {
    "cle": "4bb8c56f7a80",
    "fr": "L'acte d'ouverture : @blitz.40s lance Tunis est une fréquence avec un ensemble modulaire en direct !\nCurated by @eddisco_records - Hôted by @lecurie.tn\nLiens de billets dans la bio\nSamedi 5 décembre 2026\nUn billet.\nUne nuit.\nCinq lieux.\nUne fréquence.\n* *\nLafayette Tunis\nTunis est une fréquence !\nUn festival multi-places par Tunis Nouveau Club.\n\\#TunisIsAFrequency #TnNvClb #Tunis #ElectronicMusic #TunisianScene",
    "ar": "القانون الافتتاحي: @blitz.40s يركل من تونس هو تواتر مع مجموعة نموذجية حية!\nمن إعداد @eddisco_records - Hosted by @lecurie.tn\n<unk> Tickets link in the bio <unk>\nالسبت 5 ديسمبر 2026\nتذكرة واحدة\nليلة واحدة\nخمسة أماكن\nتردد واحد\n?\n<unk> Lafayette Tunis\n\"تونس\" هي التردد!\nA Festival multi-venues by Tunis Nouveau Club.\n#TunisIsAFrequency #TnvClb #Tunis #ElectronicMusic #TunisianScene"
+  },
+  "_events/auto/ig-habibi-downtown/2026-12-09-rebirth-of-the-cool-double-the-fun.md": {
+   "cle": "23f33308db19",
+   "fr": "C'est le repos de l'école, le feu!\nC'est un peu comme ça.\nCe mercredi 9 décembre, nous célébrons deux choses à la fois : une autre année autour du soleil et une autre édition de la Renaissance du Cool !\nC'est mon anniversaire, alors attendez-vous à une dose supplémentaire de bonne musique, de bonnes personnes, des grooves jazzy et, bien sûr, une petite folie d'anniversaire.\nVenez célébrer, danser, lever un verre et rendre celui-ci un peu plus spécial que d'habitude.\nUn mercredi, deux raisons de célébrer.\nDouble le fun, double le cool !",
+   "ar": "عوده من الثوره - اضربه -\n?\nهذا الأربعاء، التاسع من ديسمبر، نحن نحتفل بشيئين في آن واحد: سنة أخرى حول الشمس وطبعة أخرى من إحياء البرد!\nإنه عيد ميلادي، لذا أتوقع جرعة إضافية من الموسيقى الجيدة، والناس الطيبين، و\"جازي\" وبالطبع، جنون عيد الميلاد\nتعالوا للإحتفال، ورقصوا، وارفعوا كأساً و اجعلوا هذا مميزاً أكثر من المعتاد\nيوم الأربعاء، سببين للإحتفال\nضاعف المتعة، ضاعف البرد!"
   },
   "_events/auto/ig-habibi-downtown/2026-12-30-cette-semaine-habibi-downtown-change-de-frequence-et-navigue.md": {
    "cle": "7f209c3a71c0",
    "ar": "هذا الأسبوع، يغيّر (حبيبي) في وسط المدينة الترددات والملاحة بين الأساليب والنفوذ والاكتشافات.\nالمادتان\nمن الراب الفرنسي إلى إختيارات الجاز من جلسات حية إلى منزل (غروفس) و (أفرو) إلى أصوات الغجر بين (راجستان) و (أندلسيا)\nأسبوع جديد من الموسيقى والاجتماعات على السطح\nتعال، تَدْخلُ ويَتمتّعُ بالجولةِ.\nمفتوح من 4PM - دخول مجاني\nالموسيقى من 8 إم بي إلى 01: 30 صباحاً",
    "en": "This week, Habibi Downtown changes frequency and navigates between styles, influences and discoveries.\n的\nFrom French rap to jazz selections, from live sessions to grooves house and Afro, to gypsy sounds between Rajasthan and Andalusia...\na new week of music and meetings on the rooftop.\nCome by, tune in and enjoy the ride.\nOpen from 4PM – Free entry\nMusic from 8PM to 00:30AM."
   },
-  "_events/auto/ig-hamdi-ryder/2026-12-03-hamdi-ryder-lands-in-bangkok-for-one-night-only.md": {
-   "cle": "4f5bd4100d94",
-   "fr": "Hamdi Ryder atterrit à Bangkok pour une seule nuit.\nPionnier de la scène électronique tunisienne, il est le fondateur de Downtown Vibes et le cofondateur d'Eddisco Records.\nUne décennie de musique house selon ses propres termes, des clubs européens aux plus grands festivals de la MENA.\nCe jeudi au Bar Temp.\n9h–3h\n- 300 - 500\nPied égal sur le plancher l",
-   "ar": "(هاندي رايدر) تهبط في (بانكوك) لليلة واحدة فقط\nرائد في مسرح (تونس) الإلكتروني، إنه مؤسس (فيبيز) في وسط المدينة، وشريك في إدارة سجلات (إديسكو).\nعقد من الموسيقى المنزلية بشروطه الخاصة، من نوادي أوروبية إلى أكبر مهرجانات وزارة الدفاع الوطني.\nهذا الخميس في (بار تيمب)\n9PM-3AM\n<unk>300-500\nقدم متساوٍ على سطح الأرض"
-  },
   "_events/auto/ig-kadhem/2027-01-17-kadhem.md": {
    "cle": "546ec44892b9",
    "ar": "KADEM\nالتونسية المنتجة الموسيقية\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique fashion through melodic voice and remarkable productions.\nوقد تعاون بنشاط في الموقع الإلكتروني الدولي مع عدة بطاقات معترف بها مثل ستيويوكي، وسجلات أوين، وسجلات سيونا، وشركة Astral.\nDiscography and recent releases:\nOn the Low (2026)\nإلى مكان ما يذهب (2025)\nالحبّ يَقفلُ (2024)\nالوجهة النهائية (2023)",
    "en": "KADEM\nTunisian DJ & Music Producer\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique style through melodic sounds and remarkable productions.\nActive on the international electronic scene, he has collaborated with several recognized labels such as Steyoyoke, Awen Records, Siona Records and Astral.\nDiscography and recent releases:\nOn the Low (2026)\nSomewhere To Go (2025)\nLove Lockdown (2024)\nFinal Destination (2023)"
-  },
-  "_events/auto/ig-rock-n-rolla/2026-12-03-zanzana-rendent-hommage-a-muse-a-pink-floyd.md": {
-   "cle": "8f6a6a18eef6",
-   "ar": "هذا الخميس، تشيد زانانا بموسى بينك فلويد\nساعة سعيدة للجعة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
-   "en": "This Thursday, ZANZANA pays tribute to Muse & Pink Floyd\nHappy Hour for beers until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
   },
   "_events/auto/recurrentes/2026-12-09-rywa-live-band.md": {
    "cle": "58a3b23bf707",
@@ -81,16 +59,6 @@
    "cle": "58a3b23bf707",
    "ar": "الفرقة الحية كل يوم الأربعاء في رولا، ساعة سعيدة على البيرة حتى الساعة التاسعة مساء. التحفظ الموصى به",
    "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
-  },
-  "_events/auto/tunis-events/2026-12-05-chichbich-au-sous-sol-5-decembre.md": {
-   "cle": "1c3b116fe628",
-   "ar": "سيّدي، سنتجه إلى (سبورسول)!\nفرقة (تشيتش بيك) الحية ستصل لمساء مليء بالموسيقى والمزاج الجيد والتشارك\nالفرقة الحية يوم السبت الخامس من الساعة الثامنة مساء إلى الساعة 00/11 لا فيريري - منضه 7 بييس\nبالنسبة لتحفظات شخصين، يمكنك أن تتشارك طاولة مع زوجين آخرين.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\nالمادتان\nو دائماً في روح الـ (سوبر سول) مهرجان و ودّي",
-   "en": "SAY, WE'RE GOING BACK TO SUBSOL!\nChichBich Live Band arrives for an evening full of music, good mood and sharing!\nLive Band Saturday December 5th From 8pm to 11pm La Verrière – Menzah 7 Bis\nNB: For reservations of 2 people, you may share your table with another couple.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\n的\nAnd always in the spirit of the Sub-Sol: a festive, friendly and"
-  },
-  "_events/auto/tunis-events/2026-12-05-saga-aina.md": {
-   "cle": "55d0c23f202b",
-   "ar": "SAGA, 5 DECEMBREAINA GAMMARTHCOMPLEXE",
-   "en": "SAGA, 5 DECEMBREAINA GAMMARTHCOMPLEXE CAP"
   },
   "_events/auto/tunis-events/2026-12-12-connivences-12-12-26.md": {
    "cle": "556b3641e78c",

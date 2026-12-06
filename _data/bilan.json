@@ -181,23 +181,24 @@
  },
  {
   "semaine": "2026-S49",
-  "date": "2026-12-05",
-  "a_venir": 13,
-  "sept_jours": 6,
+  "date": "2026-12-06",
+  "a_venir": 10,
+  "sept_jours": 3,
   "sources_actives": 21,
-  "sources_avec_evenements": 4,
+  "sources_avec_evenements": 3,
   "sources_muettes": [
    "fb-61595612945174",
    "fb-recherche-soirees",
    "ig-calypso-hammamet",
    "ig-downtown-vibes",
    "ig-echos-electrik",
+   "ig-eddisco",
    "ig-fabrika",
-   "ig-habibi-downtown",
    "ig-hamdi-ryder",
    "ig-jaou-tunis",
    "ig-kadhem",
    "ig-nf-event",
+   "ig-osiris-djerba",
    "ig-rock-n-rolla",
    "ig-techno-tunisia",
    "ig-tn-techno-community",
@@ -206,23 +207,20 @@
    "teskerti"
   ],
   "par_ville": {
-   "tunis": 5,
-   "sud": 1
+   "tunis": 3
   },
   "par_categorie": {
-   "concert": 3,
-   "club": 3
+   "club": 2,
+   "concert": 1
   },
   "par_genre": {
-   "agenda": 4,
-   "collectif": 1,
+   "agenda": 2,
    "lieu": 1
   },
   "par_source": {
-   "tunis-events": 3,
-   "ig-eddisco": 1,
-   "ig-osiris-djerba": 1,
-   "recurrentes": 1
+   "ig-habibi-downtown": 1,
+   "recurrentes": 1,
+   "tunis-events": 1
   }
  }
 ]

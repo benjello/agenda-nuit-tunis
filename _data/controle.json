@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "corriges": 0,
  "a_verifier": [
   {
@@ -16,38 +16,18 @@
  "granularite": {
   "sources": {
    "ig-eddisco": {
-    "n": 2,
-    "precis": 2,
-    "pourcent": 100,
-    "defauts": [],
-    "manques": []
-   },
-   "ig-habibi-downtown": {
     "n": 1,
     "precis": 1,
     "pourcent": 100,
     "defauts": [],
     "manques": []
    },
-   "ig-hamdi-ryder": {
-    "n": 1,
-    "precis": 0,
-    "pourcent": 0,
-    "defauts": [
-     {
-      "code": "lieu_vague",
-      "texte": "lieu à préciser",
-      "n": 1,
-      "exemple": "Hamdi Ryder lands in Bangkok for one night only"
-     }
-    ],
-    "manques": [
-     {
-      "code": "sans_heure",
-      "texte": "heure",
-      "n": 1
-     }
-    ]
+   "ig-habibi-downtown": {
+    "n": 2,
+    "precis": 2,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
    },
    "ig-kadhem": {
     "n": 1,
@@ -86,13 +66,6 @@
       "n": 1
      }
     ]
-   },
-   "ig-rock-n-rolla": {
-    "n": 1,
-    "precis": 1,
-    "pourcent": 100,
-    "defauts": [],
-    "manques": []
    },
    "recurrentes": {
     "n": 2,
@@ -133,8 +106,8 @@
     ]
    },
    "tunis-events": {
-    "n": 4,
-    "precis": 4,
+    "n": 2,
+    "precis": 2,
     "pourcent": 100,
     "defauts": [],
     "manques": []
@@ -162,22 +135,22 @@
     ]
    },
    "instagram": {
-    "n": 7,
-    "precis": 5,
-    "pourcent": 71,
+    "n": 5,
+    "precis": 4,
+    "pourcent": 80,
     "defauts": [
      {
       "code": "lieu_vague",
       "texte": "lieu à préciser",
-      "n": 2,
-      "exemple": "Hamdi Ryder lands in Bangkok for one night only"
+      "n": 1,
+      "exemple": "KADHEM"
      }
     ],
     "manques": [
      {
       "code": "sans_heure",
       "texte": "heure",
-      "n": 3
+      "n": 2
      },
      {
       "code": "sans_notice",
@@ -185,13 +158,6 @@
       "n": 1
      }
     ]
-   },
-   "tunis_events": {
-    "n": 4,
-    "precis": 4,
-    "pourcent": 100,
-    "defauts": [],
-    "manques": []
    },
    "teskerti": {
     "n": 2,
@@ -210,6 +176,13 @@
       "n": 2
      }
     ]
+   },
+   "tunis_events": {
+    "n": 2,
+    "precis": 2,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
    }
   }
  }
