@@ -222,5 +222,49 @@
    "recurrentes": 1,
    "tunis-events": 1
   }
+ },
+ {
+  "semaine": "2026-S50",
+  "date": "2026-12-07",
+  "a_venir": 12,
+  "sept_jours": 3,
+  "sources_actives": 21,
+  "sources_avec_evenements": 3,
+  "sources_muettes": [
+   "fb-61595612945174",
+   "fb-recherche-soirees",
+   "ig-calypso-hammamet",
+   "ig-downtown-vibes",
+   "ig-echos-electrik",
+   "ig-eddisco",
+   "ig-fabrika",
+   "ig-hamdi-ryder",
+   "ig-jaou-tunis",
+   "ig-kadhem",
+   "ig-nf-event",
+   "ig-osiris-djerba",
+   "ig-rock-n-rolla",
+   "ig-techno-tunisia",
+   "ig-tn-techno-community",
+   "ig-tunisia-comedy-festival",
+   "resident-advisor",
+   "teskerti"
+  ],
+  "par_ville": {
+   "tunis": 3
+  },
+  "par_categorie": {
+   "club": 2,
+   "concert": 1
+  },
+  "par_genre": {
+   "agenda": 2,
+   "lieu": 1
+  },
+  "par_source": {
+   "ig-habibi-downtown": 1,
+   "recurrentes": 1,
+   "tunis-events": 1
+  }
  }
 ]

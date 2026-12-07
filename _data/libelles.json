@@ -69,6 +69,11 @@
   "fr": "98191329 Imam Muslam Al-Sabajaj",
   "en": "98191329 Imam Muslam Al-Sabajaj"
  },
+ "AKRAM MAG en concert": {
+  "de": "fr",
+  "ar": "AKRAM MAG في حفل موسيقي",
+  "en": "AKRAM MAG in concert"
+ },
  "Agendas et billetteries": {
   "de": "fr",
   "ar": "جداول الأعمال والتذاكر",
@@ -994,10 +999,20 @@
   "ar": "الأماكن",
   "en": "Places"
  },
+ "Mahdia": {
+  "de": "fr",
+  "ar": "Mahdia",
+  "en": "Mahdia"
+ },
  "Maison Bleue": {
   "de": "fr",
   "ar": "البيت الأزرق",
   "en": "Blue House"
+ },
+ "Malibu café restaurant": {
+  "de": "fr",
+  "ar": "مطعم قهوة ماليبو",
+  "en": "Malibu coffee restaurant"
  },
  "Maya Club": {
   "de": "fr",
@@ -1304,6 +1319,11 @@
   "ar": "\"عشية السنة الجديدة\"",
   "en": "Chic New Year's Eve - Golden Carthage"
  },
+ "SAGA. III": {
+  "de": "fr",
+  "ar": "SAGA. ثالثا",
+  "en": "SAGA. III"
+ },
  "Salsa Disco Djerba": {
   "de": "fr",
   "ar": "Salsa Disco Djerba",
@@ -1553,6 +1573,11 @@
   "de": "fr",
   "ar": "2 M Pizzeria",
   "en": "Two M Pizzeria"
+ },
+ "Une soirée exceptionnelle pour célébrer le passage à la nouvelle année !\nUne nuit de fête, de musique et de gastronomie dans une ambiance exceptionnelle avec :\nEntre côtes , sauce champignons, grillées ou poisson, crevettes panées…\nDeux poissons au choix (loup ou dorade ), poulpe, crevettes, seiche…": {
+  "de": "fr",
+  "ar": "أمسية استثنائية للإحتفال بالانتقال إلى السنة الجديدة\nليلة احتفال وموسيقى وغازية في جو استثنائي:\nبين الأضلاع، صلصة الفطر، المشوي أو السمك، الجمبري الخبز...\nسمكتان مُختارتان (مِنْزَة أَو مَخْرِفة) ، أَخْطبُوس، قَرَب، سمكة قَطَلَة...",
+  "en": "An exceptional evening to celebrate the transition to the new year!\nA night of celebration, music and gastronomy in an exceptional atmosphere with:\nBetween ribs, mushroom sauce, grilled or fish, breaded shrimp...\nTwo fish of choice (loup or dorad ), octopus, shrimp, cuttlefish..."
  },
  "Unidos Club by El Pacha": {
   "de": "en",

@@ -1,5 +1,9 @@
 {
  "titres": {
+  "AKRAM MAG en concert": {
+   "ar": "AKRAM MAG في حفل موسيقي",
+   "en": "AKRAM MAG in concert"
+  },
   "Cette semaine, Habibi Downtown change de fréquence et navigue entre les styles, les influe": {
    "ar": "هذا الإسبوعِ، حابي وسط المدينة يَتغيّرُ الترددَ والملاحةَ بين النمطِ، يَأْثرُ عليهم",
    "en": "This week, Habibi Downtown changes frequency and navigates between styles, influences them"
@@ -23,6 +27,10 @@
   "Réveillon chic - Golden Carthage": {
    "ar": "\"عشية السنة الجديدة\"",
    "en": "Chic New Year's Eve - Golden Carthage"
+  },
+  "SAGA. III": {
+   "ar": "SAGA. ثالثا",
+   "en": "SAGA. III"
   },
   "Tri-City pres. HearThug": {
    "ar": "(تري سيتي) قريب. Hearthug",
@@ -59,6 +67,16 @@
    "cle": "58a3b23bf707",
    "ar": "الفرقة الحية كل يوم الأربعاء في رولا، ساعة سعيدة على البيرة حتى الساعة التاسعة مساء. التحفظ الموصى به",
    "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
+  },
+  "_events/auto/resident-advisor/2026-12-19-saga-iii.md": {
+   "cle": "02370343f4a7",
+   "fr": "Organisé par Projet Yuki\nSAGA revient pour aller plus loin.\nUn DJ invité international rejoint certains des artistes locaux les plus talentueux pour un nouveau chapitre de son et d'énergie.\nLieu: TBA Linéaire: TBA Restez à l'écoute.",
+   "ar": "Organisé par Project Yuki\nعادت (ساغا) لتأخذه أكثر\nوينضم ضيف دولي إلى بعض الفنانين المحليين الأكثر موهبة لفصل جديد من الصوت والطاقة.\nفينوا: TBA Line-up: TBA البقاء منتبهة."
+  },
+  "_events/auto/teskerti/2026-12-31-akram-mag-en-concert.md": {
+   "cle": "4e28a6071c9a",
+   "ar": "أمسية استثنائية للإحتفال بالانتقال إلى السنة الجديدة\nليلة احتفال وموسيقى وغازية في جو استثنائي:\nبين الأضلاع، صلصة الفطر، المشوي أو السمك، الجمبري الخبز...\nسمكتان مُختارتان (مِنْزَة أَو مَخْرِفة) ، أَخْطبُوس، قَرَب، سمكة قَطَلَة...",
+   "en": "An exceptional evening to celebrate the transition to the new year!\nA night of celebration, music and gastronomy in an exceptional atmosphere with:\nBetween ribs, mushroom sauce, grilled or fish, breaded shrimp...\nTwo fish of choice (loup or dorad ), octopus, shrimp, cuttlefish..."
   },
   "_events/auto/tunis-events/2026-12-12-connivences-12-12-26.md": {
    "cle": "556b3641e78c",
