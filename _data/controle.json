@@ -49,24 +49,6 @@
      }
     ]
    },
-   "ig-osiris-djerba": {
-    "n": 1,
-    "precis": 1,
-    "pourcent": 100,
-    "defauts": [],
-    "manques": [
-     {
-      "code": "sans_heure",
-      "texte": "heure",
-      "n": 1
-     },
-     {
-      "code": "sans_notice",
-      "texte": "notice",
-      "n": 1
-     }
-    ]
-   },
    "recurrentes": {
     "n": 2,
     "precis": 0,
@@ -121,7 +103,7 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 2
+      "n": 3
      }
     ]
    },
@@ -175,9 +157,9 @@
     ]
    },
    "instagram": {
-    "n": 5,
-    "precis": 4,
-    "pourcent": 80,
+    "n": 4,
+    "precis": 3,
+    "pourcent": 75,
     "defauts": [
      {
       "code": "lieu_vague",
@@ -190,11 +172,6 @@
      {
       "code": "sans_heure",
       "texte": "heure",
-      "n": 2
-     },
-     {
-      "code": "sans_notice",
-      "texte": "notice",
       "n": 1
      }
     ]
@@ -213,7 +190,7 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 2
+      "n": 3
      }
     ]
    },
