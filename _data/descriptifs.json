@@ -45,12 +45,12 @@
   "https://teskerti.tn/evenement/ramy-ayach": {
    "texte": "",
    "verifie": "2026-12-04",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "https://teskerti.tn/evenement/reveillon-chic-golden-carthage": {
    "texte": "",
    "verifie": "2026-12-05",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   }
  },
  "recherches": {
@@ -332,92 +332,92 @@
   },
   "collectifs:calypso-club-hammamet": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:downtown-vibes": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:echos-electrik": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:eddisco-records": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:evenements-facebook": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:fabrika-festival": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:habibi-downtown": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:hamdi-ryder": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:jaou-tunis": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:kadhem": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:nf-event": {
    "verifie": "2026-11-09",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:osiris-club-djerba": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:rock-n-rolla-la-goulette": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:soirees-de-chaque-semaine": {
    "source": "site officiel",
    "texte": "ToNight Tunis : l'agenda de la nuit. Contribute to benjello/agenda-nuit-tunis development by creating an account on GitHub.",
    "url": "https://github.com/benjello/agenda-nuit-tunis/blob/main/_data/recurrentes.yml",
    "verifie": "2026-11-18",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:steppers-sound-system": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:techno-tunisia": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:teskerti": {
    "source": "site officiel",
    "texte": "Concerts, Festivals, Expositions, Sport ▻ Réservez vos places sur Teskerti ! Le n°1 du E-ticket en Tunisie - Paiement 100% sécurisé.",
    "url": "https://teskerti.tn/",
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:tunis-events": {
    "source": "site officiel",
    "texte": "IT'S FRIDAY THE 13TH IDO 7AGUI KROLIK ORLOK SHAKIRA YASMIN SUN NOV 13 10PM - 4AM STEPS SOUSSE TICKETS LINK IN BIO ARTWORK NXOITXA",
    "url": "https://tunis.events/nightlife",
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:tunisia-comedy-festival": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:tunisian-techno-community": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "collectifs:tunisie-numerique": {
    "source": "site officiel",
@@ -428,7 +428,7 @@
   },
   "lieux:aina": {
    "verifie": "2026-11-17",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "lieux:american-legion-michael-steiner-post-411": {
    "verifie": "2026-11-08",
@@ -468,11 +468,11 @@
   },
   "lieux:golden-carthage-tunis": {
    "verifie": "2026-12-05",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "lieux:habibi-downtown": {
    "verifie": "2026-11-08",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "lieux:habibidowntown": {
    "verifie": "2026-11-11",
@@ -500,11 +500,11 @@
   },
   "lieux:lafayette-tunis": {
    "verifie": "2026-11-20",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "lieux:malibu-cafe-restaurant": {
    "verifie": "2026-12-07",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "lieux:montreal": {
    "verifie": "2026-11-08",
@@ -520,7 +520,7 @@
   },
   "lieux:osiris-club": {
    "verifie": "2026-12-05",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "lieux:quechlet-el-attarine": {
    "verifie": "2026-11-08",
@@ -528,11 +528,11 @@
   },
   "lieux:radisson-blu-tunis": {
    "verifie": "2026-12-04",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "lieux:rock-n-rolla": {
    "verifie": "2026-11-19",
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "lieux:russian-house": {
    "verifie": "2026-11-23",

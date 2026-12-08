@@ -1,5 +1,5 @@
 {
- "lu_le": "2026-12-01",
+ "lu_le": "2026-12-08",
  "version": 3,
  "source": "OpenStreetMap (ODbL) et _data/clubs.yml",
  "lieux": [
@@ -1442,6 +1442,15 @@
    "lat": 36.9242752,
    "lon": 10.2853823,
    "osm": "https://www.openstreetmap.org/way/762794824"
+  },
+  {
+   "nom": "Habibi Downtown",
+   "type": "bar",
+   "ville": "tunis",
+   "adresse": "49 شارع الحبيب بورقيبة",
+   "lat": 36.8000647,
+   "lon": 10.1811469,
+   "osm": "https://www.openstreetmap.org/node/14456105701"
   },
   {
    "nom": "Jobi",
