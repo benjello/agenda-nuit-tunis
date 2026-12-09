@@ -25,7 +25,7 @@
   "https://teskerti.tn/evenement/akram-mag-en-concert": {
    "texte": "Une soirée exceptionnelle pour célébrer le passage à la nouvelle année !\nUne nuit de fête, de musique et de gastronomie dans une ambiance exceptionnelle avec :\nEntre côtes , sauce champignons, grillées ou poisson, crevettes panées…\nDeux poissons au choix (loup ou dorade ), poulpe, crevettes, seiche…",
    "verifie": "2026-12-07",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
   },
   "https://teskerti.tn/evenement/chicos-live-band": {
    "texte": "",
@@ -45,12 +45,27 @@
   "https://teskerti.tn/evenement/ramy-ayach": {
    "texte": "",
    "verifie": "2026-12-04",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
+  },
+  "https://teskerti.tn/evenement/reveillon-2027-el-mouradi-hammamet": {
+   "texte": "Veuillez contacter Rezgui Voyage aux numéros suivants afin de choisir votre table avant de procéder au paiement :",
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "https://teskerti.tn/evenement/reveillon-chic-golden-carthage": {
    "texte": "",
    "verifie": "2026-12-05",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
+  },
+  "https://teskerti.tn/evenement/soiree-reveillon-2027-saphir-palace": {
+   "texte": "Veuillez contacter Rezgui Voyage aux numéros suivants afin de choisir votre table avant de procéder au paiement :",
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
+  },
+  "https://teskerti.tn/evenement/the-comedy-nights": {
+   "texte": "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre\nThe Comedy Nights s'installe chez Jolene, le lieu incontournable de la fête à Gammarth, pour lancer son comedy club.\nUn rendez-vous par mois, une ambiance intimiste et 3 humoristes francophones qui s'enchaînent sur scène. Le line-up sera révélé très bientôt.\nRéservez votre table dès maintenant pour une soirée exceptionnelle.",
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   }
  },
  "recherches": {
@@ -331,93 +346,93 @@
    "vu": "2026-11-08"
   },
   "collectifs:calypso-club-hammamet": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:downtown-vibes": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:echos-electrik": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:eddisco-records": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:evenements-facebook": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:fabrika-festival": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:habibi-downtown": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:hamdi-ryder": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:jaou-tunis": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:kadhem": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:nf-event": {
    "verifie": "2026-11-09",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
   },
   "collectifs:osiris-club-djerba": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:rock-n-rolla-la-goulette": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:soirees-de-chaque-semaine": {
    "source": "site officiel",
    "texte": "ToNight Tunis : l'agenda de la nuit. Contribute to benjello/agenda-nuit-tunis development by creating an account on GitHub.",
    "url": "https://github.com/benjello/agenda-nuit-tunis/blob/main/_data/recurrentes.yml",
    "verifie": "2026-11-18",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
   },
   "collectifs:steppers-sound-system": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:techno-tunisia": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:teskerti": {
    "source": "site officiel",
    "texte": "Concerts, Festivals, Expositions, Sport ▻ Réservez vos places sur Teskerti ! Le n°1 du E-ticket en Tunisie - Paiement 100% sécurisé.",
    "url": "https://teskerti.tn/",
    "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
   },
   "collectifs:tunis-events": {
    "source": "site officiel",
    "texte": "IT'S FRIDAY THE 13TH IDO 7AGUI KROLIK ORLOK SHAKIRA YASMIN SUN NOV 13 10PM - 4AM STEPS SOUSSE TICKETS LINK IN BIO ARTWORK NXOITXA",
    "url": "https://tunis.events/nightlife",
    "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
   },
   "collectifs:tunisia-comedy-festival": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:tunisian-techno-community": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "collectifs:tunisie-numerique": {
    "source": "site officiel",
@@ -428,7 +443,7 @@
   },
   "lieux:aina": {
    "verifie": "2026-11-17",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
   },
   "lieux:american-legion-michael-steiner-post-411": {
    "verifie": "2026-11-08",
@@ -466,13 +481,17 @@
    "verifie": "2026-11-08",
    "vu": "2026-11-10"
   },
+  "lieux:el-mouradi-hammamet": {
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
+  },
   "lieux:golden-carthage-tunis": {
    "verifie": "2026-12-05",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
   },
   "lieux:habibi-downtown": {
-   "verifie": "2026-11-08",
-   "vu": "2026-12-08"
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   },
   "lieux:habibidowntown": {
    "verifie": "2026-11-11",
@@ -496,15 +515,15 @@
   },
   "lieux:la-verriere-cafe-resto": {
    "verifie": "2026-11-18",
-   "vu": "2026-12-05"
+   "vu": "2026-12-09"
   },
   "lieux:lafayette-tunis": {
    "verifie": "2026-11-20",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
   },
   "lieux:malibu-cafe-restaurant": {
    "verifie": "2026-12-07",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
   },
   "lieux:montreal": {
    "verifie": "2026-11-08",
@@ -528,11 +547,11 @@
   },
   "lieux:radisson-blu-tunis": {
    "verifie": "2026-12-04",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
   },
   "lieux:rock-n-rolla": {
    "verifie": "2026-11-19",
-   "vu": "2026-12-08"
+   "vu": "2026-12-09"
   },
   "lieux:russian-house": {
    "verifie": "2026-11-23",
@@ -542,9 +561,17 @@
    "verifie": "2026-11-17",
    "vu": "2026-11-28"
   },
+  "lieux:the-comedy-nights-jolene-comedy-club-mardi-22-decembre": {
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
+  },
   "lieux:utica-union-tun-the-ind-trade-art": {
    "verifie": "2026-11-08",
    "vu": "2026-11-08"
+  },
+  "lieux:vincci-saphir-palace-spa": {
+   "verifie": "2026-12-09",
+   "vu": "2026-12-09"
   }
  }
 }

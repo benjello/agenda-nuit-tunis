@@ -64,6 +64,16 @@
   "fr": "78 couloir Muhamed V, Tunisie",
   "en": "78 Muhamed V corridor, Tunisia"
  },
+ "8052 Yasmine Hammamet": {
+  "de": "fr",
+  "ar": "8052 Yasmine Hammamet",
+  "en": "8052 Yasmine Hammamet"
+ },
+ "8052 Yasmine Hammamet, Tunisie, Hammamet Sud 8052": {
+  "de": "fr",
+  "ar": "8052 Yasmine Hammamet, Tunisia, Hammamet South 8052",
+  "en": "8052 Yasmine Hammamet, Tunisia, Hammamet South 8052"
+ },
  "93 شارع محمد الخامس, تونس": {
   "de": "ar",
   "fr": "93, rue Muhammad V, Tunisie",
@@ -83,6 +93,11 @@
   "de": "fr",
   "ar": "جداول الأعمال والتذاكر",
   "en": "Agendas and ticketing"
+ },
+ "Ariana": {
+  "de": "fr",
+  "ar": "Ariana",
+  "en": "Ariana"
  },
  "Autre soirée": {
   "de": "fr",
@@ -344,11 +359,6 @@
   "ar": "نادي الدائرة",
   "en": "Circle Club"
  },
- "Cette semaine, Habibi Downtown change de fréquence et navigue entre les styles, les influe": {
-  "de": "fr",
-  "ar": "هذا الإسبوعِ، حابي وسط المدينة يَتغيّرُ الترددَ والملاحةَ بين النمطِ، يَأْثرُ عليهم",
-  "en": "This week, Habibi Downtown changes frequency and navigates between styles, influences them"
- },
  "Chez Soi": {
   "de": "fr",
   "ar": "في \"سلف\"",
@@ -363,6 +373,11 @@
   "de": "fr",
   "ar": "عند (زاك)",
   "en": "At Zak's"
+ },
+ "ChichBich Au Sous-Sol 12 Décembre": {
+  "de": "fr",
+  "ar": "تشيتشيبيتش في سوبست - سول 12 كانون الأول/ديسمبر",
+  "en": "ChichBich In Sub-Sol 12 December"
  },
  "China Town Resto": {
   "de": "fr",
@@ -523,6 +538,11 @@
   "de": "fr",
   "ar": "El Guitoune",
   "en": "El Guitoune"
+ },
+ "El Mouradi Hammamet": {
+  "de": "fr",
+  "ar": "El Mouradi Hammamet",
+  "en": "El Mouradi Hammamet"
  },
  "El Pacha Club": {
   "de": "fr",
@@ -694,6 +714,11 @@
   "ar": "حمدي ريدير (Instagram)",
   "en": "Hamdi RydEr (Instagram)"
  },
+ "Hammamet Sud 8052": {
+  "de": "fr",
+  "ar": "Hammamet South 8052",
+  "en": "Hammamet South 8052"
+ },
  "Havana Club": {
   "de": "fr",
   "ar": "نادي هافانا",
@@ -838,6 +863,11 @@
   "de": "fr",
   "ar": "The Farfalle Suite",
   "en": "The Farfalle Suite"
+ },
+ "La Verrière (Le sous-sol)- Café Resto": {
+  "de": "fr",
+  "ar": "La Verrière (The basement) - Café Resto",
+  "en": "La Verrière (The basement) - Café Resto"
  },
  "La Villa Beach": {
   "de": "fr",
@@ -1309,6 +1339,16 @@
   "fr": "Rywa Bande en direct",
   "ar": "Rywa Live Band"
  },
+ "Rywa Live Band SPECIAL Girls night": {
+  "de": "en",
+  "fr": "Rywa Live Band Special Girls night",
+  "ar": "ريان الحياة الفرقة الخاصة الفتيات ليلة أمس"
+ },
+ "Réveillon 2027 | el mouradi hammamet": {
+  "de": "fr",
+  "ar": "ليلة رأس السنة 2027",
+  "en": "New Year's Eve 2027"
+ },
  "Réveillon chic - Golden Carthage": {
   "de": "fr",
   "ar": "\"عشية السنة الجديدة\"",
@@ -1378,6 +1418,11 @@
   "de": "fr",
   "ar": "Smashburgers\nMutuelleville - La Marsa - Utopia\nOPEN 7/7, 11.30 a.m.-00 a.m.\nGLOVO - KOOL - YASSIR\nأفضل برجر 2024",
   "en": "Smashburgers\nMutuelleville - La Marsa - Utopia\nOPEN 7/7 , 11.30 a.m.-00 a.m.\nGLOVO - KOOL - YASSIR\nBest Burger 2024"
+ },
+ "Soirée Réveillon 2027 Saphir Palace": {
+  "de": "fr",
+  "ar": "عشية السنة الجديدة 2027 قصر سابهير",
+  "en": "New Year's Eve 2027 Sapphire Palace"
  },
  "Soirées DJ : électro, house, techno, afro, hip-hop…": {
   "de": "fr",
@@ -1474,6 +1519,21 @@
   "ar": "Teskerti",
   "en": "Teskerti"
  },
+ "The Comedy Nights": {
+  "de": "en",
+  "fr": "Les Soirées de Comédie",
+  "ar": "ليلة الكوميديا"
+ },
+ "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre": {
+  "de": "en",
+  "fr": "Les Soirées de la Comédie × Jolene – Club de la Comédie",
+  "ar": "The Comedy nights × Jolene — Comedy Club <unk> Mardi 22 décembre"
+ },
+ "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre\nThe Comedy Nights s'installe chez Jolene, le lieu incontournable de la fête à Gammarth, pour lancer son comedy club.\nUn rendez-vous par mois, une ambiance intimiste et 3 humoristes francophones qui s'enchaînent sur scène. Le line-up sera révélé très bientôt.\nRéservez votre table dès maintenant pour une soirée exceptionnelle.": {
+  "de": "fr",
+  "ar": "ليلة الكوميديا × جولين نادي الكوميديا\n\"الكوميدي ليالي\" \"مُقامة في \"جولين \"المكان الذي يجب أن يُشاهده في \"غاممارث\nاجتماع واحد في الشهر، وجو حميمي وثلاثة كوميديين يتحدثون الفرنسية يتابعون بعضهم البعض على المسرح.\nسيتم الكشف عن التسلسل قريباً جداً\nاحجزي طاولتك الآن لمساء استثنائي",
+  "en": "The Comedy Nights × Jolene – Comedy Club\nThe Comedy Nights is set up at Jolene, the must-see place at Gammarth, to launch its comedy club.\nOne meeting a month, an intimate atmosphere and three French-speaking comedians who follow each other on stage.\nThe line-up will be revealed very soon.\nBook your table now for an exceptional evening."
+ },
  "The Famous": {
   "de": "en",
   "fr": "Les Célèbres",
@@ -1559,6 +1619,11 @@
   "ar": "تونسي، المأكولات البحرية، المعكرونة، الأسماك، النبلاء، الأخطبوط",
   "en": "Tunisian, seafood, pasta, fish, nobles, octopus"
  },
+ "Tunisie": {
+  "de": "fr",
+  "ar": "تونس",
+  "en": "Tunisia"
+ },
  "Twist Tunisia": {
   "de": "fr",
   "ar": "تونس",
@@ -1579,20 +1644,40 @@
   "fr": "Unidos Club par El Pacha",
   "ar": "نادي (إل باشا)"
  },
+ "V532+42X, Ariana, Ariana": {
+  "de": "fr",
+  "ar": "V532+42X, Ariana, Ariana",
+  "en": "V532+42X, Ariana, Ariana"
+ },
  "Vape - Store": {
   "de": "fr",
   "ar": "Vape - Store",
   "en": "Vape - Store"
+ },
+ "Veuillez contacter Rezgui Voyage aux numéros suivants afin de choisir votre table avant de procéder au paiement :": {
+  "de": "fr",
+  "ar": "يرجى الاتصال بريزغي فوياج على الأرقام التالية لاختيار طاولتك قبل دفع المبلغ:",
+  "en": "Please contact Rezgui Voyage at the following numbers to choose your table before making the payment:"
  },
  "Via Mercato": {
   "de": "fr",
   "ar": "Via Mercato",
   "en": "Via Mercato"
  },
+ "Vincci Saphir Palace & Spa": {
+  "de": "fr",
+  "ar": "Vincci Sapphire Palace Spa",
+  "en": "Vincci Sapphire Palace & Spa"
+ },
  "W7CQ+4W5, Gammarth, Gammarth": {
   "de": "fr",
   "ar": "W7CQ+4W5, Gammarth, Gammarth",
   "en": "W7CQ+4W5, Gammarth, Gammarth"
+ },
+ "Yasmine Hammamet 8050": {
+  "de": "fr",
+  "ar": "Yasmine Hammamet 8050",
+  "en": "Yasmine Hammamet 8050"
  },
  "Yasmine Hammamet Bar": {
   "de": "fr",
@@ -1608,6 +1693,11 @@
   "de": "fr",
   "ar": "يوكا تونس",
   "en": "Yüka Tunis"
+ },
+ "ZANZANA : The School of Rock": {
+  "de": "en",
+  "fr": "ZANZANA : L'École de Rock",
+  "ar": "مدرسة الروك"
  },
  "burgers, chicken, fish, Italian, italian pizza, kebab, Mediterranean": {
   "de": "fr",

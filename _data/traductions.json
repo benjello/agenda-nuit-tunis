@@ -4,9 +4,9 @@
    "ar": "AKRAM MAG في حفل موسيقي",
    "en": "AKRAM MAG in concert"
   },
-  "Cette semaine, Habibi Downtown change de fréquence et navigue entre les styles, les influe": {
-   "ar": "هذا الإسبوعِ، حابي وسط المدينة يَتغيّرُ الترددَ والملاحةَ بين النمطِ، يَأْثرُ عليهم",
-   "en": "This week, Habibi Downtown changes frequency and navigates between styles, influences them"
+  "ChichBich Au Sous-Sol 12 Décembre": {
+   "ar": "تشيتشيبيتش في سوبست - سول 12 كانون الأول/ديسمبر",
+   "en": "ChichBich In Sub-Sol 12 December"
   },
   "Opening Act: kicks off Tunis Is a Frequency with a live modular set!": {
    "fr": "Acte d'ouverture : commence Tunis est une fréquence avec un ensemble modulaire en direct !",
@@ -24,6 +24,14 @@
    "fr": "Rywa Bande en direct",
    "ar": "Rywa Live Band"
   },
+  "Rywa Live Band SPECIAL Girls night": {
+   "fr": "Rywa Live Band Special Girls night",
+   "ar": "ريان الحياة الفرقة الخاصة الفتيات ليلة أمس"
+  },
+  "Réveillon 2027 | el mouradi hammamet": {
+   "ar": "ليلة رأس السنة 2027",
+   "en": "New Year's Eve 2027"
+  },
   "Réveillon chic - Golden Carthage": {
    "ar": "\"عشية السنة الجديدة\"",
    "en": "Chic New Year's Eve - Golden Carthage"
@@ -32,9 +40,21 @@
    "ar": "SAGA. ثالثا",
    "en": "SAGA. III"
   },
+  "Soirée Réveillon 2027 Saphir Palace": {
+   "ar": "عشية السنة الجديدة 2027 قصر سابهير",
+   "en": "New Year's Eve 2027 Sapphire Palace"
+  },
+  "The Comedy Nights": {
+   "fr": "Les Soirées de Comédie",
+   "ar": "ليلة الكوميديا"
+  },
   "Tri-City pres. HearThug": {
    "ar": "(تري سيتي) قريب. Hearthug",
    "en": "Tri-City near. HearThug"
+  },
+  "ZANZANA : The School of Rock": {
+   "fr": "ZANZANA : L'École de Rock",
+   "ar": "مدرسة الروك"
   }
  },
  "notices": {
@@ -48,20 +68,20 @@
    "fr": "C'est le repos de l'école, le feu!\nC'est un peu comme ça.\nCe mercredi 9 décembre, nous célébrons deux choses à la fois : une autre année autour du soleil et une autre édition de la Renaissance du Cool !\nC'est mon anniversaire, alors attendez-vous à une dose supplémentaire de bonne musique, de bonnes personnes, des grooves jazzy et, bien sûr, une petite folie d'anniversaire.\nVenez célébrer, danser, lever un verre et rendre celui-ci un peu plus spécial que d'habitude.\nUn mercredi, deux raisons de célébrer.\nDouble le fun, double le cool !",
    "ar": "عوده من الثوره - اضربه -\n?\nهذا الأربعاء، التاسع من ديسمبر، نحن نحتفل بشيئين في آن واحد: سنة أخرى حول الشمس وطبعة أخرى من إحياء البرد!\nإنه عيد ميلادي، لذا أتوقع جرعة إضافية من الموسيقى الجيدة، والناس الطيبين، و\"جازي\" وبالطبع، جنون عيد الميلاد\nتعالوا للإحتفال، ورقصوا، وارفعوا كأساً و اجعلوا هذا مميزاً أكثر من المعتاد\nيوم الأربعاء، سببين للإحتفال\nضاعف المتعة، ضاعف البرد!"
   },
-  "_events/auto/ig-habibi-downtown/2026-12-30-cette-semaine-habibi-downtown-change-de-frequence-et-navigue.md": {
-   "cle": "7f209c3a71c0",
-   "ar": "هذا الأسبوع، يغيّر (حبيبي) في وسط المدينة الترددات والملاحة بين الأساليب والنفوذ والاكتشافات.\nالمادتان\nمن الراب الفرنسي إلى إختيارات الجاز من جلسات حية إلى منزل (غروفس) و (أفرو) إلى أصوات الغجر بين (راجستان) و (أندلسيا)\nأسبوع جديد من الموسيقى والاجتماعات على السطح\nتعال، تَدْخلُ ويَتمتّعُ بالجولةِ.\nمفتوح من 4PM - دخول مجاني\nالموسيقى من 8 إم بي إلى 01: 30 صباحاً",
-   "en": "This week, Habibi Downtown changes frequency and navigates between styles, influences and discoveries.\n的\nFrom French rap to jazz selections, from live sessions to grooves house and Afro, to gypsy sounds between Rajasthan and Andalusia...\na new week of music and meetings on the rooftop.\nCome by, tune in and enjoy the ride.\nOpen from 4PM – Free entry\nMusic from 8PM to 00:30AM."
-  },
   "_events/auto/ig-kadhem/2027-01-17-kadhem.md": {
    "cle": "546ec44892b9",
    "ar": "KADEM\nالتونسية المنتجة الموسيقية\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique fashion through melodic voice and remarkable productions.\nوقد تعاون بنشاط في الموقع الإلكتروني الدولي مع عدة بطاقات معترف بها مثل ستيويوكي، وسجلات أوين، وسجلات سيونا، وشركة Astral.\nDiscography and recent releases:\nOn the Low (2026)\nإلى مكان ما يذهب (2025)\nالحبّ يَقفلُ (2024)\nالوجهة النهائية (2023)",
    "en": "KADEM\nTunisian DJ & Music Producer\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique style through melodic sounds and remarkable productions.\nActive on the international electronic scene, he has collaborated with several recognized labels such as Steyoyoke, Awen Records, Siona Records and Astral.\nDiscography and recent releases:\nOn the Low (2026)\nSomewhere To Go (2025)\nLove Lockdown (2024)\nFinal Destination (2023)"
   },
-  "_events/auto/recurrentes/2026-12-09-rywa-live-band.md": {
-   "cle": "58a3b23bf707",
-   "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
-   "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
+  "_events/auto/ig-rock-n-rolla/2026-12-09-rywa-live-band-special-girls-night.md": {
+   "cle": "467d711f4290",
+   "ar": "هذا الأربعاء، في صخور الرياضيّة، ليلة الفتيات الخاصّات\nساعة سعيدة للجعة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
+   "en": "This Wednesday, at the Rocks: Rywa Live Band/ SPECIAL Girls night\nHappy Hour for beers until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
+  },
+  "_events/auto/ig-rock-n-rolla/2026-12-10-zanzana-the-school-of-rock.md": {
+   "cle": "ce7f74a63249",
+   "ar": "هذا الخميس، مدرسة الروك\nساعة سعيدة للجعة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
+   "en": "This Thursday, ZANZANA : The School of Rock\nHappy Hour for beers until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
   },
   "_events/auto/recurrentes/2026-12-16-rywa-live-band.md": {
    "cle": "58a3b23bf707",
@@ -73,10 +93,20 @@
    "fr": "Organisé par Projet Yuki\nSAGA revient pour aller plus loin.\nUn DJ invité international rejoint certains des artistes locaux les plus talentueux pour un nouveau chapitre de son et d'énergie.\nLieu: TBA Linéaire: TBA Restez à l'écoute.",
    "ar": "Organisé par Project Yuki\nعادت (ساغا) لتأخذه أكثر\nوينضم ضيف دولي إلى بعض الفنانين المحليين الأكثر موهبة لفصل جديد من الصوت والطاقة.\nفينوا: TBA Line-up: TBA البقاء منتبهة."
   },
+  "_events/auto/teskerti/2026-12-22-the-comedy-nights.md": {
+   "cle": "d3dc780323d7",
+   "ar": "ليلة الكوميديا × جولين نادي الكوميديا\n\"الكوميدي ليالي\" \"مُقامة في \"جولين \"المكان الذي يجب أن يُشاهده في \"غاممارث\nاجتماع واحد في الشهر، وجو حميمي وثلاثة كوميديين يتحدثون الفرنسية يتابعون بعضهم البعض على المسرح.\nسيتم الكشف عن التسلسل قريباً جداً\nاحجزي طاولتك الآن لمساء استثنائي",
+   "en": "The Comedy Nights × Jolene – Comedy Club\nThe Comedy Nights is set up at Jolene, the must-see place at Gammarth, to launch its comedy club.\nOne meeting a month, an intimate atmosphere and three French-speaking comedians who follow each other on stage.\nThe line-up will be revealed very soon.\nBook your table now for an exceptional evening."
+  },
   "_events/auto/teskerti/2026-12-31-akram-mag-en-concert.md": {
    "cle": "4e28a6071c9a",
    "ar": "أمسية استثنائية للإحتفال بالانتقال إلى السنة الجديدة\nليلة احتفال وموسيقى وغازية في جو استثنائي:\nبين الأضلاع، صلصة الفطر، المشوي أو السمك، الجمبري الخبز...\nسمكتان مُختارتان (مِنْزَة أَو مَخْرِفة) ، أَخْطبُوس، قَرَب، سمكة قَطَلَة...",
    "en": "An exceptional evening to celebrate the transition to the new year!\nA night of celebration, music and gastronomy in an exceptional atmosphere with:\nBetween ribs, mushroom sauce, grilled or fish, breaded shrimp...\nTwo fish of choice (loup or dorad ), octopus, shrimp, cuttlefish..."
+  },
+  "_events/auto/tunis-events/2026-12-12-chichbich-au-sous-sol-12-decembre.md": {
+   "cle": "ee5b4dfd9e58",
+   "ar": "سيّدي، نحن ذاهبون إلى (سباسول)!\nفرقة (تشيتش بيك) الحية تصل لمساء مليء بالموسيقى، مزاج جيد ومشاركة!\nيوم السبت 12 من الساعة 00/8 إلى الساعة 00/11 لا فيريري - منضه 7 بيزو\nبالنسبة للتحفظات على شخصين، يمكنك أن تتشارك طاولة مع زوجين آخرين.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\nLOS\nو دائماً في روح الـ (سوبر سول) أمسية إحتفالية ودودة",
+   "en": "SAY, WE'RE GOING BACK TO SUBSOL!\nChichBich Live Band arrives for an evening full of music, good mood and sharing!\nLive Band Saturday December 12 From 8pm to 11pm La Verrière – Menzah 7 Bis\nNB: For reservations of 2 people, you may share your table with another couple.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\n的\nAnd always in the spirit of the Sub-Sol: a festive, friendly evening"
   },
   "_events/auto/tunis-events/2026-12-12-connivences-12-12-26.md": {
    "cle": "556b3641e78c",

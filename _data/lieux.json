@@ -3,9 +3,13 @@
   "Lafayette Tunis": "lafayette-tunis",
   "Habibi Downtown (av. de Paris, Tunis)": "habibi-downtown-av-de-paris-tunis",
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
+  "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre": "the-comedy-nights-jolene-comedy-club-mardi-22-decembre",
   "Malibu café restaurant": "malibu-cafe-restaurant",
   "Radisson Blu Tunis": "radisson-blu-tunis",
+  "El Mouradi Hammamet": "el-mouradi-hammamet",
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
+  "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
+  "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
   "AÏNA": "aina"
  },
  "carte": [
@@ -16,7 +20,7 @@
    "ville": "tunis",
    "lat": 36.81597,
    "lon": 10.30597,
-   "n": 2
+   "n": 4
   },
   {
    "slug": "lafayette-tunis",
@@ -34,6 +38,15 @@
    "ville": "tunis",
    "lat": 36.40266,
    "lon": 10.63912,
+   "n": 1
+  },
+  {
+   "slug": "el-mouradi-hammamet",
+   "nom": "El Mouradi Hammamet",
+   "type": "autre",
+   "ville": "nabeul",
+   "lat": 36.36779,
+   "lon": 10.53735,
    "n": 1
   },
   {

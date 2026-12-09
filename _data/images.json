@@ -1,62 +1,76 @@
 {
  "_bilan": {
   "autre fiche": 0,
-  "cassees": 0,
+  "cassees": 3,
   "categorie": 0,
   "copiees": 0,
-  "date": "2026-12-08T22:06:50",
-  "images": 6,
-  "lien": 0,
+  "date": "2026-12-09T19:06:18",
+  "images": 8,
+  "lien": 3,
   "lieu": 0
- },
- "assets/images/6a0ce6bb60ba.png": {
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-08T22:06:50"
- },
- "assets/images/7c3bc8565325.png": {
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-08T22:06:50"
  },
  "assets/programmes/ig-eddisco/6f6443516fdb.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-08T22:06:50"
+  "verifiee": "2026-12-09T19:06:18"
  },
  "assets/programmes/ig-habibi-downtown/0c1803e619e7.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-08T22:06:50"
- },
- "assets/programmes/ig-habibi-downtown/430a34fdda58.jpg": {
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-08T22:06:50"
+  "verifiee": "2026-12-09T19:06:18"
  },
  "assets/programmes/ig-kadhem/07440808f60b.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-08T22:06:50"
+  "verifiee": "2026-12-09T19:06:18"
+ },
+ "assets/programmes/ig-rock-n-rolla/0e27077d87c0.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-09T19:06:18"
+ },
+ "assets/programmes/ig-rock-n-rolla/8e2010bf2b44.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-09T19:06:18"
  },
  "copie:https://tunis.events/og/event/30l2e3/fr.png": "assets/images/946673c6a880.png",
  "copie:https://tunis.events/og/event/3DRWbk/fr.png": "assets/images/7c3bc8565325.png",
  "copie:https://tunis.events/og/event/8KQg0m/fr.png": "assets/images/2b90f5f83ee2.png",
  "copie:https://tunis.events/og/event/kM6jKm/fr.png": "assets/images/6a0ce6bb60ba.png",
+ "copie:https://tunis.events/og/event/kQnMNm/fr.png": "assets/images/b9b845b5e2eb.png",
  "copie:https://tunis.events/og/event/kXEQam/fr.png": "assets/images/247c3668439e.png",
  "copie:https://tunis.events/og/event/kgq4v3/fr.png": "assets/images/331c6d8f8933.png",
  "copie:https://tunis.events/og/event/klvgE3/fr.png": "assets/images/f438a6405157.png",
  "copie:https://tunis.events/og/event/mE2Ov3/fr.png": "assets/images/86836cb9615b.png",
+ "https://tunis.events/storage/101c83294154ecacd7e6443a4a8ab89f0.jpg": {
+  "detail": "HTTP 404",
+  "echecs": 1,
+  "etat": "cassee",
+  "verifiee": "2026-12-09T19:06:18"
+ },
+ "https://tunis.events/storage/5fb4578c253226ce65290ce7d97e27b6.jpg": {
+  "detail": "HTTP 404",
+  "echecs": 1,
+  "etat": "cassee",
+  "verifiee": "2026-12-09T19:06:18"
+ },
+ "https://tunis.events/storage/bbb29bf10e3510ccc774103de2a1879a5ec.jpg": {
+  "detail": "HTTP 404",
+  "echecs": 1,
+  "etat": "cassee",
+  "verifiee": "2026-12-09T19:06:18"
+ },
  "lien:https://tunis.events/events/30l2e3/connivences-211126-aina": "assets/images/946673c6a880.png",
  "lien:https://tunis.events/events/3DRWbk/connivences-121226-aina": "assets/images/7c3bc8565325.png",
  "lien:https://tunis.events/events/8KQg0m/saga-aina-aina": "assets/images/2b90f5f83ee2.png",
  "lien:https://tunis.events/events/kM6jKm/tri-city-pres-hearthug-aina": "assets/images/6a0ce6bb60ba.png",
+ "lien:https://tunis.events/events/kQnMNm/chichbich-au-sous-sol-12-decembre-la-verriere-le-sous-sol-cafe-resto": "assets/images/b9b845b5e2eb.png",
  "lien:https://tunis.events/events/kXEQam/chichbich-au-sous-sol-28-novembre-la-verriere-le-sous-sol-cafe-resto": "assets/images/247c3668439e.png",
  "lien:https://tunis.events/events/kgq4v3/chichbich-au-sous-sol-5-decembre-la-verriere-le-sous-sol-cafe-resto": "assets/images/331c6d8f8933.png",
  "lien:https://tunis.events/events/klvgE3/hyperculte-b7l9-art-centre": "assets/images/f438a6405157.png",

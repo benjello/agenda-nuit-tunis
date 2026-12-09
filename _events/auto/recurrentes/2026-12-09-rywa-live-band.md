@@ -8,6 +8,7 @@ link: "https://www.instagram.com/rocknrollagoulettepub/"
 source: "recurrentes"
 source_name: "Soirées de chaque semaine"
 ajoute: "2026-11-26"
+doublon: true
 auto: true
 ---
 
