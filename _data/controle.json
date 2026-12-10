@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "corriges": 0,
  "a_verifier": [],
  "granularite": {
@@ -99,7 +99,7 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 6
+      "n": 4
      }
     ]
    },
@@ -186,7 +186,7 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 6
+      "n": 4
      }
     ]
    },

@@ -225,11 +225,11 @@
  },
  {
   "semaine": "2026-S50",
-  "date": "2026-12-09",
-  "a_venir": 16,
-  "sept_jours": 6,
+  "date": "2026-12-10",
+  "a_venir": 14,
+  "sept_jours": 4,
   "sources_actives": 21,
-  "sources_avec_evenements": 4,
+  "sources_avec_evenements": 3,
   "sources_muettes": [
    "fb-61595612945174",
    "fb-recherche-soirees",
@@ -238,6 +238,7 @@
    "ig-echos-electrik",
    "ig-eddisco",
    "ig-fabrika",
+   "ig-habibi-downtown",
    "ig-hamdi-ryder",
    "ig-jaou-tunis",
    "ig-kadhem",
@@ -250,20 +251,19 @@
    "teskerti"
   ],
   "par_ville": {
-   "tunis": 6
+   "tunis": 4
   },
   "par_categorie": {
-   "concert": 4,
-   "club": 2
+   "concert": 3,
+   "club": 1
   },
   "par_genre": {
-   "lieu": 3,
-   "agenda": 3
+   "agenda": 3,
+   "lieu": 1
   },
   "par_source": {
-   "ig-rock-n-rolla": 2,
    "tunis-events": 2,
-   "ig-habibi-downtown": 1,
+   "ig-rock-n-rolla": 1,
    "recurrentes": 1
   }
  }

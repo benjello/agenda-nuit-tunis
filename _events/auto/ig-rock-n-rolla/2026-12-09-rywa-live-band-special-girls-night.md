@@ -10,9 +10,9 @@ source: "ig-rock-n-rolla"
 source_name: "Rock'n'Rolla La Goulette (Instagram)"
 image: "assets/programmes/ig-rock-n-rolla/8e2010bf2b44.jpg"
 ajoute: "2026-12-09"
+reservation: "+216 28 306 587"
 autres_sources: [{"name": "Soirées de chaque semaine", "link": "https://www.instagram.com/rocknrollagoulettepub/", "source": "recurrentes"}]
 auto: true
-reservation: "+216 28 306 587"
 ---
 
 Ce mercredi, au Rock’n’Rolla : Rywa Live Band/ SPECIAL Girls night🔥
