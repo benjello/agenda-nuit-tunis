@@ -25,17 +25,37 @@
   "https://teskerti.tn/evenement/akram-mag-en-concert": {
    "texte": "Une soirée exceptionnelle pour célébrer le passage à la nouvelle année !\nUne nuit de fête, de musique et de gastronomie dans une ambiance exceptionnelle avec :\nEntre côtes , sauce champignons, grillées ou poisson, crevettes panées…\nDeux poissons au choix (loup ou dorade ), poulpe, crevettes, seiche…",
    "verifie": "2026-12-07",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
+  },
+  "https://teskerti.tn/evenement/ayla-2112": {
+   "texte": "",
+   "verifie": "2026-12-10",
+   "vu": "2026-12-10"
   },
   "https://teskerti.tn/evenement/chicos-live-band": {
    "texte": "",
    "verifie": "2026-11-22",
    "vu": "2026-11-27"
   },
+  "https://teskerti.tn/evenement/forest-illusions-2212": {
+   "texte": "",
+   "verifie": "2026-12-10",
+   "vu": "2026-12-10"
+  },
   "https://teskerti.tn/evenement/generation-90-ora-club-1911": {
    "texte": "",
    "verifie": "2026-11-19",
    "vu": "2026-11-19"
+  },
+  "https://teskerti.tn/evenement/grand-mothers-mirror-2212-10h30-12h30": {
+   "texte": "",
+   "verifie": "2026-12-10",
+   "vu": "2026-12-10"
+  },
+  "https://teskerti.tn/evenement/hedgehog-candies-10h30-12h30": {
+   "texte": "",
+   "verifie": "2026-12-10",
+   "vu": "2026-12-10"
   },
   "https://teskerti.tn/evenement/hope-festival-invites-tif": {
    "texte": "HOPE Festival returns on 28 November 2026 at Carthage Thalasso, Gammarth, for a new edition.\nAlongside the live music, guests can explore a photography exhibition showcasing selected tunisian photographers’ perspectives, as well as an exhibition space featuring independent brands.",
@@ -47,9 +67,24 @@
    "verifie": "2026-12-04",
    "vu": "2026-12-10"
   },
+  "https://teskerti.tn/evenement/reveillon-2027-a-lhotel-regency-hammamet": {
+   "texte": "Veuillez contacter Rezgui Voyage aux numéros suivants afin de choisir votre table:",
+   "verifie": "2026-12-10",
+   "vu": "2026-12-10"
+  },
+  "https://teskerti.tn/evenement/reveillon-2027-a-lhotel-toskana-world": {
+   "texte": "Veuillez contacter Rezgui Voyage aux numéros suivants afin de choisir votre table:",
+   "verifie": "2026-12-10",
+   "vu": "2026-12-10"
+  },
   "https://teskerti.tn/evenement/reveillon-2027-el-mouradi-hammamet": {
    "texte": "Veuillez contacter Rezgui Voyage aux numéros suivants afin de choisir votre table avant de procéder au paiement :",
    "verifie": "2026-12-09",
+   "vu": "2026-12-10"
+  },
+  "https://teskerti.tn/evenement/reveillon-2027-hotel-golf-residence-kantaoui": {
+   "texte": "",
+   "verifie": "2026-12-10",
    "vu": "2026-12-10"
   },
   "https://teskerti.tn/evenement/reveillon-chic-golden-carthage": {
@@ -65,7 +100,17 @@
   "https://teskerti.tn/evenement/the-comedy-nights": {
    "texte": "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre\nThe Comedy Nights s'installe chez Jolene, le lieu incontournable de la fête à Gammarth, pour lancer son comedy club.\nUn rendez-vous par mois, une ambiance intimiste et 3 humoristes francophones qui s'enchaînent sur scène. Le line-up sera révélé très bientôt.\nRéservez votre table dès maintenant pour une soirée exceptionnelle.",
    "verifie": "2026-12-09",
-   "vu": "2026-12-09"
+   "vu": "2026-12-10"
+  },
+  "https://teskerti.tn/evenement/the-tale-of-the-cave-and-the-secret-of-the-night": {
+   "texte": "",
+   "verifie": "2026-12-10",
+   "vu": "2026-12-10"
+  },
+  "https://teskerti.tn/evenement/world-of-tails-2112": {
+   "texte": "",
+   "verifie": "2026-12-10",
+   "vu": "2026-12-10"
   }
  },
  "recherches": {
@@ -477,6 +522,10 @@
    "verifie": "2026-11-19",
    "vu": "2026-11-19"
   },
+  "lieux:dar-jeelen": {
+   "verifie": "2026-12-10",
+   "vu": "2026-12-10"
+  },
   "lieux:dar-ziqua": {
    "verifie": "2026-11-08",
    "vu": "2026-11-10"
@@ -487,6 +536,10 @@
   },
   "lieux:golden-carthage-tunis": {
    "verifie": "2026-12-05",
+   "vu": "2026-12-10"
+  },
+  "lieux:golf-residence-hotel": {
+   "verifie": "2026-12-10",
    "vu": "2026-12-10"
   },
   "lieux:habibi-downtown": {
@@ -505,6 +558,14 @@
    "verifie": "2026-11-22",
    "vu": "2026-11-27"
   },
+  "lieux:hotel-regency-hammamet": {
+   "verifie": "2026-12-10",
+   "vu": "2026-12-10"
+  },
+  "lieux:hotel-toskana-world-tanfous": {
+   "verifie": "2026-12-10",
+   "vu": "2026-12-10"
+  },
   "lieux:insat": {
    "langue": "fr",
    "source": "Wikipédia",
@@ -519,6 +580,10 @@
   },
   "lieux:lafayette-tunis": {
    "verifie": "2026-11-20",
+   "vu": "2026-12-10"
+  },
+  "lieux:maison-de-la-culture-de-nabeul": {
+   "verifie": "2026-12-10",
    "vu": "2026-12-10"
   },
   "lieux:malibu-cafe-restaurant": {

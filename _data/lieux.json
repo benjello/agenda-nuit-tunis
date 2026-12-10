@@ -3,16 +3,30 @@
   "Lafayette Tunis": "lafayette-tunis",
   "Habibi Downtown (av. de Paris, Tunis)": "habibi-downtown-av-de-paris-tunis",
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
+  "Maison de la culture de Nabeul": "maison-de-la-culture-de-nabeul",
+  "Dar jeelen": "dar-jeelen",
   "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre": "the-comedy-nights-jolene-comedy-club-mardi-22-decembre",
   "Malibu café restaurant": "malibu-cafe-restaurant",
   "Radisson Blu Tunis": "radisson-blu-tunis",
+  "Hotel Regency Hammamet": "hotel-regency-hammamet",
+  "Hôtel Toskana World - TANFOUS": "hotel-toskana-world-tanfous",
   "El Mouradi Hammamet": "el-mouradi-hammamet",
+  "Golf Résidence Hôtel": "golf-residence-hotel",
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
   "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
   "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
   "AÏNA": "aina"
  },
  "carte": [
+  {
+   "slug": "maison-de-la-culture-de-nabeul",
+   "nom": "Maison de la culture de Nabeul",
+   "type": "centre",
+   "ville": "nabeul",
+   "lat": 37.04804,
+   "lon": 11.01306,
+   "n": 5
+  },
   {
    "slug": "rock-n-rolla-la-goulette",
    "nom": "Rock'n'Rolla, La Goulette",
@@ -41,12 +55,30 @@
    "n": 1
   },
   {
+   "slug": "hotel-regency-hammamet",
+   "nom": "Hotel Regency Hammamet",
+   "type": "autre",
+   "ville": "nabeul",
+   "lat": 36.39916,
+   "lon": 10.57302,
+   "n": 1
+  },
+  {
    "slug": "el-mouradi-hammamet",
    "nom": "El Mouradi Hammamet",
    "type": "autre",
    "ville": "nabeul",
    "lat": 36.36779,
    "lon": 10.53735,
+   "n": 1
+  },
+  {
+   "slug": "golf-residence-hotel",
+   "nom": "Golf Résidence Hôtel",
+   "type": "autre",
+   "ville": "sousse",
+   "lat": 35.88953,
+   "lon": 10.59305,
    "n": 1
   },
   {

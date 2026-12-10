@@ -46,14 +46,14 @@
     "manques": []
    },
    "recurrentes": {
-    "n": 1,
+    "n": 2,
     "precis": 0,
     "pourcent": 0,
     "defauts": [
      {
       "code": "lien_general",
       "texte": "lien vers une page générale (programme, PDF, accueil), pas une fiche",
-      "n": 1,
+      "n": 2,
       "exemple": "Rywa Live Band"
      }
     ],
@@ -61,7 +61,7 @@
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 1
+      "n": 2
      }
     ]
    },
@@ -86,20 +86,20 @@
     ]
    },
    "teskerti": {
-    "n": 6,
-    "precis": 6,
+    "n": 15,
+    "precis": 15,
     "pourcent": 100,
     "defauts": [],
     "manques": [
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 6
+      "n": 15
      },
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 4
+      "n": 15
      }
     ]
    },
@@ -113,14 +113,14 @@
   },
   "scrapers": {
    "recurrentes": {
-    "n": 1,
+    "n": 2,
     "precis": 0,
     "pourcent": 0,
     "defauts": [
      {
       "code": "lien_general",
       "texte": "lien vers une page générale (programme, PDF, accueil), pas une fiche",
-      "n": 1,
+      "n": 2,
       "exemple": "Rywa Live Band"
      }
     ],
@@ -128,7 +128,7 @@
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 1
+      "n": 2
      }
     ]
    },
@@ -173,20 +173,20 @@
     ]
    },
    "teskerti": {
-    "n": 6,
-    "precis": 6,
+    "n": 15,
+    "precis": 15,
     "pourcent": 100,
     "defauts": [],
     "manques": [
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 6
+      "n": 15
      },
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 4
+      "n": 15
      }
     ]
    },

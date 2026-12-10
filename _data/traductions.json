@@ -8,6 +8,18 @@
    "ar": "تشيتشيبيتش في سوبست - سول 12 كانون الأول/ديسمبر",
    "en": "ChichBich In Sub-Sol 12 December"
   },
+  "Forest Illusions 22/12": {
+   "ar": "آب/أغسطس 22/12",
+   "en": "Forest Illusions 22/12"
+  },
+  "Grand mother's mirror 22/12 ( 10H30-12H30 )": {
+   "ar": "مرآة الأم الكبرى 22/12 (10: 30-12: 30)",
+   "en": "Grand mother's mirror 22/12 ( 10:30-12:30 )"
+  },
+  "Hedgehog & candies ( 10H30-12H30 )": {
+   "ar": "حلوى هيدجوغ (10H30-12H30)",
+   "en": "Hedgehog & candies ( 10H30-12H30 )"
+  },
   "Opening Act: kicks off Tunis Is a Frequency with a live modular set!": {
    "fr": "Acte d'ouverture : commence Tunis est une fréquence avec un ensemble modulaire en direct !",
    "ar": "القانون الافتتاحي: إن الركلات قبالة تونس هي تواتر مع مجموعة نموذجية حية!"
@@ -28,9 +40,21 @@
    "fr": "Rywa Live Band Special Girls night",
    "ar": "ريان الحياة الفرقة الخاصة الفتيات ليلة أمس"
   },
+  "Réveillon 2027 - Hôtel Golf Résidence Kantaoui": {
+   "ar": "Réveillon 2027 - Hotel Golf Residence Kantaoui",
+   "en": "Réveillon 2027 - Hotel Golf Residence Kantaoui"
+  },
   "Réveillon 2027 | el mouradi hammamet": {
    "ar": "ليلة رأس السنة 2027",
    "en": "New Year's Eve 2027"
+  },
+  "Réveillon 2027 à l'Hôtel Regency Hammamet": {
+   "ar": "Revelion 2027 at the Hotel Regency Hammamet",
+   "en": "Revelion 2027 at the Hotel Regency Hammamet"
+  },
+  "Réveillon 2027 à l'Hôtel Toskana World": {
+   "ar": "ليلة رأس السنة 2027 في فندق (توسكانا) العالمي",
+   "en": "New Year's Eve 2027 at the Toskana World Hotel"
   },
   "Réveillon chic - Golden Carthage": {
    "ar": "\"عشية السنة الجديدة\"",
@@ -48,9 +72,17 @@
    "fr": "Les Soirées de Comédie",
    "ar": "ليلة الكوميديا"
   },
+  "The Tale of the Cave and the Secret of the Night": {
+   "fr": "Le conte de la grotte et le secret de la nuit",
+   "ar": "قصة المقهى وسر الليل"
+  },
   "Tri-City pres. HearThug": {
    "ar": "(تري سيتي) قريب. Hearthug",
    "en": "Tri-City near. HearThug"
+  },
+  "World Of Tails 21/12": {
+   "fr": "Monde des queues 21/12",
+   "ar": "عالم التايلز 21/12"
   },
   "ZANZANA : The School of Rock": {
    "fr": "ZANZANA : L'École de Rock",
@@ -86,6 +118,11 @@
   "_events/auto/recurrentes/2026-12-16-rywa-live-band.md": {
    "cle": "58a3b23bf707",
    "ar": "الفرقة الحية كل يوم الأربعاء في رولا، ساعة سعيدة على البيرة حتى الساعة التاسعة مساء. التحفظ الموصى به",
+   "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
+  },
+  "_events/auto/recurrentes/2026-12-23-rywa-live-band.md": {
+   "cle": "58a3b23bf707",
+   "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
    "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
   },
   "_events/auto/resident-advisor/2026-12-19-saga-iii.md": {

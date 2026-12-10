@@ -13,6 +13,7 @@
  ],
  "complexe la tour blanche gammarth": null,
  "complexe le relais": null,
+ "dar jeelen": null,
  "dar ziqua zaghouan": null,
  "el mouradi hammamet": [
   36.36779,
@@ -22,6 +23,10 @@
   36.9057,
   10.3116
  ],
+ "golf residence hotel": [
+  35.88953,
+  10.59305
+ ],
  "habibi downtown av de paris tunis": null,
  "habibi downtown tunis": null,
  "habibidowntown": null,
@@ -30,6 +35,11 @@
   36.81563,
   10.17782
  ],
+ "hotel regency hammamet": [
+  36.39916,
+  10.57302
+ ],
+ "hotel toskana world tanfous": null,
  "insat tunis tunisia": [
   36.8428,
   10.19692
@@ -38,6 +48,10 @@
  "lafayette tunis": [
   36.81321,
   10.18154
+ ],
+ "maison de la culture de nabeul": [
+  37.04804,
+  11.01306
  ],
  "malibu cafe restaurant": null,
  "montreal": [

@@ -49,6 +49,11 @@
   "fr": "32 approches pour les chèvres, Tunisie",
   "en": "32 goat approaches, Tunisia"
  },
+ "44, Sqaq Messatra 8000 Nabeul, Tunisia": {
+  "de": "fr",
+  "ar": "44, Sq Messatra 8000 Nabeul, Tunisia",
+  "en": "44, Sqaq Messatra 8000 Nabeul, Tunisia"
+ },
  "49 شارع الحبيب بورقيبة": {
   "de": "ar",
   "fr": "49, rue Habib, Burjebah",
@@ -123,6 +128,16 @@
   "de": "fr",
   "ar": "Habib Bourguiba Avenue, El Jem",
   "en": "Habib Bourguiba Avenue, El Jem"
+ },
+ "Avenue Hedi Chaker": {
+  "de": "fr",
+  "ar": "Hedi Chaker Avenue",
+  "en": "Hedi Chaker Avenue"
+ },
+ "Avenue Hedi Chaker, Nabeul‎": {
+  "de": "fr",
+  "ar": "Hedi Chaker Avenue, Nabeul",
+  "en": "Hedi Chaker Avenue, Nabeul"
  },
  "Avenue Hédi Nouira, Ennasr 2": {
   "de": "fr",
@@ -479,6 +494,11 @@
   "ar": "دار سيباستيان، حمممت",
   "en": "Dar Sébastien, Hammamet"
  },
+ "Dar jeelen": {
+  "de": "fr",
+  "ar": "دار جيلين",
+  "en": "Dar jeelen"
+ },
  "Disco Galaxy": {
   "de": "fr",
   "ar": "Disco Galaxy",
@@ -619,6 +639,11 @@
   "ar": "العودة إلى الوراء",
   "en": "Flash Back"
  },
+ "Forest Illusions 22/12": {
+  "de": "fr",
+  "ar": "آب/أغسطس 22/12",
+  "en": "Forest Illusions 22/12"
+ },
  "French, Italian, Tunisian": {
   "de": "fr",
   "ar": "الفرنسية والإيطالية وتونسية",
@@ -669,6 +694,11 @@
   "ar": "Golf Bräu",
   "en": "Golf Bräu"
  },
+ "Golf Résidence Hôtel": {
+  "de": "fr",
+  "ar": "Golf Residence Hotel",
+  "en": "Golf Residence Hotel"
+ },
  "Grand Italia": {
   "de": "fr",
   "ar": "غراند إيطاليا",
@@ -683,6 +713,11 @@
   "de": "fr",
   "ar": "تونس الكبرى (باردو، الوردية، العمران، الموروج)",
   "en": "Greater Tunis (Bardo, El Ouardia, El Omrane, El Mourouj...)"
+ },
+ "Grand mother's mirror 22/12 ( 10H30-12H30 )": {
+  "de": "fr",
+  "ar": "مرآة الأم الكبرى 22/12 (10: 30-12: 30)",
+  "en": "Grand mother's mirror 22/12 ( 10:30-12:30 )"
  },
  "HOPE Festival returns on 28 November 2026 at Carthage Thalasso, Gammarth, for a new edition.\nAlongside the live music, guests can explore a photography exhibition showcasing selected tunisian photographers’ perspectives, as well as an exhibition space featuring independent brands.": {
   "de": "en",
@@ -719,15 +754,35 @@
   "ar": "Hammamet South 8052",
   "en": "Hammamet South 8052"
  },
+ "Hammamet sud": {
+  "de": "fr",
+  "ar": "South Hammamet",
+  "en": "South Hammamet"
+ },
  "Havana Club": {
   "de": "fr",
   "ar": "نادي هافانا",
   "en": "Havana Club"
  },
+ "Hedgehog & candies ( 10H30-12H30 )": {
+  "de": "fr",
+  "ar": "حلوى هيدجوغ (10H30-12H30)",
+  "en": "Hedgehog & candies ( 10H30-12H30 )"
+ },
+ "Hotel Regency Hammamet": {
+  "de": "fr",
+  "ar": "Hotel Regency Hammamet",
+  "en": "Hotel Regency Hammamet"
+ },
  "Hugo Rafael Martínez Poveda, né en 1941 à Moniquirá et mort le 22 mars 2020 à Bogota, est un policier colombien, directeur de l’unité spéciale Bloc de recherche, créée à la fin des années 80 pour abattre le narcotrafiquant colombien Pablo Escobar.": {
   "de": "fr",
   "ar": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar.",
   "en": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar."
+ },
+ "Hôtel Toskana World - TANFOUS": {
+  "de": "fr",
+  "ar": "Toskana World Hotel - TANFOUS",
+  "en": "Toskana World Hotel - TANFOUS"
  },
  "IT'S FRIDAY THE 13TH IDO 7AGUI KROLIK ORLOK SHAKIRA YASMIN SUN NOV 13 10PM - 4AM STEPS SOUSSE TICKETS LINK IN BIO ARTWORK NXOITXA": {
   "de": "en",
@@ -1044,6 +1099,11 @@
   "ar": "البيت الأزرق",
   "en": "Blue House"
  },
+ "Maison de la culture de Nabeul": {
+  "de": "fr",
+  "ar": "Nabeul Culture House",
+  "en": "Nabeul Culture House"
+ },
  "Malibu café restaurant": {
   "de": "fr",
   "ar": "مطعم قهوة ماليبو",
@@ -1344,10 +1404,25 @@
   "fr": "Rywa Live Band Special Girls night",
   "ar": "ريان الحياة الفرقة الخاصة الفتيات ليلة أمس"
  },
+ "Réveillon 2027 - Hôtel Golf Résidence Kantaoui": {
+  "de": "fr",
+  "ar": "Réveillon 2027 - Hotel Golf Residence Kantaoui",
+  "en": "Réveillon 2027 - Hotel Golf Residence Kantaoui"
+ },
  "Réveillon 2027 | el mouradi hammamet": {
   "de": "fr",
   "ar": "ليلة رأس السنة 2027",
   "en": "New Year's Eve 2027"
+ },
+ "Réveillon 2027 à l'Hôtel Regency Hammamet": {
+  "de": "fr",
+  "ar": "Revelion 2027 at the Hotel Regency Hammamet",
+  "en": "Revelion 2027 at the Hotel Regency Hammamet"
+ },
+ "Réveillon 2027 à l'Hôtel Toskana World": {
+  "de": "fr",
+  "ar": "ليلة رأس السنة 2027 في فندق (توسكانا) العالمي",
+  "en": "New Year's Eve 2027 at the Toskana World Hotel"
  },
  "Réveillon chic - Golden Carthage": {
   "de": "fr",
@@ -1459,6 +1534,11 @@
   "ar": "Foam",
   "en": "Foam"
  },
+ "Sqaq Messatra 8000 Nabeul": {
+  "de": "fr",
+  "ar": "Sq Messatra 8000 Nabeul",
+  "en": "Sqaq Messatra 8000 Nabeul"
+ },
  "Stand-up": {
   "de": "fr",
   "ar": "الاستعداد",
@@ -1564,6 +1644,11 @@
   "fr": "Le Club de la famille Sunset",
   "ar": "نادي عائلة (سنت)"
  },
+ "The Tale of the Cave and the Secret of the Night": {
+  "de": "en",
+  "fr": "Le conte de la grotte et le secret de la nuit",
+  "ar": "قصة المقهى وسر الليل"
+ },
  "Théâtre": {
   "de": "fr",
   "ar": "المسرح",
@@ -1584,6 +1669,11 @@
   "ar": "ToNight Tunis: the agenda of the night المساهمة في تنمية البنجيلو/البدلة من جدول الأعمال عن طريق إنشاء حساب عن جيت هوب.",
   "en": "ToNight Tunis: the agenda of the night. Contribute to benjello/agenda-nuit-tunis development by creating an account on GitHub."
  },
+ "Touristic Zone Port El Kantaoui 4086 Port El Kantaoui": {
+  "de": "fr",
+  "ar": "Touristic Zone Port El Kantaoui 4086 Port El Kantaoui",
+  "en": "Touristic Zone Port El Kantaoui 4086 Port El Kantaoui"
+ },
  "Tozeriana Restaurant - café": {
   "de": "fr",
   "ar": "مطاعم تورزيانا - مقهى",
@@ -1598,6 +1688,11 @@
   "de": "fr",
   "ar": "ثلاثمائة وستون",
   "en": "Three hundred and sixty"
+ },
+ "Tunisia": {
+  "de": "fr",
+  "ar": "تونس",
+  "en": "Tunisia"
  },
  "Tunisia Comedy Festival (Instagram)": {
   "de": "en",
@@ -1659,6 +1754,11 @@
   "ar": "يرجى الاتصال بريزغي فوياج على الأرقام التالية لاختيار طاولتك قبل دفع المبلغ:",
   "en": "Please contact Rezgui Voyage at the following numbers to choose your table before making the payment:"
  },
+ "Veuillez contacter Rezgui Voyage aux numéros suivants afin de choisir votre table:": {
+  "de": "fr",
+  "ar": "يرجى الاتصال بريزغي فوياج لاختيار طاولتك:",
+  "en": "Please contact Rezgui Voyage to choose your table:"
+ },
  "Via Mercato": {
   "de": "fr",
   "ar": "Via Mercato",
@@ -1673,6 +1773,11 @@
   "de": "fr",
   "ar": "W7CQ+4W5, Gammarth, Gammarth",
   "en": "W7CQ+4W5, Gammarth, Gammarth"
+ },
+ "World Of Tails 21/12": {
+  "de": "en",
+  "fr": "Monde des queues 21/12",
+  "ar": "عالم التايلز 21/12"
  },
  "Yasmine Hammamet 8050": {
   "de": "fr",
@@ -1698,6 +1803,11 @@
   "de": "en",
   "fr": "ZANZANA : L'École de Rock",
   "ar": "مدرسة الروك"
+ },
+ "Zone touristique Hammamet sud": {
+  "de": "fr",
+  "ar": "منطقة السياحة حمممت جنوبا",
+  "en": "Tourist area Hammamet South"
  },
  "burgers, chicken, fish, Italian, italian pizza, kebab, Mediterranean": {
   "de": "fr",
