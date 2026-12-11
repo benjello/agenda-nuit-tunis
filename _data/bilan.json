@@ -225,11 +225,11 @@
  },
  {
   "semaine": "2026-S50",
-  "date": "2026-12-10",
-  "a_venir": 24,
-  "sept_jours": 4,
+  "date": "2026-12-11",
+  "a_venir": 23,
+  "sept_jours": 3,
   "sources_actives": 21,
-  "sources_avec_evenements": 3,
+  "sources_avec_evenements": 2,
   "sources_muettes": [
    "fb-61595612945174",
    "fb-recherche-soirees",
@@ -244,6 +244,7 @@
    "ig-kadhem",
    "ig-nf-event",
    "ig-osiris-djerba",
+   "ig-rock-n-rolla",
    "ig-techno-tunisia",
    "ig-tn-techno-community",
    "ig-tunisia-comedy-festival",
@@ -251,19 +252,17 @@
    "teskerti"
   ],
   "par_ville": {
-   "tunis": 4
+   "tunis": 3
   },
   "par_categorie": {
-   "concert": 3,
+   "concert": 2,
    "club": 1
   },
   "par_genre": {
-   "agenda": 3,
-   "lieu": 1
+   "agenda": 3
   },
   "par_source": {
    "tunis-events": 2,
-   "ig-rock-n-rolla": 1,
    "recurrentes": 1
   }
  }
