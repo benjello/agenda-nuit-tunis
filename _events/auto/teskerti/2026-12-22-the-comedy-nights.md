@@ -4,7 +4,7 @@ date: 2026-12-22 21:45
 venue: "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre"
 ville: "tunis"
 category: "humour"
-price: "À partir de 220 DT"
+price: "À partir de 55 DT"
 link: "https://teskerti.tn/evenement/the-comedy-nights"
 source: "teskerti"
 source_name: "Teskerti"

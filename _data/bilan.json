@@ -226,10 +226,10 @@
  {
   "semaine": "2026-S50",
   "date": "2026-12-11",
-  "a_venir": 23,
-  "sept_jours": 3,
+  "a_venir": 26,
+  "sept_jours": 4,
   "sources_actives": 21,
-  "sources_avec_evenements": 2,
+  "sources_avec_evenements": 3,
   "sources_muettes": [
    "fb-61595612945174",
    "fb-recherche-soirees",
@@ -241,7 +241,6 @@
    "ig-habibi-downtown",
    "ig-hamdi-ryder",
    "ig-jaou-tunis",
-   "ig-kadhem",
    "ig-nf-event",
    "ig-osiris-djerba",
    "ig-rock-n-rolla",
@@ -252,17 +251,19 @@
    "teskerti"
   ],
   "par_ville": {
-   "tunis": 3
+   "tunis": 4
   },
   "par_categorie": {
-   "concert": 2,
-   "club": 1
+   "club": 2,
+   "concert": 2
   },
   "par_genre": {
-   "agenda": 3
+   "agenda": 3,
+   "collectif": 1
   },
   "par_source": {
    "tunis-events": 2,
+   "ig-kadhem": 1,
    "recurrentes": 1
   }
  }

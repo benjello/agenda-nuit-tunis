@@ -7,15 +7,18 @@
   "Dar jeelen": "dar-jeelen",
   "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre": "the-comedy-nights-jolene-comedy-club-mardi-22-decembre",
   "Malibu café restaurant": "malibu-cafe-restaurant",
+  "La Perle du Lac": "la-perle-du-lac",
   "Radisson Blu Tunis": "radisson-blu-tunis",
   "Hotel Regency Hammamet": "hotel-regency-hammamet",
   "Hôtel Toskana World - TANFOUS": "hotel-toskana-world-tanfous",
   "El Mouradi Hammamet": "el-mouradi-hammamet",
   "Golf Résidence Hôtel": "golf-residence-hotel",
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
+  "complexe le relais": "complexe-le-relais",
   "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
   "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
-  "AÏNA": "aina"
+  "AÏNA": "aina",
+  "Restaurant L’italien": "restaurant-litalien"
  },
  "carte": [
   {
@@ -43,6 +46,15 @@
    "ville": "tunis",
    "lat": 36.81321,
    "lon": 10.18154,
+   "n": 1
+  },
+  {
+   "slug": "la-perle-du-lac",
+   "nom": "La Perle du Lac",
+   "type": "autre",
+   "ville": "tunis",
+   "lat": 36.84707,
+   "lon": 10.27254,
    "n": 1
   },
   {

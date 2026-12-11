@@ -8,6 +8,10 @@
    "ar": "تشيتشيبيتش في سوبست - سول 12 كانون الأول/ديسمبر",
    "en": "ChichBich In Sub-Sol 12 December"
   },
+  "Dîner Gala 2027 | familiale et sans alcool": {
+   "ar": "Gala 2027-Family Alcohol-Free Dinner",
+   "en": "Gala 2027-Family Alcohol-Free Dinner"
+  },
   "Forest Illusions 22/12": {
    "ar": "آب/أغسطس 22/12",
    "en": "Forest Illusions 22/12"
@@ -19,6 +23,10 @@
   "Hedgehog & candies ( 10H30-12H30 )": {
    "ar": "حلوى هيدجوغ (10H30-12H30)",
    "en": "Hedgehog & candies ( 10H30-12H30 )"
+  },
+  "It’s been a while, Tunisia Excited to be back!": {
+   "ar": "لقد مر وقت طويل، لقد سعدت تونس بالعودة",
+   "en": "It的s been a while, Tunisia Excited to be back!"
   },
   "Opening Act: kicks off Tunis Is a Frequency with a live modular set!": {
    "fr": "Acte d'ouverture : commence Tunis est une fréquence avec un ensemble modulaire en direct !",
@@ -60,13 +68,17 @@
    "ar": "\"عشية السنة الجديدة\"",
    "en": "Chic New Year's Eve - Golden Carthage"
   },
-  "SAGA. III": {
-   "ar": "SAGA. ثالثا",
-   "en": "SAGA. III"
+  "SAGA - L'Italien [ DAY EVENT ]": {
+   "ar": "(ساغا) - الإيطالية [يوم العطلة]",
+   "en": "SAGA - The Italian [ DAY EVENT ]"
   },
   "Soirée Réveillon 2027 Saphir Palace": {
    "ar": "عشية السنة الجديدة 2027 قصر سابهير",
    "en": "New Year's Eve 2027 Sapphire Palace"
+  },
+  "Soirée reveillon 2027 | ora club": {
+   "ar": "Evening reveillon 2027",
+   "en": "Evening reveillon 2027"
   },
   "The Comedy Nights": {
    "fr": "Les Soirées de Comédie",
@@ -100,6 +112,11 @@
    "fr": "C'est le repos de l'école, le feu!\nC'est un peu comme ça.\nCe mercredi 9 décembre, nous célébrons deux choses à la fois : une autre année autour du soleil et une autre édition de la Renaissance du Cool !\nC'est mon anniversaire, alors attendez-vous à une dose supplémentaire de bonne musique, de bonnes personnes, des grooves jazzy et, bien sûr, une petite folie d'anniversaire.\nVenez célébrer, danser, lever un verre et rendre celui-ci un peu plus spécial que d'habitude.\nUn mercredi, deux raisons de célébrer.\nDouble le fun, double le cool !",
    "ar": "عوده من الثوره - اضربه -\n?\nهذا الأربعاء، التاسع من ديسمبر، نحن نحتفل بشيئين في آن واحد: سنة أخرى حول الشمس وطبعة أخرى من إحياء البرد!\nإنه عيد ميلادي، لذا أتوقع جرعة إضافية من الموسيقى الجيدة، والناس الطيبين، و\"جازي\" وبالطبع، جنون عيد الميلاد\nتعالوا للإحتفال، ورقصوا، وارفعوا كأساً و اجعلوا هذا مميزاً أكثر من المعتاد\nيوم الأربعاء، سببين للإحتفال\nضاعف المتعة، ضاعف البرد!"
   },
+  "_events/auto/ig-kadhem/2026-12-18-its-been-a-while-tunisia-excited-to-be-back.md": {
+   "cle": "e61e54b239b5",
+   "fr": "Ça faisait un moment, Tunisie -Excite d'être de retour !\nPrésenter ma sortie sur @lelantusrecords avec une sortie exclusive sur @steps.club.sousse la semaine prochaine\n18 décembre\nRendez-vous sur le dancefloor",
+   "ar": "لقد مر وقت طويل، تونس راضية عن العودة\nعرض إطلاقي على @lelantusrecords مع حفل إطلاق حصري على @steps.club.sousse الأسبوع المقبل\n18 كانون الأول/ديسمبر\nأراك في قاعة الرقص"
+  },
   "_events/auto/ig-kadhem/2027-01-17-kadhem.md": {
    "cle": "546ec44892b9",
    "ar": "KADEM\nالتونسية المنتجة الموسيقية\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique fashion through melodic voice and remarkable productions.\nوقد تعاون بنشاط في الموقع الإلكتروني الدولي مع عدة بطاقات معترف بها مثل ستيويوكي، وسجلات أوين، وسجلات سيونا، وشركة Astral.\nDiscography and recent releases:\nOn the Low (2026)\nإلى مكان ما يذهب (2025)\nالحبّ يَقفلُ (2024)\nالوجهة النهائية (2023)",
@@ -125,11 +142,6 @@
    "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
    "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
   },
-  "_events/auto/resident-advisor/2026-12-19-saga-iii.md": {
-   "cle": "02370343f4a7",
-   "fr": "Organisé par Projet Yuki\nSAGA revient pour aller plus loin.\nUn DJ invité international rejoint certains des artistes locaux les plus talentueux pour un nouveau chapitre de son et d'énergie.\nLieu: TBA Linéaire: TBA Restez à l'écoute.",
-   "ar": "Organisé par Project Yuki\nعادت (ساغا) لتأخذه أكثر\nوينضم ضيف دولي إلى بعض الفنانين المحليين الأكثر موهبة لفصل جديد من الصوت والطاقة.\nفينوا: TBA Line-up: TBA البقاء منتبهة."
-  },
   "_events/auto/teskerti/2026-12-22-the-comedy-nights.md": {
    "cle": "d3dc780323d7",
    "ar": "ليلة الكوميديا × جولين نادي الكوميديا\n\"الكوميدي ليالي\" \"مُقامة في \"جولين \"المكان الذي يجب أن يُشاهده في \"غاممارث\nاجتماع واحد في الشهر، وجو حميمي وثلاثة كوميديين يتحدثون الفرنسية يتابعون بعضهم البعض على المسرح.\nسيتم الكشف عن التسلسل قريباً جداً\nاحجزي طاولتك الآن لمساء استثنائي",
@@ -140,6 +152,11 @@
    "ar": "أمسية استثنائية للإحتفال بالانتقال إلى السنة الجديدة\nليلة احتفال وموسيقى وغازية في جو استثنائي:\nبين الأضلاع، صلصة الفطر، المشوي أو السمك، الجمبري الخبز...\nسمكتان مُختارتان (مِنْزَة أَو مَخْرِفة) ، أَخْطبُوس، قَرَب، سمكة قَطَلَة...",
    "en": "An exceptional evening to celebrate the transition to the new year!\nA night of celebration, music and gastronomy in an exceptional atmosphere with:\nBetween ribs, mushroom sauce, grilled or fish, breaded shrimp...\nTwo fish of choice (loup or dorad ), octopus, shrimp, cuttlefish..."
   },
+  "_events/auto/teskerti/2026-12-31-diner-gala-2027-familiale-et-sans-alcool.md": {
+   "cle": "8e470c8f32c9",
+   "ar": "الاحتفال بعشية العام الجديد 2027 مع (سيوريت إيفنس)\nليلة عائلية، إحتفالية وغير كحولية، محاكاة من قبل فنانين رائعين ومفاجئات جميلة.\nاستمتعوا بحفلة عشاء رويالية موقعة من قِبل طاهينا: مداخل الغورمت، طبقين من الإختيار، و حلوى لذيذة.\nالموسيقى و الفلك و العاطفة للترحيب بالعام الجديد في الجمال",
+   "en": "Celebrate New Year's Eve 2027 with SEURETTE EVENTS!\nA family evening, festive and non-alcoholic, animated by great artists and beautiful surprises.\nEnjoy a Royal Dinner signed by our chef: gourmet entrances, two dishes of choice and a delicious dessert.\nMusic, gastronomy and conviviality to welcome the new year in beauty!"
+  },
   "_events/auto/tunis-events/2026-12-12-chichbich-au-sous-sol-12-decembre.md": {
    "cle": "ee5b4dfd9e58",
    "ar": "سيّدي، نحن ذاهبون إلى (سباسول)!\nفرقة (تشيتش بيك) الحية تصل لمساء مليء بالموسيقى، مزاج جيد ومشاركة!\nيوم السبت 12 من الساعة 00/8 إلى الساعة 00/11 لا فيريري - منضه 7 بيزو\nبالنسبة للتحفظات على شخصين، يمكنك أن تتشارك طاولة مع زوجين آخرين.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\nLOS\nو دائماً في روح الـ (سوبر سول) أمسية إحتفالية ودودة",
@@ -149,6 +166,11 @@
    "cle": "556b3641e78c",
    "fr": "Les connivences reviennent à Tunis.\nUn rassemblement hivernal intime à Aïna, réunissant des fréquences électroniques profondes, des rainures minimales et de l'énergie partagée jusqu'à tard.\n12 décembre 22:00–04:00:00 Aïna Tunis\nLinéarité (A à Z)\nEmine\nGusik\nMélkart\nMoez\nSofi aux épices\nConnivences est une série de musique électronique indépendante dédiée à la création d'expériences de dancefloor proches et à la mise en valeur d'authentiques sélecteurs locaux et internationaux.\nPour garder l'ambiance intime, la capacité à Aïna Tunis est strictement limitée.",
    "ar": "تعود المواثيق إلى تونس.\nتجمع شتاء حميم في آينا، يجمع معا ترددات إلكترونية عميقة، وقليل من الشموع، وطاقة مشتركة حتى وقت متأخر.\nSAT <unk> December 12 <unk> 22:00-04:00 <unk> Aïna Tunis\nرتب )ألف - ز(\nEmine\nGusik\nMelkart\nMoez\nSpicy Sofi\nإن المواثيق عبارة عن سلسلة موسيقية إلكترونية مستقلة مكرسة لخلق تجارب راقصة قريبة من القاع وتسليط الضوء على المختارين المحليين والدوليين الحقيقيين.\nوللحفاظ على اليقظة، فإن القدرة في أينا تونس محدودة للغاية."
+  },
+  "_events/auto/tunis-events/2026-12-19-saga-l-italien-day-event.md": {
+   "cle": "4720e502545e",
+   "ar": "SAGA, 19 DecemberEMBER Restaurant The Italian Gammarth, The White TowerMILKYFIRAS KOBI B2B LUIGINADs FORMIQTAGIR",
+   "en": "SAGA, 19 DECEMBERRestaurant The Italian Gammarth, The White TowerMILKYFIRAS KOBBI B2B LUIGINÄDS FORMIQTAGIR"
   },
   "_events/auto/tunis-events/2026-12-23-tri-city-pres-hearthug.md": {
    "cle": "fb1f0c2367bd",

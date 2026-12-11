@@ -25,7 +25,7 @@
   "https://teskerti.tn/evenement/akram-mag-en-concert": {
    "texte": "Une soirée exceptionnelle pour célébrer le passage à la nouvelle année !\nUne nuit de fête, de musique et de gastronomie dans une ambiance exceptionnelle avec :\nEntre côtes , sauce champignons, grillées ou poisson, crevettes panées…\nDeux poissons au choix (loup ou dorade ), poulpe, crevettes, seiche…",
    "verifie": "2026-12-07",
-   "vu": "2026-12-10"
+   "vu": "2026-12-11"
   },
   "https://teskerti.tn/evenement/ayla-2112": {
    "texte": "",
@@ -36,6 +36,11 @@
    "texte": "",
    "verifie": "2026-11-22",
    "vu": "2026-11-27"
+  },
+  "https://teskerti.tn/evenement/diner-gala-2027-familiale-et-sans-alcool": {
+   "texte": "Célébrez le Réveillon 2027 avec SOEURETTE EVENTS ! Une soirée familiale, festive et sans alcool, animée par de grands artistes et de belles surprises.\nSavourez un Dîner Royal signé par notre chef : des entrées gourmandes, deux plats au choix et un délicieux dessert.\nMusique, gastronomie et convivialité pour accueillir la nouvelle année en beauté !",
+   "verifie": "2026-12-11",
+   "vu": "2026-12-11"
   },
   "https://teskerti.tn/evenement/forest-illusions-2212": {
    "texte": "",
@@ -92,6 +97,11 @@
    "verifie": "2026-12-05",
    "vu": "2026-12-11"
   },
+  "https://teskerti.tn/evenement/soiree-reveillon-2027-ora-club": {
+   "texte": "",
+   "verifie": "2026-12-11",
+   "vu": "2026-12-11"
+  },
   "https://teskerti.tn/evenement/soiree-reveillon-2027-saphir-palace": {
    "texte": "Veuillez contacter Rezgui Voyage aux numéros suivants afin de choisir votre table avant de procéder au paiement :",
    "verifie": "2026-12-09",
@@ -100,7 +110,7 @@
   "https://teskerti.tn/evenement/the-comedy-nights": {
    "texte": "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre\nThe Comedy Nights s'installe chez Jolene, le lieu incontournable de la fête à Gammarth, pour lancer son comedy club.\nUn rendez-vous par mois, une ambiance intimiste et 3 humoristes francophones qui s'enchaînent sur scène. Le line-up sera révélé très bientôt.\nRéservez votre table dès maintenant pour une soirée exceptionnelle.",
    "verifie": "2026-12-09",
-   "vu": "2026-12-10"
+   "vu": "2026-12-11"
   },
   "https://teskerti.tn/evenement/the-tale-of-the-cave-and-the-secret-of-the-night": {
    "texte": "",
@@ -520,7 +530,7 @@
   },
   "lieux:complexe-le-relais": {
    "verifie": "2026-11-19",
-   "vu": "2026-11-19"
+   "vu": "2026-12-11"
   },
   "lieux:dar-jeelen": {
    "verifie": "2026-12-10",
@@ -574,6 +584,10 @@
    "verifie": "2026-11-08",
    "vu": "2026-11-08"
   },
+  "lieux:la-perle-du-lac": {
+   "verifie": "2026-12-11",
+   "vu": "2026-12-11"
+  },
   "lieux:la-verriere-cafe-resto": {
    "verifie": "2026-11-18",
    "vu": "2026-12-11"
@@ -612,6 +626,10 @@
   },
   "lieux:radisson-blu-tunis": {
    "verifie": "2026-12-04",
+   "vu": "2026-12-11"
+  },
+  "lieux:restaurant-litalien": {
+   "verifie": "2026-12-11",
    "vu": "2026-12-11"
   },
   "lieux:rock-n-rolla": {

@@ -119,6 +119,11 @@
   "ar": "مناطق أخرى",
   "en": "Other regions"
  },
+ "Av. Taieb Mhiri": {
+  "de": "fr",
+  "ar": "Av. Taieb Mhiri",
+  "en": "Av. Taieb Mhiri"
+ },
  "Avenue Fattouma Bourguiba": {
   "de": "fr",
   "ar": "Avenue Fattouma Bourguiba",
@@ -238,6 +243,16 @@
   "de": "fr",
   "ar": "حانات الموسيقى، حانات، صقور، أسطح، بعد الألعاب",
   "en": "Music bars, pubs, lounges, rooftops, afterworks"
+ },
+ "Bd Cheikh Zayed": {
+  "de": "fr",
+  "ar": "Bd Sheikh Zayed",
+  "en": "Bd Sheikh Zayed"
+ },
+ "Bd Cheikh Zayed, Tunis 1053": {
+  "de": "fr",
+  "ar": "Bd Sheikh Zayed, Tunis 1053",
+  "en": "Bd Sheikh Zayed, Tunis 1053"
  },
  "Beach Bar": {
   "de": "fr",
@@ -469,6 +484,11 @@
   "ar": "حانة مريحة",
   "en": "Cozy bar"
  },
+ "Célébrez le Réveillon 2027 avec SOEURETTE EVENTS ! Une soirée familiale, festive et sans alcool, animée par de grands artistes et de belles surprises.\nSavourez un Dîner Royal signé par notre chef : des entrées gourmandes, deux plats au choix et un délicieux dessert.\nMusique, gastronomie et convivialité pour accueillir la nouvelle année en beauté !": {
+  "de": "fr",
+  "ar": "الاحتفال بعشية العام الجديد 2027 مع (سيوريت إيفنس)\nليلة عائلية، إحتفالية وغير كحولية، محاكاة من قبل فنانين رائعين ومفاجئات جميلة.\nاستمتعوا بحفلة عشاء رويالية موقعة من قِبل طاهينا: مداخل الغورمت، طبقين من الإختيار، و حلوى لذيذة.\nالموسيقى و الفلك و العاطفة للترحيب بالعام الجديد في الجمال",
+  "en": "Celebrate New Year's Eve 2027 with SEURETTE EVENTS!\nA family evening, festive and non-alcoholic, animated by great artists and beautiful surprises.\nEnjoy a Royal Dinner signed by our chef: gourmet entrances, two dishes of choice and a delicious dessert.\nMusic, gastronomy and conviviality to welcome the new year in beauty!"
+ },
  "Côté Jardin": {
   "de": "fr",
   "ar": "جانب الحديقة",
@@ -528,6 +548,11 @@
   "de": "fr",
   "ar": "الوفود الإقليمية للثقافة",
   "en": "Regional delegations of culture"
+ },
+ "Dîner Gala 2027 | familiale et sans alcool": {
+  "de": "fr",
+  "ar": "Gala 2027-Family Alcohol-Free Dinner",
+  "en": "Gala 2027-Family Alcohol-Free Dinner"
  },
  "Eddisco Records (Instagram)": {
   "de": "fr",
@@ -779,6 +804,16 @@
   "ar": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar.",
   "en": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar."
  },
+ "Hôtel La Tour Blanche": {
+  "de": "fr",
+  "ar": "Hotel La Tour Blanche",
+  "en": "Hotel La Tour Blanche"
+ },
+ "Hôtel La Tour Blanche, Av. Taieb Mhiri, Gammarth 2070, Gammarth": {
+  "de": "fr",
+  "ar": "Hotel La Tour Blanche, Av. Taieb Mhiri, Gammarth 2070, Gammarth",
+  "en": "Hotel La Tour Blanche, Av. Taieb Mhiri, Gammarth 2070, Gammarth"
+ },
  "Hôtel Toskana World - TANFOUS": {
   "de": "fr",
   "ar": "Toskana World Hotel - TANFOUS",
@@ -803,6 +838,11 @@
   "de": "fr",
   "ar": "International, French, Mediterranean",
   "en": "International, French, Mediterranean"
+ },
+ "It’s been a while, Tunisia Excited to be back!": {
+  "de": "fr",
+  "ar": "لقد مر وقت طويل، لقد سعدت تونس بالعودة",
+  "en": "It的s been a while, Tunisia Excited to be back!"
  },
  "Jaou Tunis (Instagram)": {
   "de": "fr",
@@ -884,10 +924,20 @@
   "ar": "الكهف",
   "en": "The Cave"
  },
+ "La Marsa 2070": {
+  "de": "fr",
+  "ar": "La Marsa 2070",
+  "en": "La Marsa 2070"
+ },
  "La Perla Beach": {
   "de": "fr",
   "ar": "\"بيولا بيتش\"",
   "en": "The Perla Beach"
+ },
+ "La Perle du Lac": {
+  "de": "fr",
+  "ar": "لؤلؤة البحيرة",
+  "en": "The Pearl of the Lake"
  },
  "La Piazza": {
   "de": "fr",
@@ -1344,6 +1394,11 @@
   "ar": "Restaurant Le Regal",
   "en": "Restaurant Le Regal"
  },
+ "Restaurant L’italien": {
+  "de": "fr",
+  "ar": "مطعم إيطالي",
+  "en": "Italian restaurant"
+ },
  "Restaurant Ton Ton": {
   "de": "fr",
   "ar": "مطعم تون تون",
@@ -1378,6 +1433,16 @@
   "de": "fr",
   "ar": "Route 66 Menzah 6",
   "en": "Route 66 Menzah 6"
+ },
+ "Route de Gammarth": {
+  "de": "fr",
+  "ar": "Gammarth Road",
+  "en": "Gammarth Road"
+ },
+ "Route de Gammarth, La Marsa 2070": {
+  "de": "fr",
+  "ar": "Gammarth Road, La Marsa 2070",
+  "en": "Gammarth Road, La Marsa 2070"
  },
  "Route de la Plage": {
   "de": "fr",
@@ -1429,10 +1494,10 @@
   "ar": "\"عشية السنة الجديدة\"",
   "en": "Chic New Year's Eve - Golden Carthage"
  },
- "SAGA. III": {
+ "SAGA - L'Italien [ DAY EVENT ]": {
   "de": "fr",
-  "ar": "SAGA. ثالثا",
-  "en": "SAGA. III"
+  "ar": "(ساغا) - الإيطالية [يوم العطلة]",
+  "en": "SAGA - The Italian [ DAY EVENT ]"
  },
  "Salsa Disco Djerba": {
   "de": "fr",
@@ -1498,6 +1563,11 @@
   "de": "fr",
   "ar": "عشية السنة الجديدة 2027 قصر سابهير",
   "en": "New Year's Eve 2027 Sapphire Palace"
+ },
+ "Soirée reveillon 2027 | ora club": {
+  "de": "fr",
+  "ar": "Evening reveillon 2027",
+  "en": "Evening reveillon 2027"
  },
  "Soirées DJ : électro, house, techno, afro, hip-hop…": {
   "de": "fr",
@@ -1838,6 +1908,11 @@
   "de": "fr",
   "ar": "شطائر، شطائر",
   "en": "burgers, sandwiches"
+ },
+ "complexe le relais": {
+  "de": "fr",
+  "ar": "عمليات النقل المعقدة",
+  "en": "complex relay"
  },
  "crêpes, breakfast, French": {
   "de": "fr",
