@@ -125,7 +125,7 @@
   genre: collectif
   scraper: instagram
   categorie: club
-  actif: true
+  actif: false  # pause : silencieuse depuis 14 jours ou plus (décision de Mahdi du 12 décembre 2026, #15) : remettre à true pour relire
   tous_les_jours: 3
   options:
     compte: downtown.vibes.world
@@ -232,7 +232,7 @@
   genre: collectif
   scraper: facebook_programmes
   categorie: soundsystem
-  actif: true
+  actif: false  # pause : silencieuse depuis 14 jours ou plus (décision de Mahdi du 12 décembre 2026, #15) : remettre à true pour relire
   tous_les_jours: 3
   options:
     page: https://www.facebook.com/profile.php?id=61595612945174
@@ -249,7 +249,7 @@
   genre: collectif
   scraper: instagram
   categorie: festival
-  actif: true
+  actif: false  # pause : silencieuse depuis 14 jours ou plus (décision de Mahdi du 12 décembre 2026, #15) : remettre à true pour relire
   tous_les_jours: 3
   options:
     compte: echos.electrik
@@ -264,7 +264,7 @@
   genre: festival
   scraper: instagram
   categorie: festival
-  actif: true
+  actif: false  # pause : silencieuse depuis 14 jours ou plus (décision de Mahdi du 12 décembre 2026, #15) : remettre à true pour relire
   tous_les_jours: 3
   options:
     compte: fabrika_festival
@@ -279,7 +279,7 @@
   genre: festival
   scraper: instagram
   categorie: festival
-  actif: true
+  actif: false  # pause : silencieuse depuis 14 jours ou plus (décision de Mahdi du 12 décembre 2026, #15) : remettre à true pour relire
   tous_les_jours: 3
   options:
     compte: jaoutunis
@@ -294,7 +294,7 @@
   genre: agenda
   scraper: facebook
   categorie: autre
-  actif: true
+  actif: false  # pause : silencieuse depuis 14 jours ou plus (décision de Mahdi du 12 décembre 2026, #15) : remettre à true pour relire
   tous_les_jours: 2
   options:
     recherche:
@@ -318,7 +318,7 @@
   genre: lieu
   scraper: instagram
   categorie: discotheque
-  actif: true
+  actif: false  # pause : silencieuse depuis 14 jours ou plus (décision de Mahdi du 12 décembre 2026, #15) : remettre à true pour relire
   tous_les_jours: 3
   options:
     compte: calypsotunisiaofficial
@@ -364,7 +364,7 @@
   genre: collectif
   scraper: instagram
   categorie: club
-  actif: true
+  actif: false  # pause : silencieuse depuis 14 jours ou plus (décision de Mahdi du 12 décembre 2026, #15) : remettre à true pour relire
   tous_les_jours: 3
   options:
     compte: tn.techno.community
@@ -379,7 +379,7 @@
   genre: collectif
   scraper: instagram
   categorie: club
-  actif: true
+  actif: false  # pause : silencieuse depuis 14 jours ou plus (décision de Mahdi du 12 décembre 2026, #15) : remettre à true pour relire
   tous_les_jours: 3
   options:
     compte: technotunisia
@@ -394,7 +394,7 @@
   genre: festival
   scraper: instagram
   categorie: humour
-  actif: true
+  actif: false  # pause : silencieuse depuis 14 jours ou plus (décision de Mahdi du 12 décembre 2026, #15) : remettre à true pour relire
   tous_les_jours: 3
   options:
     compte: tunisia_comedy_festival
