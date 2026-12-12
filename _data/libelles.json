@@ -99,10 +99,10 @@
   "ar": "جداول الأعمال والتذاكر",
   "en": "Agendas and ticketing"
  },
- "Ariana": {
-  "de": "fr",
-  "ar": "Ariana",
-  "en": "Ariana"
+ "An experience built on connection, emotion, and pure energy. A night where people come tog": {
+  "de": "en",
+  "fr": "Une expérience construite sur la connexion, l'émotion et l'énergie pure. Une nuit où les gens viennent",
+  "ar": "تجربة مبنية على التواصل والعاطفة والطاقة النقية ليلة يأتي الناس فيها"
  },
  "Autre soirée": {
   "de": "fr",
@@ -349,11 +349,6 @@
   "ar": "نادي كاليبسو هاممت",
   "en": "Calypso Club Hammamet"
  },
- "Calypso Club Hammamet (Instagram)": {
-  "de": "fr",
-  "ar": "نادي كاليبسو حميمت (Instagram)",
-  "en": "Calypso Club Hammamet (Instagram)"
- },
  "Captain's bar": {
   "de": "fr",
   "ar": "حانة الكابتن",
@@ -403,11 +398,6 @@
   "de": "fr",
   "ar": "عند (زاك)",
   "en": "At Zak's"
- },
- "ChichBich Au Sous-Sol 12 Décembre": {
-  "de": "fr",
-  "ar": "تشيتشيبيتش في سوبست - سول 12 كانون الأول/ديسمبر",
-  "en": "ChichBich In Sub-Sol 12 December"
  },
  "China Town Resto": {
   "de": "fr",
@@ -539,11 +529,6 @@
   "ar": "الرمز",
   "en": "Discotheque"
  },
- "Downtown Vibes (Instagram)": {
-  "de": "fr",
-  "ar": "فيبيز وسط المدينة (Instagram)",
-  "en": "Downtown Vibes (Instagram)"
- },
  "Délégations régionales de la culture": {
   "de": "fr",
   "ar": "الوفود الإقليمية للثقافة",
@@ -613,11 +598,6 @@
   "de": "fr",
   "ar": "حانة المساء",
   "en": "Evening bar"
- },
- "Fabrika festival (Instagram)": {
-  "de": "en",
-  "fr": "Fabrika festival (Instagram)",
-  "ar": "مهرجان فابريكا (Instagram)"
  },
  "Family Bar": {
   "de": "fr",
@@ -759,16 +739,6 @@
   "ar": "Habi Downtown, Instagram",
   "en": "Habibi Downtown, Instagram"
  },
- "Habibi Downtown (av. de Paris": {
-  "de": "fr",
-  "ar": "(هابي داون تاون) of Paris",
-  "en": "Habibi Downtown (av. of Paris"
- },
- "Habibi Downtown (av. de Paris, Tunis)": {
-  "de": "fr",
-  "ar": "(هابي داون تاون) باريس، تونس",
-  "en": "Habibi Downtown (av. Paris, Tunis)"
- },
  "Hamdi RydEr (Instagram)": {
   "de": "fr",
   "ar": "حمدي ريدير (Instagram)",
@@ -843,11 +813,6 @@
   "de": "fr",
   "ar": "لقد مر وقت طويل، لقد سعدت تونس بالعودة",
   "en": "It的s been a while, Tunisia Excited to be back!"
- },
- "Jaou Tunis (Instagram)": {
-  "de": "fr",
-  "ar": "Jaou Tunis (Instagram)",
-  "en": "Jaou Tunis (Instagram)"
  },
  "Japanese, sushi": {
   "de": "fr",
@@ -969,11 +934,6 @@
   "ar": "The Farfalle Suite",
   "en": "The Farfalle Suite"
  },
- "La Verrière (Le sous-sol)- Café Resto": {
-  "de": "fr",
-  "ar": "La Verrière (The basement) - Café Resto",
-  "en": "La Verrière (The basement) - Café Resto"
- },
  "La Villa Beach": {
   "de": "fr",
   "ar": "Villa Beach",
@@ -988,11 +948,6 @@
   "de": "fr",
   "ar": "غرفة الطعام",
   "en": "The dining room"
- },
- "Lafayette Tunis": {
-  "de": "fr",
-  "ar": "Lafayette Tunis",
-  "en": "Lafayette Tunis"
  },
  "Laroussi & Stacy Beach": {
   "de": "fr",
@@ -1259,11 +1214,6 @@
   "ar": "الطائر الأزرق",
   "en": "Blue bird"
  },
- "Opening Act: kicks off Tunis Is a Frequency with a live modular set!": {
-  "de": "en",
-  "fr": "Acte d'ouverture : commence Tunis est une fréquence avec un ensemble modulaire en direct !",
-  "ar": "القانون الافتتاحي: إن الركلات قبالة تونس هي تواتر مع مجموعة نموذجية حية!"
- },
  "Osiris Club Djerba": {
   "de": "fr",
   "ar": "نادي أوزيريس ديربا",
@@ -1343,11 +1293,6 @@
   "de": "fr",
   "ar": "قناديل رمضان",
   "en": "Qanadil Ramadan"
- },
- "REBIRTH OF THE COOL DOUBLE THE FUN!": {
-  "de": "en",
-  "fr": "Le repos du coin fait le feu !",
-  "ar": "! إعادة الحشد تُدمّر"
  },
  "Radisson Blu Tunis": {
   "de": "fr",
@@ -1464,11 +1409,6 @@
   "fr": "Rywa Bande en direct",
   "ar": "Rywa Live Band"
  },
- "Rywa Live Band SPECIAL Girls night": {
-  "de": "en",
-  "fr": "Rywa Live Band Special Girls night",
-  "ar": "ريان الحياة الفرقة الخاصة الفتيات ليلة أمس"
- },
  "Réveillon 2027 - Hôtel Golf Résidence Kantaoui": {
   "de": "fr",
   "ar": "Réveillon 2027 - Hotel Golf Residence Kantaoui",
@@ -1503,6 +1443,11 @@
   "de": "fr",
   "ar": "Salsa Disco Djerba",
   "en": "Salsa Disco Djerba"
+ },
+ "Samediiii ! HIGH GAIN LIVE": {
+  "de": "en",
+  "fr": "Mêmes ! ÉLEVÉE EN VIGUEUR",
+  "ar": "(سـامـديـج) HIGH GAIN LIVE"
  },
  "Saveurs créatives, ambiance authentique. Bienvenue à L’Imprévu. By l’aromate\nRéservation +21693207204": {
   "de": "en",
@@ -1619,11 +1564,6 @@
   "ar": "الوقوف والكوميديا في المساء",
   "en": "Stand-up and comedy in the evening"
  },
- "Steppers Sound System": {
-  "de": "fr",
-  "ar": "النظام الصوتي",
-  "en": "Steppers Sound System"
- },
  "Sud (Djerba, Gabès, Tozeur…)": {
   "de": "fr",
   "ar": "جنوب (ديربا، غابس، توزور)",
@@ -1658,11 +1598,6 @@
   "de": "fr",
   "ar": "حانة تاو سوشي",
   "en": "Tao Sushi bar"
- },
- "Techno Tunisia (Instagram)": {
-  "de": "fr",
-  "ar": "Techno Tunisia (Instagram)",
-  "en": "Techno Tunisia (Instagram)"
  },
  "Teskerti": {
   "de": "fr",
@@ -1764,16 +1699,6 @@
   "ar": "تونس",
   "en": "Tunisia"
  },
- "Tunisia Comedy Festival (Instagram)": {
-  "de": "en",
-  "fr": "Festival de la comédie tunisienne (Instagram)",
-  "ar": "مهرجان كوميدي تونس (Instagram)"
- },
- "Tunisian Techno Community (Instagram)": {
-  "de": "fr",
-  "ar": "الطائفة التونسية للتكنولوجيا (Instagram)",
-  "en": "Tunisian Techno Community (Instagram)"
- },
  "Tunisian, French": {
   "de": "fr",
   "ar": "تونس، الفرنسية",
@@ -1809,10 +1734,10 @@
   "fr": "Unidos Club par El Pacha",
   "ar": "نادي (إل باشا)"
  },
- "V532+42X, Ariana, Ariana": {
+ "VENUE: habibidowntown_": {
   "de": "fr",
-  "ar": "V532+42X, Ariana, Ariana",
-  "en": "V532+42X, Ariana, Ariana"
+  "ar": "VENUE: habibidowntown_",
+  "en": "VENUE: habibidowntown_"
  },
  "Vape - Store": {
   "de": "fr",
@@ -1868,11 +1793,6 @@
   "de": "fr",
   "ar": "يوكا تونس",
   "en": "Yüka Tunis"
- },
- "ZANZANA : The School of Rock": {
-  "de": "en",
-  "fr": "ZANZANA : L'École de Rock",
-  "ar": "مدرسة الروك"
  },
  "Zone touristique Hammamet sud": {
   "de": "fr",
@@ -2043,16 +1963,6 @@
   "de": "fr",
   "ar": "رطبة",
   "en": "wet flamingo"
- },
- "Échos Électrik (Instagram)": {
-  "de": "fr",
-  "ar": "Echos Electrok (Instagram)",
-  "en": "Echos Electrok (Instagram)"
- },
- "Événements Facebook (recherche « soirées »)": {
-  "de": "fr",
-  "ar": "أحداث فيسبوك (البحث عن مغامرات)",
-  "en": "Facebook events (search \"Events\")"
  },
  "ساحة فرحات حشاد, سوسة": {
   "de": "ar",

@@ -4,9 +4,9 @@
    "ar": "AKRAM MAG في حفل موسيقي",
    "en": "AKRAM MAG in concert"
   },
-  "ChichBich Au Sous-Sol 12 Décembre": {
-   "ar": "تشيتشيبيتش في سوبست - سول 12 كانون الأول/ديسمبر",
-   "en": "ChichBich In Sub-Sol 12 December"
+  "An experience built on connection, emotion, and pure energy. A night where people come tog": {
+   "fr": "Une expérience construite sur la connexion, l'émotion et l'énergie pure. Une nuit où les gens viennent",
+   "ar": "تجربة مبنية على التواصل والعاطفة والطاقة النقية ليلة يأتي الناس فيها"
   },
   "Dîner Gala 2027 | familiale et sans alcool": {
    "ar": "Gala 2027-Family Alcohol-Free Dinner",
@@ -28,14 +28,6 @@
    "ar": "لقد مر وقت طويل، لقد سعدت تونس بالعودة",
    "en": "It的s been a while, Tunisia Excited to be back!"
   },
-  "Opening Act: kicks off Tunis Is a Frequency with a live modular set!": {
-   "fr": "Acte d'ouverture : commence Tunis est une fréquence avec un ensemble modulaire en direct !",
-   "ar": "القانون الافتتاحي: إن الركلات قبالة تونس هي تواتر مع مجموعة نموذجية حية!"
-  },
-  "REBIRTH OF THE COOL DOUBLE THE FUN!": {
-   "fr": "Le repos du coin fait le feu !",
-   "ar": "! إعادة الحشد تُدمّر"
-  },
   "Ramy Ayach": {
    "ar": "Ramy Ayach",
    "en": "Ramy Ayach"
@@ -43,10 +35,6 @@
   "Rywa Live Band": {
    "fr": "Rywa Bande en direct",
    "ar": "Rywa Live Band"
-  },
-  "Rywa Live Band SPECIAL Girls night": {
-   "fr": "Rywa Live Band Special Girls night",
-   "ar": "ريان الحياة الفرقة الخاصة الفتيات ليلة أمس"
   },
   "Réveillon 2027 - Hôtel Golf Résidence Kantaoui": {
    "ar": "Réveillon 2027 - Hotel Golf Residence Kantaoui",
@@ -72,6 +60,10 @@
    "ar": "(ساغا) - الإيطالية [يوم العطلة]",
    "en": "SAGA - The Italian [ DAY EVENT ]"
   },
+  "Samediiii ! HIGH GAIN LIVE": {
+   "fr": "Mêmes ! ÉLEVÉE EN VIGUEUR",
+   "ar": "(سـامـديـج) HIGH GAIN LIVE"
+  },
   "Soirée Réveillon 2027 Saphir Palace": {
    "ar": "عشية السنة الجديدة 2027 قصر سابهير",
    "en": "New Year's Eve 2027 Sapphire Palace"
@@ -95,22 +87,13 @@
   "World Of Tails 21/12": {
    "fr": "Monde des queues 21/12",
    "ar": "عالم التايلز 21/12"
-  },
-  "ZANZANA : The School of Rock": {
-   "fr": "ZANZANA : L'École de Rock",
-   "ar": "مدرسة الروك"
   }
  },
  "notices": {
-  "_events/auto/ig-eddisco/2026-12-26-opening-act-kicks-off-tunis-is-a-frequency-with-a-live-modul.md": {
-   "cle": "4bb8c56f7a80",
-   "fr": "L'acte d'ouverture : @blitz.40s lance Tunis est une fréquence avec un ensemble modulaire en direct !\nCurated by @eddisco_records - Hôted by @lecurie.tn\nLiens de billets dans la bio\nSamedi 5 décembre 2026\nUn billet.\nUne nuit.\nCinq lieux.\nUne fréquence.\n* *\nLafayette Tunis\nTunis est une fréquence !\nUn festival multi-places par Tunis Nouveau Club.\n\\#TunisIsAFrequency #TnNvClb #Tunis #ElectronicMusic #TunisianScene",
-   "ar": "القانون الافتتاحي: @blitz.40s يركل من تونس هو تواتر مع مجموعة نموذجية حية!\nمن إعداد @eddisco_records - Hosted by @lecurie.tn\n<unk> Tickets link in the bio <unk>\nالسبت 5 ديسمبر 2026\nتذكرة واحدة\nليلة واحدة\nخمسة أماكن\nتردد واحد\n?\n<unk> Lafayette Tunis\n\"تونس\" هي التردد!\nA Festival multi-venues by Tunis Nouveau Club.\n#TunisIsAFrequency #TnvClb #Tunis #ElectronicMusic #TunisianScene"
-  },
-  "_events/auto/ig-habibi-downtown/2026-12-09-rebirth-of-the-cool-double-the-fun.md": {
-   "cle": "23f33308db19",
-   "fr": "C'est le repos de l'école, le feu!\nC'est un peu comme ça.\nCe mercredi 9 décembre, nous célébrons deux choses à la fois : une autre année autour du soleil et une autre édition de la Renaissance du Cool !\nC'est mon anniversaire, alors attendez-vous à une dose supplémentaire de bonne musique, de bonnes personnes, des grooves jazzy et, bien sûr, une petite folie d'anniversaire.\nVenez célébrer, danser, lever un verre et rendre celui-ci un peu plus spécial que d'habitude.\nUn mercredi, deux raisons de célébrer.\nDouble le fun, double le cool !",
-   "ar": "عوده من الثوره - اضربه -\n?\nهذا الأربعاء، التاسع من ديسمبر، نحن نحتفل بشيئين في آن واحد: سنة أخرى حول الشمس وطبعة أخرى من إحياء البرد!\nإنه عيد ميلادي، لذا أتوقع جرعة إضافية من الموسيقى الجيدة، والناس الطيبين، و\"جازي\" وبالطبع، جنون عيد الميلاد\nتعالوا للإحتفال، ورقصوا، وارفعوا كأساً و اجعلوا هذا مميزاً أكثر من المعتاد\nيوم الأربعاء، سببين للإحتفال\nضاعف المتعة، ضاعف البرد!"
+  "_events/auto/ig-habibi-downtown/2026-12-19-an-experience-built-on-connection-emotion-and-pure-energy-a-.md": {
+   "cle": "621b765eb4b5",
+   "fr": "Une expérience construite sur la connexion, l'émotion et l'énergie pure.\nUne nuit où les gens se réunissent, lâchent, et ressentent quelque chose.\nCe samedi 19 décembre, nous apportons l'énergie à Habibi Downtown pour une nuit de musique, de mouvement et d'union.\n► VENUE: @habibidowntown_\n49, avenue Habib Bourguiba, Tunis\nOuverture des portes à 16 heures\nEntrée libre\nLa musique commence à 20h",
+   "ar": "تجربة مبنية على التواصل والعاطفة والطاقة النقية\nليلة يأتي فيها الناس معا، ترك، والشعور شيء.\nهذا السبت، ١٩ كانون الأول/ديسمبر، نجلب الطاقة إلى حابي داونتا في ليلة من الموسيقى والحركة والتآزر.\n<unk> VENUE: @habibidowntown_\n49, Avenue Habib Bourguiba, Tunis\nالباب مفتوح في 4 دقائق\n<unk> Free Entry\nالموسيقى تبدأ في الثامنة مساءً"
   },
   "_events/auto/ig-kadhem/2026-12-18-its-been-a-while-tunisia-excited-to-be-back.md": {
    "cle": "e61e54b239b5",
@@ -122,15 +105,10 @@
    "ar": "KADEM\nالتونسية المنتجة الموسيقية\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique fashion through melodic voice and remarkable productions.\nوقد تعاون بنشاط في الموقع الإلكتروني الدولي مع عدة بطاقات معترف بها مثل ستيويوكي، وسجلات أوين، وسجلات سيونا، وشركة Astral.\nDiscography and recent releases:\nOn the Low (2026)\nإلى مكان ما يذهب (2025)\nالحبّ يَقفلُ (2024)\nالوجهة النهائية (2023)",
    "en": "KADEM\nTunisian DJ & Music Producer\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique style through melodic sounds and remarkable productions.\nActive on the international electronic scene, he has collaborated with several recognized labels such as Steyoyoke, Awen Records, Siona Records and Astral.\nDiscography and recent releases:\nOn the Low (2026)\nSomewhere To Go (2025)\nLove Lockdown (2024)\nFinal Destination (2023)"
   },
-  "_events/auto/ig-rock-n-rolla/2026-12-09-rywa-live-band-special-girls-night.md": {
-   "cle": "467d711f4290",
-   "ar": "هذا الأربعاء، في صخور الرياضيّة، ليلة الفتيات الخاصّات\nساعة سعيدة للجعة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
-   "en": "This Wednesday, at the Rocks: Rywa Live Band/ SPECIAL Girls night\nHappy Hour for beers until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
-  },
-  "_events/auto/ig-rock-n-rolla/2026-12-10-zanzana-the-school-of-rock.md": {
-   "cle": "ce7f74a63249",
-   "ar": "هذا الخميس، مدرسة الروك\nساعة سعيدة للجعة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
-   "en": "This Thursday, ZANZANA : The School of Rock\nHappy Hour for beers until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
+  "_events/auto/ig-rock-n-rolla/2026-12-12-samediiii-high-gain-live.md": {
+   "cle": "d51485adbe8f",
+   "ar": "السبت الثالث!\nHIGH GAIN LIVE\nساعة سعيدة للجعة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
+   "en": "Saturdayiii!\nHIGH GAIN LIVE\nHappy Hour for beers until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
   },
   "_events/auto/recurrentes/2026-12-16-rywa-live-band.md": {
    "cle": "58a3b23bf707",
@@ -156,11 +134,6 @@
    "cle": "8e470c8f32c9",
    "ar": "الاحتفال بعشية العام الجديد 2027 مع (سيوريت إيفنس)\nليلة عائلية، إحتفالية وغير كحولية، محاكاة من قبل فنانين رائعين ومفاجئات جميلة.\nاستمتعوا بحفلة عشاء رويالية موقعة من قِبل طاهينا: مداخل الغورمت، طبقين من الإختيار، و حلوى لذيذة.\nالموسيقى و الفلك و العاطفة للترحيب بالعام الجديد في الجمال",
    "en": "Celebrate New Year's Eve 2027 with SEURETTE EVENTS!\nA family evening, festive and non-alcoholic, animated by great artists and beautiful surprises.\nEnjoy a Royal Dinner signed by our chef: gourmet entrances, two dishes of choice and a delicious dessert.\nMusic, gastronomy and conviviality to welcome the new year in beauty!"
-  },
-  "_events/auto/tunis-events/2026-12-12-chichbich-au-sous-sol-12-decembre.md": {
-   "cle": "ee5b4dfd9e58",
-   "ar": "سيّدي، نحن ذاهبون إلى (سباسول)!\nفرقة (تشيتش بيك) الحية تصل لمساء مليء بالموسيقى، مزاج جيد ومشاركة!\nيوم السبت 12 من الساعة 00/8 إلى الساعة 00/11 لا فيريري - منضه 7 بيزو\nبالنسبة للتحفظات على شخصين، يمكنك أن تتشارك طاولة مع زوجين آخرين.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\nLOS\nو دائماً في روح الـ (سوبر سول) أمسية إحتفالية ودودة",
-   "en": "SAY, WE'RE GOING BACK TO SUBSOL!\nChichBich Live Band arrives for an evening full of music, good mood and sharing!\nLive Band Saturday December 12 From 8pm to 11pm La Verrière – Menzah 7 Bis\nNB: For reservations of 2 people, you may share your table with another couple.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\n的\nAnd always in the spirit of the Sub-Sol: a festive, friendly evening"
   },
   "_events/auto/tunis-events/2026-12-12-connivences-12-12-26.md": {
    "cle": "556b3641e78c",

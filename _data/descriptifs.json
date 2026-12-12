@@ -25,7 +25,7 @@
   "https://teskerti.tn/evenement/akram-mag-en-concert": {
    "texte": "Une soirée exceptionnelle pour célébrer le passage à la nouvelle année !\nUne nuit de fête, de musique et de gastronomie dans une ambiance exceptionnelle avec :\nEntre côtes , sauce champignons, grillées ou poisson, crevettes panées…\nDeux poissons au choix (loup ou dorade ), poulpe, crevettes, seiche…",
    "verifie": "2026-12-07",
-   "vu": "2026-12-11"
+   "vu": "2026-12-12"
   },
   "https://teskerti.tn/evenement/ayla-2112": {
    "texte": "",
@@ -40,7 +40,7 @@
   "https://teskerti.tn/evenement/diner-gala-2027-familiale-et-sans-alcool": {
    "texte": "Célébrez le Réveillon 2027 avec SOEURETTE EVENTS ! Une soirée familiale, festive et sans alcool, animée par de grands artistes et de belles surprises.\nSavourez un Dîner Royal signé par notre chef : des entrées gourmandes, deux plats au choix et un délicieux dessert.\nMusique, gastronomie et convivialité pour accueillir la nouvelle année en beauté !",
    "verifie": "2026-12-11",
-   "vu": "2026-12-11"
+   "vu": "2026-12-12"
   },
   "https://teskerti.tn/evenement/forest-illusions-2212": {
    "texte": "",
@@ -110,7 +110,7 @@
   "https://teskerti.tn/evenement/the-comedy-nights": {
    "texte": "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre\nThe Comedy Nights s'installe chez Jolene, le lieu incontournable de la fête à Gammarth, pour lancer son comedy club.\nUn rendez-vous par mois, une ambiance intimiste et 3 humoristes francophones qui s'enchaînent sur scène. Le line-up sera révélé très bientôt.\nRéservez votre table dès maintenant pour une soirée exceptionnelle.",
    "verifie": "2026-12-09",
-   "vu": "2026-12-11"
+   "vu": "2026-12-12"
   },
   "https://teskerti.tn/evenement/the-tale-of-the-cave-and-the-secret-of-the-night": {
    "texte": "",
@@ -651,6 +651,10 @@
   "lieux:utica-union-tun-the-ind-trade-art": {
    "verifie": "2026-11-08",
    "vu": "2026-11-08"
+  },
+  "lieux:venue-habibidowntown": {
+   "verifie": "2026-12-12",
+   "vu": "2026-12-12"
   },
   "lieux:vincci-saphir-palace-spa": {
    "verifie": "2026-12-09",

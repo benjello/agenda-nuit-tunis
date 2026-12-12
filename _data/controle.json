@@ -1,22 +1,32 @@
 {
  "date": "2026-12-12",
  "corriges": 0,
- "a_verifier": [],
+ "a_verifier": [
+  {
+   "fichier": "ig-habibi-downtown/2026-12-19-an-experience-built-on-connection-emotion-and-pure-energy-a-.md",
+   "source": "ig-habibi-downtown",
+   "titre": "An experience built on connection, emotion, and pure energy. A night where people come tog",
+   "date": "2026-12-19",
+   "lien": "https://www.instagram.com/p/Dg28pAKIYwa/",
+   "problemes": [
+    "titre trop long (début d'une légende ?)"
+   ]
+  }
+ ],
  "granularite": {
   "sources": {
-   "ig-eddisco": {
-    "n": 1,
-    "precis": 1,
-    "pourcent": 100,
-    "defauts": [],
-    "manques": []
-   },
    "ig-habibi-downtown": {
     "n": 1,
     "precis": 1,
     "pourcent": 100,
     "defauts": [],
-    "manques": []
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 1
+     }
+    ]
    },
    "ig-kadhem": {
     "n": 2,
@@ -39,8 +49,8 @@
     ]
    },
    "ig-rock-n-rolla": {
-    "n": 2,
-    "precis": 2,
+    "n": 1,
+    "precis": 1,
     "pourcent": 100,
     "defauts": [],
     "manques": []
@@ -79,13 +89,13 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 14
+      "n": 17
      }
     ]
    },
    "tunis-events": {
-    "n": 4,
-    "precis": 4,
+    "n": 3,
+    "precis": 3,
     "pourcent": 100,
     "defauts": [],
     "manques": []
@@ -113,9 +123,9 @@
     ]
    },
    "instagram": {
-    "n": 6,
-    "precis": 4,
-    "pourcent": 67,
+    "n": 4,
+    "precis": 2,
+    "pourcent": 50,
     "defauts": [
      {
       "code": "lieu_vague",
@@ -128,7 +138,7 @@
      {
       "code": "sans_heure",
       "texte": "heure",
-      "n": 2
+      "n": 3
      }
     ]
    },
@@ -146,13 +156,13 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 14
+      "n": 17
      }
     ]
    },
    "tunis_events": {
-    "n": 4,
-    "precis": 4,
+    "n": 3,
+    "precis": 3,
     "pourcent": 100,
     "defauts": [],
     "manques": []

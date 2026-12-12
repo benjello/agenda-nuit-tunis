@@ -1,7 +1,6 @@
 {
  "index": {
-  "Lafayette Tunis": "lafayette-tunis",
-  "Habibi Downtown (av. de Paris, Tunis)": "habibi-downtown-av-de-paris-tunis",
+  "VENUE: habibidowntown_": "venue-habibidowntown",
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
   "Maison de la culture de Nabeul": "maison-de-la-culture-de-nabeul",
   "Dar jeelen": "dar-jeelen",
@@ -16,7 +15,6 @@
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
   "complexe le relais": "complexe-le-relais",
   "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
-  "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
   "AÏNA": "aina",
   "Restaurant L’italien": "restaurant-litalien"
  },
@@ -37,16 +35,7 @@
    "ville": "tunis",
    "lat": 36.81597,
    "lon": 10.30597,
-   "n": 4
-  },
-  {
-   "slug": "lafayette-tunis",
-   "nom": "Lafayette Tunis",
-   "type": "autre",
-   "ville": "tunis",
-   "lat": 36.81321,
-   "lon": 10.18154,
-   "n": 1
+   "n": 3
   },
   {
    "slug": "la-perle-du-lac",
