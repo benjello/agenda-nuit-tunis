@@ -225,9 +225,9 @@
  },
  {
   "semaine": "2026-S50",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "a_venir": 26,
-  "sept_jours": 4,
+  "sept_jours": 5,
   "sources_actives": 21,
   "sources_avec_evenements": 3,
   "sources_muettes": [
@@ -251,18 +251,18 @@
    "teskerti"
   ],
   "par_ville": {
-   "tunis": 4
+   "tunis": 5
   },
   "par_categorie": {
-   "club": 2,
+   "club": 3,
    "concert": 2
   },
   "par_genre": {
-   "agenda": 3,
+   "agenda": 4,
    "collectif": 1
   },
   "par_source": {
-   "tunis-events": 2,
+   "tunis-events": 3,
    "ig-kadhem": 1,
    "recurrentes": 1
   }
