@@ -1,55 +1,37 @@
 {
  "_bilan": {
   "autre fiche": 0,
-  "cassees": 0,
+  "cassees": 2,
   "categorie": 0,
   "copiees": 0,
-  "date": "2026-12-13T02:22:33",
-  "images": 7,
-  "lien": 0,
+  "date": "2026-12-13T20:00:37",
+  "images": 6,
+  "lien": 2,
   "lieu": 0
- },
- "assets/images/3dab5fe7c669.png": {
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-13T02:22:33"
- },
- "assets/images/6a0ce6bb60ba.png": {
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-13T02:22:33"
- },
- "assets/images/7c3bc8565325.png": {
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-13T02:22:33"
  },
  "assets/programmes/ig-habibi-downtown/38189c56bbd9.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-13T02:22:33"
+  "verifiee": "2026-12-13T20:00:37"
  },
  "assets/programmes/ig-kadhem/07440808f60b.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-13T02:22:33"
+  "verifiee": "2026-12-13T20:00:37"
  },
  "assets/programmes/ig-kadhem/96b8a5321fd1.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-13T02:22:33"
+  "verifiee": "2026-12-13T20:00:37"
  },
  "assets/programmes/ig-rock-n-rolla/09c84444b35d.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-13T02:22:33"
+  "verifiee": "2026-12-13T20:00:37"
  },
  "copie:https://tunis.events/og/event/30l2e3/fr.png": "assets/images/946673c6a880.png",
  "copie:https://tunis.events/og/event/3DRWbk/fr.png": "assets/images/7c3bc8565325.png",
@@ -61,6 +43,18 @@
  "copie:https://tunis.events/og/event/kgq4v3/fr.png": "assets/images/331c6d8f8933.png",
  "copie:https://tunis.events/og/event/klvgE3/fr.png": "assets/images/f438a6405157.png",
  "copie:https://tunis.events/og/event/mE2Ov3/fr.png": "assets/images/86836cb9615b.png",
+ "https://tunis.events/storage/5fb4578c253226ce65290ce7d97e27b6.jpg": {
+  "detail": "HTTP 404",
+  "echecs": 1,
+  "etat": "cassee",
+  "verifiee": "2026-12-13T20:00:37"
+ },
+ "https://tunis.events/storage/6a8fadb2ee2a7063eee27ab1bf185d61.jpg": {
+  "detail": "HTTP 404",
+  "echecs": 1,
+  "etat": "cassee",
+  "verifiee": "2026-12-13T20:00:37"
+ },
  "lien:https://tunis.events/events/30l2e3/connivences-211126-aina": "assets/images/946673c6a880.png",
  "lien:https://tunis.events/events/3DRWbk/connivences-121226-aina": "assets/images/7c3bc8565325.png",
  "lien:https://tunis.events/events/8KQg0m/saga-aina-aina": "assets/images/2b90f5f83ee2.png",
