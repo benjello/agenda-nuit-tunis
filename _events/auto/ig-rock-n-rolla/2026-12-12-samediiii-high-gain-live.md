@@ -10,8 +10,8 @@ source: "ig-rock-n-rolla"
 source_name: "Rock'n'Rolla La Goulette (Instagram)"
 image: "assets/programmes/ig-rock-n-rolla/09c84444b35d.jpg"
 ajoute: "2026-12-12"
-auto: true
 reservation: "+216 28 306 587"
+auto: true
 ---
 
 Samediiii ! HIGH GAIN LIVE 🔥
