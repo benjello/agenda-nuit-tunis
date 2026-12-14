@@ -257,5 +257,42 @@
    "recurrentes": 1,
    "tunis-events": 1
   }
+ },
+ {
+  "semaine": "2026-S51",
+  "date": "2026-12-14",
+  "a_venir": 24,
+  "sept_jours": 8,
+  "sources_actives": 11,
+  "sources_avec_evenements": 5,
+  "sources_muettes": [
+   "ig-eddisco",
+   "ig-hamdi-ryder",
+   "ig-nf-event",
+   "ig-osiris-djerba",
+   "ig-rock-n-rolla",
+   "resident-advisor"
+  ],
+  "par_ville": {
+   "tunis": 4,
+   "nabeul": 4
+  },
+  "par_categorie": {
+   "festival": 4,
+   "club": 3,
+   "concert": 1
+  },
+  "par_genre": {
+   "agenda": 6,
+   "lieu": 1,
+   "collectif": 1
+  },
+  "par_source": {
+   "teskerti": 4,
+   "ig-habibi-downtown": 1,
+   "ig-kadhem": 1,
+   "recurrentes": 1,
+   "tunis-events": 1
+  }
  }
 ]
