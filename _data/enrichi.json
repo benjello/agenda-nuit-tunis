@@ -14,9 +14,19 @@
    "credit": "https://commons.wikimedia.org/wiki/File:INSAT.jpg",
    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/INSAT.jpg?width=400",
    "qid": "Q3152441"
+  },
+  "lieu:theatre-municipal-de-tunis": {
+   "credit": "https://commons.wikimedia.org/wiki/File:Le_théâtre_de_Tunis_(3301451272).jpg",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_théâtre_de_Tunis_(3301451272).jpg?width=400",
+   "qid": "Q3527872"
   }
  },
- "osm": {},
+ "osm": {
+  "lieu:theatre-municipal-de-tunis": {
+   "type": "theatre",
+   "wheelchair": "no"
+  }
+ },
  "vu": {
   "artiste:adema": "2026-11-08",
   "artiste:alexander-skancke": "2026-11-08",
@@ -123,6 +133,7 @@
   "lieu:russian-house": "2026-11-23",
   "lieu:tba-studio-52": "2026-11-17",
   "lieu:the-comedy-nights-jolene-comedy-club-mardi-22-decembre": "2026-12-09",
+  "lieu:theatre-municipal-de-tunis": "2026-12-14",
   "lieu:utica-union-tun-the-ind-trade-art": "2026-11-08",
   "lieu:venue-habibidowntown": "2026-12-12",
   "lieu:vincci-saphir-palace-spa": "2026-12-09"

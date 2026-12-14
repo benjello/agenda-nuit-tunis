@@ -1054,6 +1054,11 @@
   "ar": "مخزن بيسترو",
   "en": "The Bistro Reservoir"
  },
+ "Le Théâtre municipal de Tunis est le principal théâtre de Tunis (Tunisie) et le plus célèbre des théâtres de la Tunisie moderne.": {
+  "de": "fr",
+  "ar": "The Tunis Municipal Theatre is the main scene in Tunis (Tunisia) and the mostknown scene in modern Tunisia.",
+  "en": "The Tunis Municipal Theatre is the main theatre in Tunis (Tunisia) and the most famous theatre in modern Tunisia."
+ },
  "Le Vieux Port": {
   "de": "fr",
   "ar": "الميناء القديم",
@@ -1609,11 +1614,6 @@
   "fr": "Les Soirées de Comédie",
   "ar": "ليلة الكوميديا"
  },
- "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre": {
-  "de": "en",
-  "fr": "Les Soirées de la Comédie × Jolene – Club de la Comédie",
-  "ar": "The Comedy nights × Jolene — Comedy Club <unk> Mardi 22 décembre"
- },
  "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre\nThe Comedy Nights s'installe chez Jolene, le lieu incontournable de la fête à Gammarth, pour lancer son comedy club.\nUn rendez-vous par mois, une ambiance intimiste et 3 humoristes francophones qui s'enchaînent sur scène. Le line-up sera révélé très bientôt.\nRéservez votre table dès maintenant pour une soirée exceptionnelle.": {
   "de": "fr",
   "ar": "ليلة الكوميديا × جولين نادي الكوميديا\n\"الكوميدي ليالي\" \"مُقامة في \"جولين \"المكان الذي يجب أن يُشاهده في \"غاممارث\nاجتماع واحد في الشهر، وجو حميمي وثلاثة كوميديين يتحدثون الفرنسية يتابعون بعضهم البعض على المسرح.\nسيتم الكشف عن التسلسل قريباً جداً\nاحجزي طاولتك الآن لمساء استثنائي",
@@ -1658,6 +1658,11 @@
   "de": "fr",
   "ar": "المسرح",
   "en": "Theatre"
+ },
+ "Théâtre municipal de Tunis": {
+  "de": "fr",
+  "ar": "مسرحية تونس البلدية",
+  "en": "Tunis Municipal Theatre"
  },
  "Théâtres et opéra": {
   "de": "fr",

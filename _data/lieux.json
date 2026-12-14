@@ -4,7 +4,7 @@
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
   "Maison de la culture de Nabeul": "maison-de-la-culture-de-nabeul",
   "Dar jeelen": "dar-jeelen",
-  "The Comedy Nights × Jolene – Comedy Club | Mardi 22 décembre": "the-comedy-nights-jolene-comedy-club-mardi-22-decembre",
+  "Théâtre municipal de Tunis": "theatre-municipal-de-tunis",
   "Malibu café restaurant": "malibu-cafe-restaurant",
   "La Perle du Lac": "la-perle-du-lac",
   "Radisson Blu Tunis": "radisson-blu-tunis",
@@ -36,6 +36,15 @@
    "lat": 36.81597,
    "lon": 10.30597,
    "n": 3
+  },
+  {
+   "slug": "theatre-municipal-de-tunis",
+   "nom": "Théâtre municipal de Tunis",
+   "type": "theatre",
+   "ville": "tunis",
+   "lat": 36.79911,
+   "lon": 10.18081,
+   "n": 1
   },
   {
    "slug": "la-perle-du-lac",
