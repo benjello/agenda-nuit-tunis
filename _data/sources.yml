@@ -334,7 +334,7 @@
   genre: collectif
   scraper: instagram
   categorie: cabaret
-  actif: true
+  actif: false  # pause : silencieuse depuis 14 jours ou plus (décision de Mahdi du 15 décembre 2026, #17) : remettre à true pour relire
   tous_les_jours: 1
   options:
     compte: nfevent.agency
