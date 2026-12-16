@@ -1,5 +1,9 @@
 {
  "titres": {
+  "18 years of Bonobo. 12 years of Levitate. Two crews, two milestones, one big celebration": {
+   "fr": "18 ans de Bonobo. 12 ans de Lévitat. Deux équipages, deux jalons, une grande fête",
+   "ar": "18سنة من بونوبو 12سنة من (ليفيت) طاقمان، معلمان، إحتفال كبير"
+  },
   "AKRAM MAG en concert": {
    "ar": "AKRAM MAG في حفل موسيقي",
    "en": "AKRAM MAG in concert"
@@ -7,6 +11,10 @@
   "An experience built on connection, emotion, and pure energy. A night where people come tog": {
    "fr": "Une expérience construite sur la connexion, l'émotion et l'énergie pure. Une nuit où les gens viennent",
    "ar": "تجربة مبنية على التواصل والعاطفة والطاقة النقية ليلة يأتي الناس فيها"
+  },
+  "Concert de Noël — Les voix du cœur": {
+   "ar": "قس عيد الميلاد - أصوات القلب",
+   "en": "Christmas Concert — Voices of the Heart"
   },
   "Dîner Gala 2027 | familiale et sans alcool": {
    "ar": "Gala 2027-Family Alcohol-Free Dinner",
@@ -16,9 +24,17 @@
    "ar": "آب/أغسطس 22/12",
    "en": "Forest Illusions 22/12"
   },
+  "Generation 90 | ora club 19/11": {
+   "ar": "نادي التوليد 90 أورا 19/11",
+   "en": "Generation 90 ora club 19/11"
+  },
   "Grand mother's mirror 22/12 ( 10H30-12H30 )": {
    "ar": "مرآة الأم الكبرى 22/12 (10: 30-12: 30)",
    "en": "Grand mother's mirror 22/12 ( 10:30-12:30 )"
+  },
+  "Happy Hour pour les bières tous les soir jusqu’à 21h": {
+   "ar": "ساعة سعيدة للجعة كل ليلة حتى الساعة التاسعة",
+   "en": "Happy hour for beers every night until 9pm"
   },
   "Hedgehog & candies ( 10H30-12H30 )": {
    "ar": "حلوى هيدجوغ (10H30-12H30)",
@@ -28,9 +44,17 @@
    "ar": "لقد مر وقت طويل، لقد سعدت تونس بالعودة",
    "en": "It的s been a while, Tunisia Excited to be back!"
   },
+  "Jeudi 17 décembre au": {
+   "ar": "الخميس، 17 كانون الأول/ديسمبر",
+   "en": "Thursday, 17 December"
+  },
   "Ramy Ayach": {
    "ar": "Ramy Ayach",
    "en": "Ramy Ayach"
+  },
+  "Rock or Die": {
+   "ar": "الروك أو الموت",
+   "en": "Rock or Die"
   },
   "Rywa Live Band": {
    "fr": "Rywa Bande en direct",
@@ -60,10 +84,6 @@
    "ar": "(ساغا) - الإيطالية [يوم العطلة]",
    "en": "SAGA - The Italian [ DAY EVENT ]"
   },
-  "Samediiii ! HIGH GAIN LIVE": {
-   "fr": "Mêmes ! ÉLEVÉE EN VIGUEUR",
-   "ar": "(سـامـديـج) HIGH GAIN LIVE"
-  },
   "Soirée Réveillon 2027 Saphir Palace": {
    "ar": "عشية السنة الجديدة 2027 قصر سابهير",
    "en": "New Year's Eve 2027 Sapphire Palace"
@@ -90,10 +110,20 @@
   }
  },
  "notices": {
+  "_events/auto/ig-habibi-downtown/2026-12-17-jeudi-17-decembre-au.md": {
+   "cle": "df55972d5363",
+   "ar": "الخميس 17 كانون الأول/ديسمبر على العنوان التالي: @habibidowntown\nأراك هناك",
+   "en": "Thursday 17 December at @habibidowntown_\nSee you there"
+  },
   "_events/auto/ig-habibi-downtown/2026-12-19-an-experience-built-on-connection-emotion-and-pure-energy-a-.md": {
    "cle": "621b765eb4b5",
    "fr": "Une expérience construite sur la connexion, l'émotion et l'énergie pure.\nUne nuit où les gens se réunissent, lâchent, et ressentent quelque chose.\nCe samedi 19 décembre, nous apportons l'énergie à Habibi Downtown pour une nuit de musique, de mouvement et d'union.\n► VENUE: @habibidowntown_\n49, avenue Habib Bourguiba, Tunis\nOuverture des portes à 16 heures\nEntrée libre\nLa musique commence à 20h",
    "ar": "تجربة مبنية على التواصل والعاطفة والطاقة النقية\nليلة يأتي فيها الناس معا، ترك، والشعور شيء.\nهذا السبت، ١٩ كانون الأول/ديسمبر، نجلب الطاقة إلى حابي داونتا في ليلة من الموسيقى والحركة والتآزر.\n<unk> VENUE: @habibidowntown_\n49, Avenue Habib Bourguiba, Tunis\nالباب مفتوح في 4 دقائق\n<unk> Free Entry\nالموسيقى تبدأ في الثامنة مساءً"
+  },
+  "_events/auto/ig-hamdi-ryder/2026-12-18-18-years-of-bonobo-12-years-of-levitate-two-crews-two-milest.md": {
+   "cle": "f2df91b1b3b0",
+   "fr": "18 ans de Bonobo.\n12 ans de Lévitat.\nDeux équipages, deux jalons, une grande fête.\nMumbai, une dernière danse avec Levitate pour terminer 2026.\nFaisons en sorte que ça compte !\n- C'est pas vrai.\nFRI 18 DÉC\n@bonobandra\n@thehamditheryder\nNee Dawg\nSushis\nDM pour monter sur la liste des invités.\nVenez bien tôt !\n- Oui, oui.",
+   "ar": "18سنة من بونوبو\n12سنة من (ليفيت)\nطاقمان، معلمان، إحتفال كبير\n(مومباي)، رقصة أخيرة مع (ليفيت) لإغلاق 2026\nلنجعلها تعد!\n<unk>\n18 DEC\n@bonobobandra\n@thehamditheryder\nNee Dawg\nسوشي\n\"الدواء\" للتسجيل في قائمة الضيوف.\nتعال بلطف ومبكر!\n?"
   },
   "_events/auto/ig-kadhem/2026-12-18-its-been-a-while-tunisia-excited-to-be-back.md": {
    "cle": "e61e54b239b5",
@@ -105,15 +135,15 @@
    "ar": "KADEM\nالتونسية المنتجة الموسيقية\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique fashion through melodic voice and remarkable productions.\nوقد تعاون بنشاط في الموقع الإلكتروني الدولي مع عدة بطاقات معترف بها مثل ستيويوكي، وسجلات أوين، وسجلات سيونا، وشركة Astral.\nDiscography and recent releases:\nOn the Low (2026)\nإلى مكان ما يذهب (2025)\nالحبّ يَقفلُ (2024)\nالوجهة النهائية (2023)",
    "en": "KADEM\nTunisian DJ & Music Producer\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique style through melodic sounds and remarkable productions.\nActive on the international electronic scene, he has collaborated with several recognized labels such as Steyoyoke, Awen Records, Siona Records and Astral.\nDiscography and recent releases:\nOn the Low (2026)\nSomewhere To Go (2025)\nLove Lockdown (2024)\nFinal Destination (2023)"
   },
-  "_events/auto/ig-rock-n-rolla/2026-12-12-samediiii-high-gain-live.md": {
-   "cle": "d51485adbe8f",
-   "ar": "السبت الثالث!\nHIGH GAIN LIVE\nساعة سعيدة للجعة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
-   "en": "Saturdayiii!\nHIGH GAIN LIVE\nHappy Hour for beers until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
+  "_events/auto/ig-rock-n-rolla/2026-12-16-rock-or-die.md": {
+   "cle": "c74b52d747ee",
+   "ar": "هذا الأربعاء: الروك أو الموت مع @amine_chivu\nساعة سعيدة للجعة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
+   "en": "This Wednesday: Rock or Die with @amine_chivu\nHappy Hour for beers until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
   },
-  "_events/auto/recurrentes/2026-12-16-rywa-live-band.md": {
-   "cle": "58a3b23bf707",
-   "ar": "الفرقة الحية كل يوم الأربعاء في رولا، ساعة سعيدة على البيرة حتى الساعة التاسعة مساء. التحفظ الموصى به",
-   "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
+  "_events/auto/ig-rock-n-rolla/2026-12-19-happy-hour-pour-les-bieres-tous-les-soir-jusqua-21h.md": {
+   "cle": "2896d436b742",
+   "ar": "ساعة سعيدة للجعة كل ليلة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
+   "en": "Happy Hour for beers every night until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
   },
   "_events/auto/recurrentes/2026-12-23-rywa-live-band.md": {
    "cle": "58a3b23bf707",
@@ -139,6 +169,11 @@
    "cle": "4720e502545e",
    "ar": "SAGA, 19 DecemberEMBER Restaurant The Italian Gammarth, The White TowerMILKYFIRAS KOBI B2B LUIGINADs FORMIQTAGIR",
    "en": "SAGA, 19 DECEMBERRestaurant The Italian Gammarth, The White TowerMILKYFIRAS KOBBI B2B LUIGINÄDS FORMIQTAGIR"
+  },
+  "_events/auto/tunis-events/2026-12-23-concert-de-noel-les-voix-du-cur.md": {
+   "cle": "2ea3c2a4e968",
+   "ar": "البيت الروسي في تونس يسره دعوتك إلى حفل إحتفالي مع فريق \"أصوات القلب\" الصوتي\nبينما نقترب من عيد الميلاد، دعونا نجتمع معا لتشارك لحظة موسيقية لطيفة في الإعداد الرائع لسانت فنسنت دي بول كاتدرال.\nتحت قبوها المرتفعة سوف تتردد بأغاني عيد الميلاد والعام الجديد، بالإضافة إلى حبل جميلة من خلفيات مختلفة",
+   "en": "The Russian House in Tunis is pleased to invite you to a festive concert with the vocal ensemble \"Voices of the Heart\", directed by lyrical singer and teacher Emira Dakhlia.\nAs we approach Christmas, let's meet together to share a nice musical moment in the magnificent setting of Saint Vincent de Paul Cathedral.\nUnder its high vaults will resonate with traditional Christmas and New Year's songs, as well as beautiful festive melodies from different backgrounds and performed in"
   },
   "_events/auto/tunis-events/2026-12-23-tri-city-pres-hearthug.md": {
    "cle": "fb1f0c2367bd",

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "corriges": 0,
  "a_verifier": [
   {
@@ -11,15 +11,45 @@
    "problemes": [
     "titre trop long (début d'une légende ?)"
    ]
+  },
+  {
+   "fichier": "ig-hamdi-ryder/2026-12-18-18-years-of-bonobo-12-years-of-levitate-two-crews-two-milest.md",
+   "source": "ig-hamdi-ryder",
+   "titre": "18 years of Bonobo. 12 years of Levitate. Two crews, two milestones, one big celebration",
+   "date": "2026-12-18",
+   "lien": "https://www.instagram.com/p/Dg7rwBgkzDU/",
+   "problemes": [
+    "titre trop long (début d'une légende ?)"
+   ]
   }
  ],
  "granularite": {
   "sources": {
    "ig-habibi-downtown": {
-    "n": 1,
-    "precis": 1,
+    "n": 2,
+    "precis": 2,
     "pourcent": 100,
     "defauts": [],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 2
+     }
+    ]
+   },
+   "ig-hamdi-ryder": {
+    "n": 1,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 1,
+      "exemple": "18 years of Bonobo. 12 years of Levitate. Two crews, two milestones, o"
+     }
+    ],
     "manques": [
      {
       "code": "sans_heure",
@@ -49,21 +79,21 @@
     ]
    },
    "ig-rock-n-rolla": {
-    "n": 1,
-    "precis": 1,
+    "n": 2,
+    "precis": 2,
     "pourcent": 100,
     "defauts": [],
     "manques": []
    },
    "recurrentes": {
-    "n": 2,
+    "n": 1,
     "precis": 0,
     "pourcent": 0,
     "defauts": [
      {
       "code": "lien_general",
       "texte": "lien vers une page générale (programme, PDF, accueil), pas une fiche",
-      "n": 2,
+      "n": 1,
       "exemple": "Rywa Live Band"
      }
     ],
@@ -71,31 +101,31 @@
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 2
+      "n": 1
      }
     ]
    },
    "teskerti": {
-    "n": 17,
-    "precis": 17,
+    "n": 18,
+    "precis": 18,
     "pourcent": 100,
     "defauts": [],
     "manques": [
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 17
+      "n": 18
      },
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 14
+      "n": 18
      }
     ]
    },
    "tunis-events": {
-    "n": 2,
-    "precis": 2,
+    "n": 3,
+    "precis": 3,
     "pourcent": 100,
     "defauts": [],
     "manques": []
@@ -103,14 +133,14 @@
   },
   "scrapers": {
    "recurrentes": {
-    "n": 2,
+    "n": 1,
     "precis": 0,
     "pourcent": 0,
     "defauts": [
      {
       "code": "lien_general",
       "texte": "lien vers une page générale (programme, PDF, accueil), pas une fiche",
-      "n": 2,
+      "n": 1,
       "exemple": "Rywa Live Band"
      }
     ],
@@ -118,51 +148,51 @@
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 2
+      "n": 1
      }
     ]
    },
    "instagram": {
-    "n": 4,
-    "precis": 2,
-    "pourcent": 50,
+    "n": 7,
+    "precis": 4,
+    "pourcent": 57,
     "defauts": [
      {
       "code": "lieu_vague",
       "texte": "lieu à préciser",
-      "n": 2,
-      "exemple": "It’s been a while, Tunisia Excited to be back!"
+      "n": 3,
+      "exemple": "18 years of Bonobo. 12 years of Levitate. Two crews, two milestones, o"
      }
     ],
     "manques": [
      {
       "code": "sans_heure",
       "texte": "heure",
-      "n": 3
+      "n": 5
      }
     ]
    },
    "teskerti": {
-    "n": 17,
-    "precis": 17,
+    "n": 18,
+    "precis": 18,
     "pourcent": 100,
     "defauts": [],
     "manques": [
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 17
+      "n": 18
      },
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 14
+      "n": 18
      }
     ]
    },
    "tunis_events": {
-    "n": 2,
-    "precis": 2,
+    "n": 3,
+    "precis": 3,
     "pourcent": 100,
     "defauts": [],
     "manques": []

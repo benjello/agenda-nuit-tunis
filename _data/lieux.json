@@ -1,7 +1,9 @@
 {
  "index": {
+  "Habibi Downtown (av. de Paris, Tunis)": "habibi-downtown-av-de-paris-tunis",
   "VENUE: habibidowntown_": "venue-habibidowntown",
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
+  "complexe le relais": "complexe-le-relais",
   "Maison de la culture de Nabeul": "maison-de-la-culture-de-nabeul",
   "Dar jeelen": "dar-jeelen",
   "Théâtre municipal de Tunis": "theatre-municipal-de-tunis",
@@ -13,9 +15,9 @@
   "El Mouradi Hammamet": "el-mouradi-hammamet",
   "Golf Résidence Hôtel": "golf-residence-hotel",
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
-  "complexe le relais": "complexe-le-relais",
   "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
   "Restaurant L’italien": "restaurant-litalien",
+  "Saint Vincent de Paul Cathedral": "saint-vincent-de-paul-cathedral",
   "AÏNA": "aina"
  },
  "carte": [
@@ -35,7 +37,7 @@
    "ville": "tunis",
    "lat": 36.81597,
    "lon": 10.30597,
-   "n": 3
+   "n": 4
   },
   {
    "slug": "theatre-municipal-de-tunis",

@@ -24,6 +24,11 @@
   "fr": "17 approches de gendre, Aryan",
   "en": "17 son-in-law approaches, Aryan"
  },
+ "18 years of Bonobo. 12 years of Levitate. Two crews, two milestones, one big celebration": {
+  "de": "en",
+  "fr": "18 ans de Bonobo. 12 ans de Lévitat. Deux équipages, deux jalons, une grande fête",
+  "ar": "18سنة من بونوبو 12سنة من (ليفيت) طاقمان، معلمان، إحتفال كبير"
+ },
  "24 نهج الديمقراطية, تونس": {
   "de": "ar",
   "fr": "24 Approches de démocratisation, Tunisie",
@@ -58,6 +63,16 @@
   "de": "ar",
   "fr": "49, rue Habib, Burjebah",
   "en": "49 Habib Street, Burjebah"
+ },
+ "53 Rue Mokhtar Attia": {
+  "de": "fr",
+  "ar": "53 Mokhtar Attia Street",
+  "en": "53 Mokhtar Attia Street"
+ },
+ "53 Rue Mokhtar Attia, Tunis, Tunis": {
+  "de": "fr",
+  "ar": "53 Rue Mokhtar Attia, Tunis, Tunis",
+  "en": "53 Rue Mokhtar Attia, Tunis, Tunis"
  },
  "75 Av. Hédi Nouira, Ariana": {
   "de": "fr",
@@ -454,6 +469,11 @@
   "ar": "التجمعات والجمعيات ورجال الدين والفنانين",
   "en": "Collectives, associations, DJs and artists"
  },
+ "Concert de Noël — Les voix du cœur": {
+  "de": "fr",
+  "ar": "قس عيد الميلاد - أصوات القلب",
+  "en": "Christmas Concert — Voices of the Heart"
+ },
  "Concert live": {
   "de": "en",
   "fr": "Concert en direct",
@@ -684,6 +704,11 @@
   "ar": "Gammarth",
   "en": "Gammarth"
  },
+ "Generation 90 | ora club 19/11": {
+  "de": "fr",
+  "ar": "نادي التوليد 90 أورا 19/11",
+  "en": "Generation 90 ora club 19/11"
+ },
  "Goa Private Beach": {
   "de": "fr",
   "ar": "Goa Private Beach",
@@ -739,6 +764,16 @@
   "ar": "Habi Downtown, Instagram",
   "en": "Habibi Downtown, Instagram"
  },
+ "Habibi Downtown (av. de Paris": {
+  "de": "fr",
+  "ar": "(هابي داون تاون) of Paris",
+  "en": "Habibi Downtown (av. of Paris"
+ },
+ "Habibi Downtown (av. de Paris, Tunis)": {
+  "de": "fr",
+  "ar": "(هابي داون تاون) باريس، تونس",
+  "en": "Habibi Downtown (av. Paris, Tunis)"
+ },
  "Hamdi RydEr (Instagram)": {
   "de": "fr",
   "ar": "حمدي ريدير (Instagram)",
@@ -753,6 +788,11 @@
   "de": "fr",
   "ar": "South Hammamet",
   "en": "South Hammamet"
+ },
+ "Happy Hour pour les bières tous les soir jusqu’à 21h": {
+  "de": "fr",
+  "ar": "ساعة سعيدة للجعة كل ليلة حتى الساعة التاسعة",
+  "en": "Happy hour for beers every night until 9pm"
  },
  "Havana Club": {
   "de": "fr",
@@ -818,6 +858,11 @@
   "de": "fr",
   "ar": "ياباني، سوشي",
   "en": "Japanese, sushi"
+ },
+ "Jeudi 17 décembre au": {
+  "de": "fr",
+  "ar": "الخميس، 17 كانون الأول/ديسمبر",
+  "en": "Thursday, 17 December"
  },
  "Jobi Beach Hammamet": {
   "de": "fr",
@@ -1169,11 +1214,6 @@
   "ar": "Medina de Tunis",
   "en": "Medina de Tunis"
  },
- "NF Event (Instagram)": {
-  "de": "fr",
-  "ar": "NF Event (Instagram)",
-  "en": "NF Event (Instagram)"
- },
  "Nabeul et Hammamet": {
   "de": "fr",
   "ar": "نابول وحمممت",
@@ -1354,6 +1394,11 @@
   "ar": "مطعم تون تون",
   "en": "Ton Ton Restaurant"
  },
+ "Rock or Die": {
+  "de": "fr",
+  "ar": "الروك أو الموت",
+  "en": "Rock or Die"
+ },
  "Rock'n'Rolla": {
   "de": "fr",
   "ar": "روك رون رولا",
@@ -1444,15 +1489,15 @@
   "ar": "(ساغا) - الإيطالية [يوم العطلة]",
   "en": "SAGA - The Italian [ DAY EVENT ]"
  },
+ "Saint Vincent de Paul Cathedral": {
+  "de": "fr",
+  "ar": "Saint Vincent de Paul Cathedral",
+  "en": "Saint Vincent de Paul Cathedral"
+ },
  "Salsa Disco Djerba": {
   "de": "fr",
   "ar": "Salsa Disco Djerba",
   "en": "Salsa Disco Djerba"
- },
- "Samediiii ! HIGH GAIN LIVE": {
-  "de": "en",
-  "fr": "Mêmes ! ÉLEVÉE EN VIGUEUR",
-  "ar": "(سـامـديـج) HIGH GAIN LIVE"
  },
  "Saveurs créatives, ambiance authentique. Bienvenue à L’Imprévu. By l’aromate\nRéservation +21693207204": {
   "de": "en",
@@ -1698,6 +1743,11 @@
   "de": "fr",
   "ar": "ثلاثمائة وستون",
   "en": "Three hundred and sixty"
+ },
+ "Tunis": {
+  "de": "fr",
+  "ar": "تونس",
+  "en": "Tunis"
  },
  "Tunisia": {
   "de": "fr",
