@@ -9,8 +9,8 @@ source: "ig-hamdi-ryder"
 source_name: "Hamdi RydEr (Instagram)"
 image: "assets/programmes/ig-hamdi-ryder/e4d84b3e9ebd.jpg"
 ajoute: "2026-12-16"
-auto: true
 liste: "Entrée sur liste"
+auto: true
 ---
 
 18 years of Bonobo. 12 years of Levitate. Two crews, two milestones, one big celebration.
