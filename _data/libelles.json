@@ -469,6 +469,16 @@
   "ar": "التجمعات والجمعيات ورجال الدين والفنانين",
   "en": "Collectives, associations, DJs and artists"
  },
+ "Complexe sportif Miami": {
+  "de": "fr",
+  "ar": "Miami Sports Complex",
+  "en": "Miami Sports Complex"
+ },
+ "Complexe sportif Miami, Route de Sidi Mansour Km 2, Sfax 3094": {
+  "de": "fr",
+  "ar": "Miami Sports Complex, Sidi Mansour Road Km 2, Sfax 3094",
+  "en": "Miami Sports Complex, Sidi Mansour Road Km 2, Sfax 3094"
+ },
  "Concert de Noël — Les voix du cœur": {
   "de": "fr",
   "ar": "قس عيد الميلاد - أصوات القلب",
@@ -548,6 +558,11 @@
   "de": "fr",
   "ar": "الرمز",
   "en": "Discotheque"
+ },
+ "DÎNER GALA – RÉVEILLON 2027 à Sfax": {
+  "de": "fr",
+  "ar": "DINER GALA - REVEILLON 2027 in Sfax",
+  "en": "DINER GALA – REVEILLON 2027 in Sfax"
  },
  "Délégations régionales de la culture": {
   "de": "fr",
@@ -1079,6 +1094,11 @@
   "ar": "البحر الأبيض المتوسط",
   "en": "The Mediterranean"
  },
+ "Le PALACE – Complexe Miami": {
+  "de": "fr",
+  "ar": "PLACE - Miami Complex",
+  "en": "The PALACE – Miami Complex"
+ },
  "Le Pub Gentleman": {
   "de": "fr",
   "ar": "\"الرجل النبيل\"",
@@ -1438,6 +1458,11 @@
   "de": "fr",
   "ar": "Gammarth Road, La Marsa 2070",
   "en": "Gammarth Road, La Marsa 2070"
+ },
+ "Route de Sidi Mansour Km 2": {
+  "de": "fr",
+  "ar": "Sidi Mansour Road Km 2",
+  "en": "Sidi Mansour Road Km 2"
  },
  "Route de la Plage": {
   "de": "fr",

@@ -48,6 +48,11 @@
    "verifie": "2026-12-11",
    "vu": "2026-12-16"
   },
+  "https://teskerti.tn/evenement/diner-gala-reveillon-2027-a-sfax": {
+   "texte": "",
+   "verifie": "2026-12-16",
+   "vu": "2026-12-16"
+  },
   "https://teskerti.tn/evenement/forest-illusions-2212": {
    "texte": "",
    "verifie": "2026-12-10",
@@ -606,6 +611,10 @@
   "lieux:lafayette-tunis": {
    "verifie": "2026-11-20",
    "vu": "2026-12-12"
+  },
+  "lieux:le-palace-complexe-miami": {
+   "verifie": "2026-12-16",
+   "vu": "2026-12-16"
   },
   "lieux:maison-de-la-culture-de-nabeul": {
    "verifie": "2026-12-10",

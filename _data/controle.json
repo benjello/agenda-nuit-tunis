@@ -106,20 +106,20 @@
     ]
    },
    "teskerti": {
-    "n": 18,
-    "precis": 18,
+    "n": 19,
+    "precis": 19,
     "pourcent": 100,
     "defauts": [],
     "manques": [
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 18
+      "n": 19
      },
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 15
+      "n": 19
      }
     ]
    },
@@ -173,20 +173,20 @@
     ]
    },
    "teskerti": {
-    "n": 18,
-    "precis": 18,
+    "n": 19,
+    "precis": 19,
     "pourcent": 100,
     "defauts": [],
     "manques": [
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 18
+      "n": 19
      },
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 15
+      "n": 19
      }
     ]
    },
