@@ -260,9 +260,9 @@
  },
  {
   "semaine": "2026-S51",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "a_venir": 30,
-  "sept_jours": 18,
+  "sept_jours": 17,
   "sources_actives": 10,
   "sources_avec_evenements": 7,
   "sources_muettes": [
@@ -271,28 +271,28 @@
    "resident-advisor"
   ],
   "par_ville": {
-   "tunis": 12,
+   "tunis": 11,
    "nabeul": 6
   },
   "par_categorie": {
    "club": 6,
    "festival": 6,
-   "concert": 4,
+   "concert": 3,
    "bar": 1,
    "humour": 1
   },
   "par_genre": {
    "agenda": 12,
-   "lieu": 4,
+   "lieu": 3,
    "collectif": 2
   },
   "par_source": {
    "teskerti": 8,
    "tunis-events": 3,
    "ig-habibi-downtown": 2,
-   "ig-rock-n-rolla": 2,
    "ig-hamdi-ryder": 1,
    "ig-kadhem": 1,
+   "ig-rock-n-rolla": 1,
    "recurrentes": 1
   }
  }

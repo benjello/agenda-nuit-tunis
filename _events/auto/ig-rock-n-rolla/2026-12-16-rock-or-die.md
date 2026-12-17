@@ -11,7 +11,6 @@ source_name: "Rock'n'Rolla La Goulette (Instagram)"
 image: "assets/programmes/ig-rock-n-rolla/89b036910691.jpg"
 ajoute: "2026-12-16"
 reservation: "+216 28 306 587"
-autres_sources: [{"name": "Soirées de chaque semaine", "link": "https://www.instagram.com/rocknrollagoulettepub/", "source": "recurrentes"}]
 auto: true
 ---
 

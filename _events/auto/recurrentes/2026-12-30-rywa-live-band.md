@@ -1,14 +1,13 @@
 ---
 title: "Rywa Live Band"
-date: 2026-12-16 21:00
+date: 2026-12-30 21:00
 venue: "Rock'n'Rolla, La Goulette"
 ville: "tunis"
 category: "concert"
 link: "https://www.instagram.com/rocknrollagoulettepub/"
 source: "recurrentes"
 source_name: "Soirées de chaque semaine"
-ajoute: "2026-12-03"
-doublon: true
+ajoute: "2026-12-17"
 auto: true
 ---
 
