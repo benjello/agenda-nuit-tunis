@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "corriges": 0,
  "a_verifier": [
   {
@@ -105,6 +105,13 @@
      }
     ]
    },
+   "resident-advisor": {
+    "n": 1,
+    "precis": 1,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
+   },
    "teskerti": {
     "n": 19,
     "precis": 19,
@@ -119,13 +126,13 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 16
+      "n": 19
      }
     ]
    },
    "tunis-events": {
-    "n": 3,
-    "precis": 3,
+    "n": 4,
+    "precis": 4,
     "pourcent": 100,
     "defauts": [],
     "manques": []
@@ -186,13 +193,20 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 16
+      "n": 19
      }
     ]
    },
    "tunis_events": {
-    "n": 3,
-    "precis": 3,
+    "n": 4,
+    "precis": 4,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
+   },
+   "resident_advisor": {
+    "n": 1,
+    "precis": 1,
     "pourcent": 100,
     "defauts": [],
     "manques": []

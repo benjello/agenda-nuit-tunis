@@ -260,40 +260,41 @@
  },
  {
   "semaine": "2026-S51",
-  "date": "2026-12-17",
-  "a_venir": 30,
-  "sept_jours": 17,
+  "date": "2026-12-18",
+  "a_venir": 31,
+  "sept_jours": 18,
   "sources_actives": 10,
-  "sources_avec_evenements": 7,
+  "sources_avec_evenements": 8,
   "sources_muettes": [
    "ig-eddisco",
-   "ig-osiris-djerba",
-   "resident-advisor"
+   "ig-osiris-djerba"
   ],
   "par_ville": {
    "tunis": 11,
-   "nabeul": 6
+   "nabeul": 6,
+   "sud": 1
   },
   "par_categorie": {
    "club": 6,
    "festival": 6,
-   "concert": 3,
+   "concert": 4,
    "bar": 1,
    "humour": 1
   },
   "par_genre": {
-   "agenda": 12,
-   "lieu": 3,
+   "agenda": 14,
+   "lieu": 2,
    "collectif": 2
   },
   "par_source": {
    "teskerti": 8,
-   "tunis-events": 3,
-   "ig-habibi-downtown": 2,
+   "tunis-events": 4,
+   "ig-habibi-downtown": 1,
    "ig-hamdi-ryder": 1,
    "ig-kadhem": 1,
    "ig-rock-n-rolla": 1,
-   "recurrentes": 1
+   "recurrentes": 1,
+   "resident-advisor": 1
   }
  }
 ]
