@@ -11,8 +11,8 @@ source_name: "Rock'n'Rolla La Goulette (Instagram)"
 image: "assets/programmes/ig-rock-n-rolla/46df5b0f26aa.jpg"
 discret: true
 ajoute: "2026-12-16"
-auto: true
 reservation: "+216 28 306 587"
+auto: true
 ---
 
 Happy Hour pour les bières tous les soir jusqu’à 21h 🍻
