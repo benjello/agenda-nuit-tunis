@@ -4,10 +4,6 @@
    "ar": "+1 833 246 4622 - JetBlue Airlines Illinois Office",
    "en": "+1 833 246 4622 - JetBlue Airlines Illinois Office"
   },
-  "18 years of Bonobo. 12 years of Levitate. Two crews, two milestones, one big celebration": {
-   "fr": "18 ans de Bonobo. 12 ans de Lévitat. Deux équipages, deux jalons, une grande fête",
-   "ar": "18سنة من بونوبو 12سنة من (ليفيت) طاقمان، معلمان، إحتفال كبير"
-  },
   "AKRAM MAG en concert": {
    "ar": "AKRAM MAG في حفل موسيقي",
    "en": "AKRAM MAG in concert"
@@ -15,6 +11,10 @@
   "An experience built on connection, emotion, and pure energy. A night where people come tog": {
    "fr": "Une expérience construite sur la connexion, l'émotion et l'énergie pure. Une nuit où les gens viennent",
    "ar": "تجربة مبنية على التواصل والعاطفة والطاقة النقية ليلة يأتي الناس فيها"
+  },
+  "CHAÂBI IS NOT DEAD ! ZINA GASRINIA EDITION": {
+   "ar": "(تشابي) ليس ميتاً ZINA GASRINIA EDITION",
+   "en": "CHAABI IS NOT DEAD! ZINA GASRINIA EDITION"
   },
   "ChichBich Au Sous-Sol 19 Décembre": {
    "ar": "تشيتشيبيتش في سوب سول كانون الأول/ديسمبر 19",
@@ -56,17 +56,9 @@
    "ar": "لقد مر وقت طويل، لقد سعدت تونس بالعودة",
    "en": "It的s been a while, Tunisia Excited to be back!"
   },
-  "Jeudi 17 décembre au": {
-   "ar": "الخميس، 17 كانون الأول/ديسمبر",
-   "en": "Thursday, 17 December"
-  },
   "Ramy Ayach": {
    "ar": "Ramy Ayach",
    "en": "Ramy Ayach"
-  },
-  "Rock or Die": {
-   "ar": "الروك أو الموت",
-   "en": "Rock or Die"
   },
   "Rywa Live Band": {
    "fr": "Rywa Bande en direct",
@@ -122,20 +114,15 @@
   }
  },
  "notices": {
-  "_events/auto/ig-habibi-downtown/2026-12-17-jeudi-17-decembre-au.md": {
-   "cle": "df55972d5363",
-   "ar": "الخميس 17 كانون الأول/ديسمبر على العنوان التالي: @habibidowntown\nأراك هناك",
-   "en": "Thursday 17 December at @habibidowntown_\nSee you there"
-  },
   "_events/auto/ig-habibi-downtown/2026-12-19-an-experience-built-on-connection-emotion-and-pure-energy-a-.md": {
    "cle": "621b765eb4b5",
    "fr": "Une expérience construite sur la connexion, l'émotion et l'énergie pure.\nUne nuit où les gens se réunissent, lâchent, et ressentent quelque chose.\nCe samedi 19 décembre, nous apportons l'énergie à Habibi Downtown pour une nuit de musique, de mouvement et d'union.\n► VENUE: @habibidowntown_\n49, avenue Habib Bourguiba, Tunis\nOuverture des portes à 16 heures\nEntrée libre\nLa musique commence à 20h",
    "ar": "تجربة مبنية على التواصل والعاطفة والطاقة النقية\nليلة يأتي فيها الناس معا، ترك، والشعور شيء.\nهذا السبت، ١٩ كانون الأول/ديسمبر، نجلب الطاقة إلى حابي داونتا في ليلة من الموسيقى والحركة والتآزر.\n<unk> VENUE: @habibidowntown_\n49, Avenue Habib Bourguiba, Tunis\nالباب مفتوح في 4 دقائق\n<unk> Free Entry\nالموسيقى تبدأ في الثامنة مساءً"
   },
-  "_events/auto/ig-hamdi-ryder/2026-12-18-18-years-of-bonobo-12-years-of-levitate-two-crews-two-milest.md": {
-   "cle": "f2df91b1b3b0",
-   "fr": "18 ans de Bonobo.\n12 ans de Lévitat.\nDeux équipages, deux jalons, une grande fête.\nMumbai, une dernière danse avec Levitate pour terminer 2026.\nFaisons en sorte que ça compte !\n- C'est pas vrai.\nFRI 18 DÉC\n@bonobandra\n@thehamditheryder\nNee Dawg\nSushis\nDM pour monter sur la liste des invités.\nVenez bien tôt !\n- Oui, oui.",
-   "ar": "18سنة من بونوبو\n12سنة من (ليفيت)\nطاقمان، معلمان، إحتفال كبير\n(مومباي)، رقصة أخيرة مع (ليفيت) لإغلاق 2026\nلنجعلها تعد!\n<unk>\n18 DEC\n@bonobobandra\n@thehamditheryder\nNee Dawg\nسوشي\n\"الدواء\" للتسجيل في قائمة الضيوف.\nتعال بلطف ومبكر!\n?"
+  "_events/auto/ig-habibi-downtown/2026-12-20-chaabi-is-not-dead-zina-gasrinia-edition.md": {
+   "cle": "03e8b7a0525f",
+   "fr": "CHAÂBI N'EST PAS MORT !\nÉDITION DE LA ZINE GARINIA\nDe Kasserine aux scènes à travers la Tunisie, Zina Gasrinia maintient l'esprit de Chaâbi et Mezoued vivant à travers sa voix puissante et sa présence unique.\nUn patrimoine vivant, porté d'une génération à l'autre.\nCHAÂBI n'est pas mort.\nIl vit avec des vocaux comme des cris.\nC'est pas vrai.\nDimanche 20 décembre\nÀ partir de 20 heures\nLa ville de Tunis\nEntrée libre\nPrévu par @alymrabet .",
+   "ar": "\"تشابي\" ليست ميتة!\nZINA غارسيا EDITION <unk>\nFrom Kasserine to stages across Tunisia, Zina Gasrinia keeps the spirit of Chaâbi and Mezoued alive through her powerful voice and unique presence.\nتراث حي ينتقل من جيل إلى آخر\n(تشابي) ليس ميتاً\nإنها تعيش من خلال الفهود مثلها.\n<unk>\nالأحد، 20 ديسمبر\nمن 8 مساءً\n<unk> @habibidowntown_, Tunis\n<unk> Free entry\nمُنحت بواسطة @alymrabet."
   },
   "_events/auto/ig-kadhem/2026-12-18-its-been-a-while-tunisia-excited-to-be-back.md": {
    "cle": "e61e54b239b5",
@@ -146,11 +133,6 @@
    "cle": "546ec44892b9",
    "ar": "KADEM\nالتونسية المنتجة الموسيقية\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique fashion through melodic voice and remarkable productions.\nوقد تعاون بنشاط في الموقع الإلكتروني الدولي مع عدة بطاقات معترف بها مثل ستيويوكي، وسجلات أوين، وسجلات سيونا، وشركة Astral.\nDiscography and recent releases:\nOn the Low (2026)\nإلى مكان ما يذهب (2025)\nالحبّ يَقفلُ (2024)\nالوجهة النهائية (2023)",
    "en": "KADEM\nTunisian DJ & Music Producer\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique style through melodic sounds and remarkable productions.\nActive on the international electronic scene, he has collaborated with several recognized labels such as Steyoyoke, Awen Records, Siona Records and Astral.\nDiscography and recent releases:\nOn the Low (2026)\nSomewhere To Go (2025)\nLove Lockdown (2024)\nFinal Destination (2023)"
-  },
-  "_events/auto/ig-rock-n-rolla/2026-12-16-rock-or-die.md": {
-   "cle": "c74b52d747ee",
-   "ar": "هذا الأربعاء: الروك أو الموت مع @amine_chivu\nساعة سعيدة للجعة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
-   "en": "This Wednesday: Rock or Die with @amine_chivu\nHappy Hour for beers until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
   },
   "_events/auto/ig-rock-n-rolla/2026-12-19-happy-hour-pour-les-bieres-tous-les-soir-jusqua-21h.md": {
    "cle": "2896d436b742",

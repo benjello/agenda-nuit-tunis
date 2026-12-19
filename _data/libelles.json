@@ -29,11 +29,6 @@
   "fr": "17 approches de gendre, Aryan",
   "en": "17 son-in-law approaches, Aryan"
  },
- "18 years of Bonobo. 12 years of Levitate. Two crews, two milestones, one big celebration": {
-  "de": "en",
-  "fr": "18 ans de Bonobo. 12 ans de Lévitat. Deux équipages, deux jalons, une grande fête",
-  "ar": "18سنة من بونوبو 12سنة من (ليفيت) طاقمان، معلمان، إحتفال كبير"
- },
  "24 نهج الديمقراطية, تونس": {
   "de": "ar",
   "fr": "24 Approches de démocratisation, Tunisie",
@@ -358,6 +353,11 @@
   "de": "fr",
   "ar": "نادي هوكا بوبلز",
   "en": "Hooka & Club Bubbles"
+ },
+ "CHAÂBI IS NOT DEAD ! ZINA GASRINIA EDITION": {
+  "de": "fr",
+  "ar": "(تشابي) ليس ميتاً ZINA GASRINIA EDITION",
+  "en": "CHAABI IS NOT DEAD! ZINA GASRINIA EDITION"
  },
  "Cabaret": {
   "de": "fr",
@@ -809,16 +809,6 @@
   "ar": "Habi Downtown, Instagram",
   "en": "Habibi Downtown, Instagram"
  },
- "Habibi Downtown (av. de Paris": {
-  "de": "fr",
-  "ar": "(هابي داون تاون) of Paris",
-  "en": "Habibi Downtown (av. of Paris"
- },
- "Habibi Downtown (av. de Paris, Tunis)": {
-  "de": "fr",
-  "ar": "(هابي داون تاون) باريس، تونس",
-  "en": "Habibi Downtown (av. Paris, Tunis)"
- },
  "Hamdi RydEr (Instagram)": {
   "de": "fr",
   "ar": "حمدي ريدير (Instagram)",
@@ -908,11 +898,6 @@
   "de": "fr",
   "ar": "ياباني، سوشي",
   "en": "Japanese, sushi"
- },
- "Jeudi 17 décembre au": {
-  "de": "fr",
-  "ar": "الخميس، 17 كانون الأول/ديسمبر",
-  "en": "Thursday, 17 December"
  },
  "Jobi Beach Hammamet": {
   "de": "fr",
@@ -1459,11 +1444,6 @@
   "ar": "مطعم تون تون",
   "en": "Ton Ton Restaurant"
  },
- "Rock or Die": {
-  "de": "fr",
-  "ar": "الروك أو الموت",
-  "en": "Rock or Die"
- },
  "Rock'n'Rolla": {
   "de": "fr",
   "ar": "روك رون رولا",
@@ -2008,6 +1988,11 @@
   "de": "fr",
   "ar": "البنزين، الفرنسية",
   "en": "gastronomic, French"
+ },
+ "habibidowntown_ , Tunis": {
+  "de": "fr",
+  "ar": "habibidowntown_, Tunis",
+  "en": "habibidowntown_ , Tunis"
  },
  "japonaise, sushis": {
   "de": "fr",

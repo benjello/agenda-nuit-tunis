@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "corriges": 0,
  "a_verifier": [
   {
@@ -8,16 +8,6 @@
    "titre": "An experience built on connection, emotion, and pure energy. A night where people come tog",
    "date": "2026-12-19",
    "lien": "https://www.instagram.com/p/Dg28pAKIYwa/",
-   "problemes": [
-    "titre trop long (début d'une légende ?)"
-   ]
-  },
-  {
-   "fichier": "ig-hamdi-ryder/2026-12-18-18-years-of-bonobo-12-years-of-levitate-two-crews-two-milest.md",
-   "source": "ig-hamdi-ryder",
-   "titre": "18 years of Bonobo. 12 years of Levitate. Two crews, two milestones, one big celebration",
-   "date": "2026-12-18",
-   "lien": "https://www.instagram.com/p/Dg7rwBgkzDU/",
    "problemes": [
     "titre trop long (début d'une légende ?)"
    ]
@@ -34,26 +24,11 @@
      {
       "code": "sans_heure",
       "texte": "heure",
-      "n": 2
-     }
-    ]
-   },
-   "ig-hamdi-ryder": {
-    "n": 1,
-    "precis": 0,
-    "pourcent": 0,
-    "defauts": [
+      "n": 1
+     },
      {
-      "code": "lieu_vague",
-      "texte": "lieu à préciser",
-      "n": 1,
-      "exemple": "18 years of Bonobo. 12 years of Levitate. Two crews, two milestones, o"
-     }
-    ],
-    "manques": [
-     {
-      "code": "sans_heure",
-      "texte": "heure",
+      "code": "sans_image",
+      "texte": "image",
       "n": 1
      }
     ]
@@ -79,8 +54,8 @@
     ]
    },
    "ig-rock-n-rolla": {
-    "n": 2,
-    "precis": 2,
+    "n": 1,
+    "precis": 1,
     "pourcent": 100,
     "defauts": [],
     "manques": []
@@ -126,7 +101,7 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 16
+      "n": 19
      }
     ]
    },
@@ -160,22 +135,27 @@
     ]
    },
    "instagram": {
-    "n": 7,
-    "precis": 4,
-    "pourcent": 57,
+    "n": 5,
+    "precis": 3,
+    "pourcent": 60,
     "defauts": [
      {
       "code": "lieu_vague",
       "texte": "lieu à préciser",
-      "n": 3,
-      "exemple": "18 years of Bonobo. 12 years of Levitate. Two crews, two milestones, o"
+      "n": 2,
+      "exemple": "It’s been a while, Tunisia Excited to be back!"
      }
     ],
     "manques": [
      {
       "code": "sans_heure",
       "texte": "heure",
-      "n": 5
+      "n": 3
+     },
+     {
+      "code": "sans_image",
+      "texte": "image",
+      "n": 1
      }
     ]
    },
@@ -193,7 +173,7 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 16
+      "n": 19
      }
     ]
    },
