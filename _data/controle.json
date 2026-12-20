@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "corriges": 0,
  "a_verifier": [
   {
@@ -80,34 +80,27 @@
      }
     ]
    },
-   "resident-advisor": {
-    "n": 1,
-    "precis": 1,
-    "pourcent": 100,
-    "defauts": [],
-    "manques": []
-   },
    "teskerti": {
-    "n": 19,
-    "precis": 19,
+    "n": 18,
+    "precis": 18,
     "pourcent": 100,
     "defauts": [],
     "manques": [
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 19
+      "n": 18
      },
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 16
+      "n": 18
      }
     ]
    },
    "tunis-events": {
-    "n": 4,
-    "precis": 4,
+    "n": 2,
+    "precis": 2,
     "pourcent": 100,
     "defauts": [],
     "manques": []
@@ -160,33 +153,26 @@
     ]
    },
    "teskerti": {
-    "n": 19,
-    "precis": 19,
+    "n": 18,
+    "precis": 18,
     "pourcent": 100,
     "defauts": [],
     "manques": [
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 19
+      "n": 18
      },
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 16
+      "n": 18
      }
     ]
    },
    "tunis_events": {
-    "n": 4,
-    "precis": 4,
-    "pourcent": 100,
-    "defauts": [],
-    "manques": []
-   },
-   "resident_advisor": {
-    "n": 1,
-    "precis": 1,
+    "n": 2,
+    "precis": 2,
     "pourcent": 100,
     "defauts": [],
     "manques": []

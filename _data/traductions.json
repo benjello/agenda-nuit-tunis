@@ -1,9 +1,5 @@
 {
  "titres": {
-  "+1 833 246 4622 - JetBlue Airlines Illinois Office": {
-   "ar": "+1 833 246 4622 - JetBlue Airlines Illinois Office",
-   "en": "+1 833 246 4622 - JetBlue Airlines Illinois Office"
-  },
   "AKRAM MAG en concert": {
    "ar": "AKRAM MAG في حفل موسيقي",
    "en": "AKRAM MAG in concert"
@@ -15,10 +11,6 @@
   "CHAÂBI IS NOT DEAD ! ZINA GASRINIA EDITION": {
    "ar": "(تشابي) ليس ميتاً ZINA GASRINIA EDITION",
    "en": "CHAABI IS NOT DEAD! ZINA GASRINIA EDITION"
-  },
-  "ChichBich Au Sous-Sol 19 Décembre": {
-   "ar": "تشيتشيبيتش في سوب سول كانون الأول/ديسمبر 19",
-   "en": "ChichBich In Sub-Sol December 19"
   },
   "Concert de Noël — Les voix du cœur": {
    "ar": "قس عيد الميلاد - أصوات القلب",
@@ -35,10 +27,6 @@
   "Forest Illusions 22/12": {
    "ar": "آب/أغسطس 22/12",
    "en": "Forest Illusions 22/12"
-  },
-  "Generation 90 | ora club 19/11": {
-   "ar": "نادي التوليد 90 أورا 19/11",
-   "en": "Generation 90 ora club 19/11"
   },
   "Grand mother's mirror 22/12 ( 10H30-12H30 )": {
    "ar": "مرآة الأم الكبرى 22/12 (10: 30-12: 30)",
@@ -83,10 +71,6 @@
   "Réveillon chic - Golden Carthage": {
    "ar": "\"عشية السنة الجديدة\"",
    "en": "Chic New Year's Eve - Golden Carthage"
-  },
-  "SAGA - L'Italien [ DAY EVENT ]": {
-   "ar": "(ساغا) - الإيطالية [يوم العطلة]",
-   "en": "SAGA - The Italian [ DAY EVENT ]"
   },
   "Soirée Réveillon 2027 Saphir Palace": {
    "ar": "عشية السنة الجديدة 2027 قصر سابهير",
@@ -149,11 +133,6 @@
    "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
    "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
   },
-  "_events/auto/resident-advisor/2026-12-19-1-833-246-4622-jetblue-airlines-illinois-office.md": {
-   "cle": "26a261653ead",
-   "ar": "Line-up : ILLINOIS, ASIA (DE)\nمكتب الخطوط الجوية لشبكة &quot; جيت بلوي &quot;",
-   "en": "Line-up : ILLINOIS, ASIA (DE)\n\\+1 833 246 4622 - JetBlue Airlines Illinois Office"
-  },
   "_events/auto/teskerti/2026-12-22-the-comedy-nights.md": {
    "cle": "d3dc780323d7",
    "ar": "ليلة الكوميديا × جولين نادي الكوميديا\n\"الكوميدي ليالي\" \"مُقامة في \"جولين \"المكان الذي يجب أن يُشاهده في \"غاممارث\nاجتماع واحد في الشهر، وجو حميمي وثلاثة كوميديين يتحدثون الفرنسية يتابعون بعضهم البعض على المسرح.\nسيتم الكشف عن التسلسل قريباً جداً\nاحجزي طاولتك الآن لمساء استثنائي",
@@ -168,16 +147,6 @@
    "cle": "8e470c8f32c9",
    "ar": "الاحتفال بعشية العام الجديد 2027 مع (سيوريت إيفنس)\nليلة عائلية، إحتفالية وغير كحولية، محاكاة من قبل فنانين رائعين ومفاجئات جميلة.\nاستمتعوا بحفلة عشاء رويالية موقعة من قِبل طاهينا: مداخل الغورمت، طبقين من الإختيار، و حلوى لذيذة.\nالموسيقى و الفلك و العاطفة للترحيب بالعام الجديد في الجمال",
    "en": "Celebrate New Year's Eve 2027 with SEURETTE EVENTS!\nA family evening, festive and non-alcoholic, animated by great artists and beautiful surprises.\nEnjoy a Royal Dinner signed by our chef: gourmet entrances, two dishes of choice and a delicious dessert.\nMusic, gastronomy and conviviality to welcome the new year in beauty!"
-  },
-  "_events/auto/tunis-events/2026-12-19-chichbich-au-sous-sol-19-decembre.md": {
-   "cle": "5f46a4a61d28",
-   "ar": "سيّدي، نحن ذاهبون إلى (سباسول)!\nفرقة (تشيتش بيك) الحية تصل لمساء مليء بالموسيقى، مزاج جيد ومشاركة!\nيوم السبت 19 من الساعة 00/8 إلى الساعة 00/11 لا فيريري - منضه 7 بيزو\nبالنسبة للتحفظات على شخصين، يمكنك أن تتشارك طاولة مع زوجين آخرين.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\nLOS\nو دائماً في روح الـ (سوبر سول) أمسية إحتفالية و ودودة",
-   "en": "SAY, WE'RE GOING BACK TO SUBSOL!\nChichBich Live Band arrives for an evening full of music, good mood and sharing!\nLive Band Saturday December 19 From 8pm to 11pm La Verrière – Menzah 7 Biss\nNB: For reservations of 2 people, you may share your table with another couple.\nThe Sub-Sol encourages meetings and sharing in a friendly atmosphere.\n的\nAnd always in the spirit of the Sub-Sol: a festive, friendly evening"
-  },
-  "_events/auto/tunis-events/2026-12-19-saga-l-italien-day-event.md": {
-   "cle": "4720e502545e",
-   "ar": "SAGA, 19 DecemberEMBER Restaurant The Italian Gammarth, The White TowerMILKYFIRAS KOBI B2B LUIGINADs FORMIQTAGIR",
-   "en": "SAGA, 19 DECEMBERRestaurant The Italian Gammarth, The White TowerMILKYFIRAS KOBBI B2B LUIGINÄDS FORMIQTAGIR"
   },
   "_events/auto/tunis-events/2026-12-23-concert-de-noel-les-voix-du-cur.md": {
    "cle": "2ea3c2a4e968",
