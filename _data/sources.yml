@@ -349,7 +349,7 @@
   genre: lieu
   scraper: instagram
   categorie: club
-  actif: true
+  actif: false  # pause : club d'été silencieux depuis le 5 décembre (décision de Mahdi du 20 décembre 2026, #19) : remettre à true au printemps
   tous_les_jours: 3
   options:
     compte: osirisclubdjerba
