@@ -263,13 +263,12 @@
   "date": "2026-12-20",
   "a_venir": 24,
   "sept_jours": 11,
-  "sources_actives": 10,
+  "sources_actives": 9,
   "sources_avec_evenements": 4,
   "sources_muettes": [
    "ig-eddisco",
    "ig-hamdi-ryder",
    "ig-kadhem",
-   "ig-osiris-djerba",
    "ig-rock-n-rolla",
    "resident-advisor"
   ],
