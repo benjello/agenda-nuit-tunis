@@ -3,6 +3,7 @@
  "american legion michael steiner post 411": null,
  "b7l9": null,
  "b7l9 art centre": null,
+ "brasserie cycliste": null,
  "carthage thalasso resort": [
   36.9252,
   10.27716
@@ -16,6 +17,10 @@
  "complexe le relais": null,
  "dar jeelen": null,
  "dar ziqua zaghouan": null,
+ "el fuego": [
+  36.85084,
+  10.14863
+ ],
  "el mouradi hammamet": [
   36.36779,
   10.53735
@@ -24,6 +29,7 @@
   36.9057,
   10.3116
  ],
+ "golden rock": null,
  "golf residence hotel": [
   35.88953,
   10.59305
@@ -45,6 +51,10 @@
   36.8428,
   10.19692
  ],
+ "la maison": [
+  36.88204,
+  10.33372
+ ],
  "la perle du lac": [
   36.84707,
   10.27254
@@ -54,7 +64,9 @@
   36.81321,
   10.18154
  ],
+ "le 6 muret": null,
  "le palace complexe miami": null,
+ "le twenty eight lafayette": null,
  "maison de la culture de nabeul": [
   37.04804,
   11.01306
@@ -88,6 +100,7 @@
  "saint vincent de paul cathedral": null,
  "tba studio 52": null,
  "the comedy nights jolene comedy club mardi 22 decembre": null,
+ "the view bistrot marin": null,
  "theatre municipal de tunis": [
   36.79911,
   10.18081

@@ -292,5 +292,41 @@
    "ig-habibi-downtown": 1,
    "recurrentes": 1
   }
+ },
+ {
+  "semaine": "2026-S52",
+  "date": "2026-12-21",
+  "a_venir": 34,
+  "sept_jours": 20,
+  "sources_actives": 9,
+  "sources_avec_evenements": 3,
+  "sources_muettes": [
+   "ig-eddisco",
+   "ig-habibi-downtown",
+   "ig-hamdi-ryder",
+   "ig-kadhem",
+   "ig-rock-n-rolla",
+   "resident-advisor"
+  ],
+  "par_ville": {
+   "tunis": 14,
+   "nabeul": 6
+  },
+  "par_categorie": {
+   "concert": 8,
+   "festival": 6,
+   "club": 3,
+   "humour": 1,
+   "bar": 1,
+   "karaoke": 1
+  },
+  "par_genre": {
+   "agenda": 20
+  },
+  "par_source": {
+   "tunis-events": 12,
+   "teskerti": 7,
+   "recurrentes": 1
+  }
  }
 ]

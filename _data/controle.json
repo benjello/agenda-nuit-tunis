@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "corriges": 0,
  "a_verifier": [
   {
@@ -34,22 +34,22 @@
     ]
    },
    "ig-kadhem": {
-    "n": 2,
+    "n": 1,
     "precis": 0,
     "pourcent": 0,
     "defauts": [
      {
       "code": "lieu_vague",
       "texte": "lieu à préciser",
-      "n": 2,
-      "exemple": "It’s been a while, Tunisia Excited to be back!"
+      "n": 1,
+      "exemple": "KADHEM"
      }
     ],
     "manques": [
      {
       "code": "sans_heure",
       "texte": "heure",
-      "n": 2
+      "n": 1
      }
     ]
    },
@@ -94,16 +94,22 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 15
+      "n": 18
      }
     ]
    },
    "tunis-events": {
-    "n": 2,
-    "precis": 2,
+    "n": 13,
+    "precis": 13,
     "pourcent": 100,
     "defauts": [],
-    "manques": []
+    "manques": [
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 2
+     }
+    ]
    }
   },
   "scrapers": {
@@ -128,22 +134,22 @@
     ]
    },
    "instagram": {
-    "n": 5,
+    "n": 4,
     "precis": 3,
-    "pourcent": 60,
+    "pourcent": 75,
     "defauts": [
      {
       "code": "lieu_vague",
       "texte": "lieu à préciser",
-      "n": 2,
-      "exemple": "It’s been a while, Tunisia Excited to be back!"
+      "n": 1,
+      "exemple": "KADHEM"
      }
     ],
     "manques": [
      {
       "code": "sans_heure",
       "texte": "heure",
-      "n": 3
+      "n": 2
      },
      {
       "code": "sans_image",
@@ -166,16 +172,22 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 15
+      "n": 18
      }
     ]
    },
    "tunis_events": {
-    "n": 2,
-    "precis": 2,
+    "n": 13,
+    "precis": 13,
     "pourcent": 100,
     "defauts": [],
-    "manques": []
+    "manques": [
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 2
+     }
+    ]
    }
   }
  }

@@ -69,6 +69,16 @@
   "ar": "53 Rue Mokhtar Attia, Tunis, Tunis",
   "en": "53 Rue Mokhtar Attia, Tunis, Tunis"
  },
+ "6 Rue Jugurtha": {
+  "de": "fr",
+  "ar": "6 Jugurtha Street",
+  "en": "6 Jugurtha Street"
+ },
+ "6 Rue Jugurtha, Centre-ville de Tunis, Tunis": {
+  "de": "fr",
+  "ar": "6 Rue Jugurtha, Tunis city centre, Tunis",
+  "en": "6 Rue Jugurtha, Tunis city centre, Tunis"
+ },
  "75 Av. Hédi Nouira, Ariana": {
   "de": "fr",
   "ar": "75 Av. Hedi Nouira, Ariana",
@@ -104,6 +114,16 @@
   "ar": "AKRAM MAG في حفل موسيقي",
   "en": "AKRAM MAG in concert"
  },
+ "Abir Kamel - Live Solo": {
+  "de": "en",
+  "fr": "Abir Kamel - Live Solo",
+  "ar": "Abir Kamel - Live Solo"
+ },
+ "Afterwork & Classics": {
+  "de": "fr",
+  "ar": "بعد العمل كلاسيكي",
+  "en": "Afterwork & Classics"
+ },
  "Agendas et billetteries": {
   "de": "fr",
   "ar": "جداول الأعمال والتذاكر",
@@ -113,6 +133,11 @@
   "de": "en",
   "fr": "Une expérience construite sur la connexion, l'émotion et l'énergie pure. Une nuit où les gens viennent",
   "ar": "تجربة مبنية على التواصل والعاطفة والطاقة النقية ليلة يأتي الناس فيها"
+ },
+ "Anis Aloui - Live Duo Aloui & Aloui": {
+  "de": "en",
+  "fr": "Anis Aloui - Live Duo Aloui & Aloui",
+  "ar": "Anis Aloui - Live Duo Aloui"
  },
  "Autre soirée": {
   "de": "fr",
@@ -314,6 +339,11 @@
   "ar": "الملاهي الليلية العامة، مساءات المواضيع، الفنادق والمنتجعات",
   "en": "General nightclubs, theme evenings, hotels and resorts"
  },
+ "Brasserie Cycliste": {
+  "de": "fr",
+  "ar": "Brewery Cycliste",
+  "en": "Brewery Cycliste"
+ },
  "Breeze on Pool": {
   "de": "fr",
   "ar": "بريز على الصوف",
@@ -379,6 +409,11 @@
   "ar": "مركز الفنون",
   "en": "Art centre"
  },
+ "Centre-ville de Tunis": {
+  "de": "fr",
+  "ar": "وسط المدينة، تونس",
+  "en": "Downtown Tunis"
+ },
  "Centres culturels et instituts": {
   "de": "fr",
   "ar": "المراكز والمعاهد الثقافية",
@@ -408,6 +443,11 @@
   "de": "fr",
   "ar": "عند (زاك)",
   "en": "At Zak's"
+ },
+ "Chill Out Playlist": {
+  "de": "fr",
+  "ar": "شيل خارج بلايست",
+  "en": "Chill Out Playlist"
  },
  "China Town Resto": {
   "de": "fr",
@@ -594,6 +634,16 @@
   "ar": "El Catador Carpet Bar",
   "en": "El Catador Carpet Bar"
  },
+ "El Fuego": {
+  "de": "fr",
+  "ar": "El Fuego",
+  "en": "El Fuego"
+ },
+ "El Fuego x Faby": {
+  "de": "fr",
+  "ar": "El Fuego x Faby",
+  "en": "El Fuego x Faby"
+ },
  "El Guitoune": {
   "de": "fr",
   "ar": "El Guitoune",
@@ -719,6 +769,11 @@
   "ar": "Goa Private Beach",
   "en": "Goa Private Beach"
  },
+ "Golden Rock": {
+  "de": "fr",
+  "ar": "Golden Rock",
+  "en": "Golden Rock"
+ },
  "Golf Braü": {
   "de": "fr",
   "ar": "غولف براو",
@@ -754,6 +809,11 @@
   "ar": "مرآة الأم الكبرى 22/12 (10: 30-12: 30)",
   "en": "Grand mother's mirror 22/12 ( 10:30-12:30 )"
  },
+ "Grouvie Social Club": {
+  "de": "fr",
+  "ar": "النادي الاجتماعي",
+  "en": "Social Club"
+ },
  "HOPE Festival returns on 28 November 2026 at Carthage Thalasso, Gammarth, for a new edition.\nAlongside the live music, guests can explore a photography exhibition showcasing selected tunisian photographers’ perspectives, as well as an exhibition space featuring independent brands.": {
   "de": "en",
   "fr": "HOPE Festival revient le 28 novembre 2026 à Carthage Thalasso, Gammarth, pour une nouvelle édition.\nEn plus de la musique live, vous pourrez découvrir une exposition de photographie présentant des perspectives tunisiennes sélectionnées, ainsi qu'un espace d'exposition avec des marques indépendantes.",
@@ -783,6 +843,11 @@
   "de": "fr",
   "ar": "South Hammamet",
   "en": "South Hammamet"
+ },
+ "Hanadi Nsiri & Lotfi Percu - Live Show": {
+  "de": "en",
+  "fr": "Hanadi Nsiri & Lotfi Percu - Spectacle en direct",
+  "ar": "هاندي نسيري لوتيفي بيركو - عرض حي"
  },
  "Happy Hour pour les bières tous les soir jusqu’à 21h": {
   "de": "fr",
@@ -833,11 +898,6 @@
   "de": "fr",
   "ar": "International, French, Mediterranean",
   "en": "International, French, Mediterranean"
- },
- "It’s been a while, Tunisia Excited to be back!": {
-  "de": "fr",
-  "ar": "لقد مر وقت طويل، لقد سعدت تونس بالعودة",
-  "en": "It的s been a while, Tunisia Excited to be back!"
  },
  "Japanese, sushi": {
   "de": "fr",
@@ -914,10 +974,25 @@
   "ar": "الكهف",
   "en": "The Cave"
  },
+ "La Maison": {
+  "de": "fr",
+  "ar": "البيت",
+  "en": "The House"
+ },
+ "La Marsa": {
+  "de": "fr",
+  "ar": "La Marsa",
+  "en": "La Marsa"
+ },
  "La Marsa 2070": {
   "de": "fr",
   "ar": "La Marsa 2070",
   "en": "La Marsa 2070"
+ },
+ "La Marsa, Tunis, La Marsa": {
+  "de": "fr",
+  "ar": "La Marsa, Tunis, La Marsa",
+  "en": "La Marsa, Tunis, La Marsa"
  },
  "La Perla Beach": {
   "de": "fr",
@@ -988,6 +1063,11 @@
   "de": "fr",
   "ar": "ليالي القمار",
   "en": "Layali el Qamar"
+ },
+ "Le 6 Muret": {
+  "de": "fr",
+  "ar": "الـ6 مـوريـت",
+  "en": "The 6 Muret"
  },
  "Le Bambou cuisine asiatique": {
   "de": "fr",
@@ -1089,6 +1169,11 @@
   "ar": "The Tunis Municipal Theatre is the main scene in Tunis (Tunisia) and the mostknown scene in modern Tunisia.",
   "en": "The Tunis Municipal Theatre is the main theatre in Tunis (Tunisia) and the most famous theatre in modern Tunisia."
  },
+ "Le Twenty Eight Lafayette": {
+  "de": "fr",
+  "ar": "The Twenty Eight Lafayette",
+  "en": "The Twenty Eight Lafayette"
+ },
  "Le Vieux Port": {
   "de": "fr",
   "ar": "الميناء القديم",
@@ -1153,6 +1238,11 @@
   "de": "fr",
   "ar": "نادي المايا",
   "en": "Maya Club"
+ },
+ "Menu Saint Sylvestre - Réveillon 2027": {
+  "de": "fr",
+  "ar": "مينو سانت سيلفستر عشية السنة الجديدة 2027",
+  "en": "Menu Saint Sylvestre - New Year's Eve 2027"
  },
  "Mess des Officiers": {
   "de": "fr",
@@ -1243,6 +1333,11 @@
   "de": "fr",
   "ar": "الطائر الأزرق",
   "en": "Blue bird"
+ },
+ "Old Time Blues": {
+  "de": "fr",
+  "ar": "الزرق الزمان القديم",
+  "en": "Old Time Blues"
  },
  "Osiris Club Djerba": {
   "de": "fr",
@@ -1669,6 +1764,11 @@
   "fr": "Le conte de la grotte et le secret de la nuit",
   "ar": "قصة المقهى وسر الليل"
  },
+ "The View Bistrot Marin": {
+  "de": "en",
+  "fr": "La vue Bistrot Marin",
+  "ar": "The View Bistrot Marin"
+ },
  "Théâtre": {
   "de": "fr",
   "ar": "المسرح",
@@ -1714,10 +1814,20 @@
   "ar": "ثلاثمائة وستون",
   "en": "Three hundred and sixty"
  },
+ "Tuesday Night, Live at Le Cycliste": {
+  "de": "en",
+  "fr": "Mardi soir, en direct au Cycliste",
+  "ar": "ليلة الثلاثاء، على الهواء مباشرة في \"لي سيكليست\""
+ },
  "Tunis": {
   "de": "fr",
   "ar": "تونس",
   "en": "Tunis"
+ },
+ "Tunis, Tunis": {
+  "de": "fr",
+  "ar": "تونس، تونس",
+  "en": "Tunis, Tunis"
  },
  "Tunisia": {
   "de": "fr",
@@ -1808,6 +1918,11 @@
   "de": "fr",
   "ar": "Yasmine Hammamet Bar",
   "en": "Yasmine Hammamet Bar"
+ },
+ "Yassine Taktek - Karaoke": {
+  "de": "fr",
+  "ar": "Yassine Taktek - Karaoke",
+  "en": "Yassine Taktek - Karaoke"
  },
  "Yassmine Beach Club": {
   "de": "fr",

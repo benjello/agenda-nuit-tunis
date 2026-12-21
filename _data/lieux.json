@@ -17,8 +17,15 @@
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
   "complexe le relais": "complexe-le-relais",
   "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
+  "Golden Rock": "golden-rock",
+  "Le 6 Muret": "le-6-muret",
+  "The View Bistrot Marin": "the-view-bistrot-marin",
+  "Brasserie Cycliste": "brasserie-cycliste",
   "Saint Vincent de Paul Cathedral": "saint-vincent-de-paul-cathedral",
-  "AÏNA": "aina"
+  "AÏNA": "aina",
+  "El Fuego": "el-fuego",
+  "Le Twenty Eight Lafayette": "le-twenty-eight-lafayette",
+  "La Maison": "la-maison"
  },
  "carte": [
   {
@@ -100,6 +107,24 @@
    "ville": "tunis",
    "lat": 36.9057,
    "lon": 10.3116,
+   "n": 1
+  },
+  {
+   "slug": "el-fuego",
+   "nom": "El Fuego",
+   "type": "autre",
+   "ville": "tunis",
+   "lat": 36.85084,
+   "lon": 10.14863,
+   "n": 1
+  },
+  {
+   "slug": "la-maison",
+   "nom": "La Maison",
+   "type": "centre",
+   "ville": "tunis",
+   "lat": 36.88204,
+   "lon": 10.33372,
    "n": 1
   }
  ]

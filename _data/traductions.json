@@ -4,13 +4,29 @@
    "ar": "AKRAM MAG في حفل موسيقي",
    "en": "AKRAM MAG in concert"
   },
+  "Abir Kamel - Live Solo": {
+   "fr": "Abir Kamel - Live Solo",
+   "ar": "Abir Kamel - Live Solo"
+  },
+  "Afterwork & Classics": {
+   "ar": "بعد العمل كلاسيكي",
+   "en": "Afterwork & Classics"
+  },
   "An experience built on connection, emotion, and pure energy. A night where people come tog": {
    "fr": "Une expérience construite sur la connexion, l'émotion et l'énergie pure. Une nuit où les gens viennent",
    "ar": "تجربة مبنية على التواصل والعاطفة والطاقة النقية ليلة يأتي الناس فيها"
   },
+  "Anis Aloui - Live Duo Aloui & Aloui": {
+   "fr": "Anis Aloui - Live Duo Aloui & Aloui",
+   "ar": "Anis Aloui - Live Duo Aloui"
+  },
   "CHAÂBI IS NOT DEAD ! ZINA GASRINIA EDITION": {
    "ar": "(تشابي) ليس ميتاً ZINA GASRINIA EDITION",
    "en": "CHAABI IS NOT DEAD! ZINA GASRINIA EDITION"
+  },
+  "Chill Out Playlist": {
+   "ar": "شيل خارج بلايست",
+   "en": "Chill Out Playlist"
   },
   "Concert de Noël — Les voix du cœur": {
    "ar": "قس عيد الميلاد - أصوات القلب",
@@ -24,6 +40,10 @@
    "ar": "Gala 2027-Family Alcohol-Free Dinner",
    "en": "Gala 2027-Family Alcohol-Free Dinner"
   },
+  "El Fuego x Faby": {
+   "ar": "El Fuego x Faby",
+   "en": "El Fuego x Faby"
+  },
   "Forest Illusions 22/12": {
    "ar": "آب/أغسطس 22/12",
    "en": "Forest Illusions 22/12"
@@ -31,6 +51,14 @@
   "Grand mother's mirror 22/12 ( 10H30-12H30 )": {
    "ar": "مرآة الأم الكبرى 22/12 (10: 30-12: 30)",
    "en": "Grand mother's mirror 22/12 ( 10:30-12:30 )"
+  },
+  "Grouvie Social Club": {
+   "ar": "النادي الاجتماعي",
+   "en": "Social Club"
+  },
+  "Hanadi Nsiri & Lotfi Percu - Live Show": {
+   "fr": "Hanadi Nsiri & Lotfi Percu - Spectacle en direct",
+   "ar": "هاندي نسيري لوتيفي بيركو - عرض حي"
   },
   "Happy Hour pour les bières tous les soir jusqu’à 21h": {
    "ar": "ساعة سعيدة للجعة كل ليلة حتى الساعة التاسعة",
@@ -40,9 +68,13 @@
    "ar": "حلوى هيدجوغ (10H30-12H30)",
    "en": "Hedgehog & candies ( 10H30-12H30 )"
   },
-  "It’s been a while, Tunisia Excited to be back!": {
-   "ar": "لقد مر وقت طويل، لقد سعدت تونس بالعودة",
-   "en": "It的s been a while, Tunisia Excited to be back!"
+  "Menu Saint Sylvestre - Réveillon 2027": {
+   "ar": "مينو سانت سيلفستر عشية السنة الجديدة 2027",
+   "en": "Menu Saint Sylvestre - New Year's Eve 2027"
+  },
+  "Old Time Blues": {
+   "ar": "الزرق الزمان القديم",
+   "en": "Old Time Blues"
   },
   "Ramy Ayach": {
    "ar": "Ramy Ayach",
@@ -92,9 +124,17 @@
    "ar": "(تري سيتي) قريب. Hearthug",
    "en": "Tri-City near. HearThug"
   },
+  "Tuesday Night, Live at Le Cycliste": {
+   "fr": "Mardi soir, en direct au Cycliste",
+   "ar": "ليلة الثلاثاء، على الهواء مباشرة في \"لي سيكليست\""
+  },
   "World Of Tails 21/12": {
    "fr": "Monde des queues 21/12",
    "ar": "عالم التايلز 21/12"
+  },
+  "Yassine Taktek - Karaoke": {
+   "ar": "Yassine Taktek - Karaoke",
+   "en": "Yassine Taktek - Karaoke"
   }
  },
  "notices": {
@@ -107,11 +147,6 @@
    "cle": "03e8b7a0525f",
    "fr": "CHAÂBI N'EST PAS MORT !\nÉDITION DE LA ZINE GARINIA\nDe Kasserine aux scènes à travers la Tunisie, Zina Gasrinia maintient l'esprit de Chaâbi et Mezoued vivant à travers sa voix puissante et sa présence unique.\nUn patrimoine vivant, porté d'une génération à l'autre.\nCHAÂBI n'est pas mort.\nIl vit avec des vocaux comme des cris.\nC'est pas vrai.\nDimanche 20 décembre\nÀ partir de 20 heures\nLa ville de Tunis\nEntrée libre\nPrévu par @alymrabet .",
    "ar": "\"تشابي\" ليست ميتة!\nZINA غارسيا EDITION <unk>\nFrom Kasserine to stages across Tunisia, Zina Gasrinia keeps the spirit of Chaâbi and Mezoued alive through her powerful voice and unique presence.\nتراث حي ينتقل من جيل إلى آخر\n(تشابي) ليس ميتاً\nإنها تعيش من خلال الفهود مثلها.\n<unk>\nالأحد، 20 ديسمبر\nمن 8 مساءً\n<unk> @habibidowntown_, Tunis\n<unk> Free entry\nمُنحت بواسطة @alymrabet."
-  },
-  "_events/auto/ig-kadhem/2026-12-18-its-been-a-while-tunisia-excited-to-be-back.md": {
-   "cle": "e61e54b239b5",
-   "fr": "Ça faisait un moment, Tunisie -Excite d'être de retour !\nPrésenter ma sortie sur @lelantusrecords avec une sortie exclusive sur @steps.club.sousse la semaine prochaine\n18 décembre\nRendez-vous sur le dancefloor",
-   "ar": "لقد مر وقت طويل، تونس راضية عن العودة\nعرض إطلاقي على @lelantusrecords مع حفل إطلاق حصري على @steps.club.sousse الأسبوع المقبل\n18 كانون الأول/ديسمبر\nأراك في قاعة الرقص"
   },
   "_events/auto/ig-kadhem/2027-01-17-kadhem.md": {
    "cle": "546ec44892b9",
@@ -148,6 +183,31 @@
    "ar": "الاحتفال بعشية العام الجديد 2027 مع (سيوريت إيفنس)\nليلة عائلية، إحتفالية وغير كحولية، محاكاة من قبل فنانين رائعين ومفاجئات جميلة.\nاستمتعوا بحفلة عشاء رويالية موقعة من قِبل طاهينا: مداخل الغورمت، طبقين من الإختيار، و حلوى لذيذة.\nالموسيقى و الفلك و العاطفة للترحيب بالعام الجديد في الجمال",
    "en": "Celebrate New Year's Eve 2027 with SEURETTE EVENTS!\nA family evening, festive and non-alcoholic, animated by great artists and beautiful surprises.\nEnjoy a Royal Dinner signed by our chef: gourmet entrances, two dishes of choice and a delicious dessert.\nMusic, gastronomy and conviviality to welcome the new year in beauty!"
   },
+  "_events/auto/tunis-events/2026-12-21-afterwork-classics.md": {
+   "cle": "73f3768b4d51",
+   "fr": "Afterwork & Classics nuit au Golden Rock avec heure de bonheur sur les bières toute la nuit: 10 Celtia ou Amstel pour 60 dt, 10 Beck's ou Heineken pour 70 dt. Réserve fortement recommandée.",
+   "ar": "بعد العمل ليلة كلاسيكية في \"جولدن روك\" مع ساعة سعيدة على الجعة طوال الليل 10 \"سيلتيا\" أو \"أمستن\" لـ60 نرداً، 10 \"بيك\" أو \"هينكين\" لـ70 نرداً وأوصي بقوة بالتحفظ."
+  },
+  "_events/auto/tunis-events/2026-12-21-chill-out-playlist.md": {
+   "cle": "b795200e29f6",
+   "fr": "Refroidir la soirée playlist, à partir de 22h. Une partie du programme hebdomadaire.",
+   "ar": "اهدئي ليلة اللعب من 22 ساعة جزء من البرنامج الأسبوعي."
+  },
+  "_events/auto/tunis-events/2026-12-22-abir-kamel-live-solo.md": {
+   "cle": "3001517ea71d",
+   "fr": "Abir Kamel en solo, à partir de 22h.",
+   "ar": "(أبير كامل) يعيش بمفرده من الساعة 22"
+  },
+  "_events/auto/tunis-events/2026-12-22-old-time-blues.md": {
+   "cle": "cf63e1e9cf07",
+   "fr": "Yassine Karoui avec Hamza Bouchnak, Knibiss et amis, une soirée 100% blues. Entrée 10 DT.",
+   "ar": "Yassine Karoui with Hamza Bouchnak, Knibis and friends, a 100% blues night. أدخل 10 دي تي"
+  },
+  "_events/auto/tunis-events/2026-12-22-tuesday-night-live-at-le-cycliste.md": {
+   "cle": "89d4d1c7d5c9",
+   "fr": "Live Session avec Chiheb Ben Lakhal, une soirée musicale avec une ambiance détendue. Entrée libre (entrée libre).",
+   "ar": "جلسة حية مع (شيهب بن لاخال) أمسية موسيقية مع جو مسترخي دخول مجاني (مرتبة مؤقتة)."
+  },
   "_events/auto/tunis-events/2026-12-23-concert-de-noel-les-voix-du-cur.md": {
    "cle": "2ea3c2a4e968",
    "ar": "البيت الروسي في تونس يسره دعوتك إلى حفل إحتفالي مع فريق \"أصوات القلب\" الصوتي\nبينما نقترب من عيد الميلاد، دعونا نجتمع معا لتشارك لحظة موسيقية لطيفة في الإعداد الرائع لسانت فنسنت دي بول كاتدرال.\nتحت قبوها المرتفعة سوف تتردد بأغاني عيد الميلاد والعام الجديد، بالإضافة إلى حبل جميلة من خلفيات مختلفة",
@@ -157,6 +217,36 @@
    "cle": "fb1f0c2367bd",
    "fr": "Tri-City fait son retour à Aïna Gammarth cette pause d'hiver, ramenant l'équipage pour une autre nuit de musique, d'énergie et de bonnes personnes.\nPour cette édition, nous accueillons HearThug aux côtés de l'équipage de Tri-City pour un voyage à travers des rainures profondes, des rythmes hypnotiques et tout ce qui se trouve entre les deux.\nAttendez le B2B2B habituel de l'équipage, où trois sélecteurs se rencontrent derrière les ponts, se nourrissant mutuellement de l'énergie et laissant la musique prendre sa propre direction.\nUn stand, quatre perspectives, pas de borne",
    "ar": "(تري سيتي) يعيدها إلى (أينا جامارث) في عطلة الشتاء هذه، ويعيد الطاقم إلى بعضه لليلة أخرى من الموسيقى والطاقة والناس الطيبين.\nمن أجل هذه الطبعة، نرحب بـ (هارتوغ) إلى جانب طاقم (تري سيتي) من أجل رحلة عبر الجاذبية العميقة، الإيقاعات المغناطيسية، وكل شيء بين.\nنتوقع من فريق \"بي2 بي2\" المعتاد من الطاقم، حيث يجتمع ثلاثة مختارين خلف الطوابق، يتغذون على طاقة بعضهم البعض ويسمحون للموسيقى أن تأخذ اتجاهها الخاص.\nكشك واحد، أربعة منظورات، لا حدود"
+  },
+  "_events/auto/tunis-events/2026-12-23-yassine-taktek-karaoke.md": {
+   "cle": "888a45b2ecfd",
+   "fr": "Karaoké avec Yassine Taktek, à partir de 22h.",
+   "ar": "كاروكي مع ياسين تاكتيك من 22 ساعة"
+  },
+  "_events/auto/tunis-events/2026-12-24-anis-aloui-live-duo-aloui-aloui.md": {
+   "cle": "c7a87abc12e1",
+   "fr": "Anis Aloui live duo Aloui & Aloui, à partir de 22h.",
+   "ar": "Anis Aloui live duo Aloui & Aloui, from 22h."
+  },
+  "_events/auto/tunis-events/2026-12-25-el-fuego-x-faby.md": {
+   "cle": "c2c157a55f33",
+   "fr": "Faby (Pays-Bas) avec Nadsoons et Fery.",
+   "ar": "Faby (هولندا) with Nadsoons and Fery."
+  },
+  "_events/auto/tunis-events/2026-12-26-grouvie-social-club.md": {
+   "cle": "594961b5cfe3",
+   "fr": "Deuxième nuit de l'anniversaire, de retour à Tunis.",
+   "ar": "في الليلة الثانية من الذكرى في تونس"
+  },
+  "_events/auto/tunis-events/2026-12-26-hanadi-nsiri-lotfi-percu-live-show.md": {
+   "cle": "4d03fcfb7e32",
+   "fr": "Hanadi Nsiri et Lotfi Percu en direct, à partir de 22h.",
+   "ar": "هانادي نسيري و لوتيفي بيركو عرض حي من 22 ساعة"
+  },
+  "_events/auto/tunis-events/2026-12-31-menu-saint-sylvestre-reveillon-2027.md": {
+   "cle": "386d05ed4e67",
+   "fr": "Dîner avec le chanteur et guitariste Latifa Bouguerra, puis Spectre à minuit. 240 DT par personne, eau minérale inclus.",
+   "ar": "عشاء مع مغنية حية وجيتارية لاتيفا بوغيرا ثم سبيكتر في منتصف الليل 240 دي تي لكل شخص، بما في ذلك الماء المعدني."
   }
  }
 }
