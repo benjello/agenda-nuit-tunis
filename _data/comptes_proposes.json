@@ -1,5 +1,5 @@
 {
- "lu_le": "2026-12-15",
+ "lu_le": "2026-12-21",
  "hashtags": [
   "gammarth",
   "lamarsa",
@@ -23,168 +23,175 @@
  ],
  "comptes": [
   {
-   "compte": "the_wave_hammamet",
-   "nom": "THE WAVE LOUNGE HAMMAMET",
-   "soirees": 5,
+   "compte": "crush.lounge_tun",
+   "nom": "CRUSH LOUNGE",
+   "soirees": 6,
    "cite": 0,
    "hashtags": [
-    "hammametnightlife"
+    "hammametnightlife",
+    "tunisnight",
+    "tunisparty",
+    "nightlifetunisia"
    ],
    "lieux": [
-    "HÔTEL ZENITH – MREZGA HAMMAMET",
-    "THE WAVE LOUNGE – HÔTEL ZENITH MREZGA, HAMMAMET",
-    "The Wave Lounge — Hôtel Zenith, Mrezga, Hammamet"
+    "Hotel Riva Hammamet",
+    "Crush Lounge — Hôtel Riva, Hammamet",
+    "Crush Lounge – Hotel Riva, Hammamet"
    ],
-   "derniere": "2026-12-14",
-   "exemple": "https://www.instagram.com/p/Dg7MIHhINBE/",
+   "derniere": "2026-12-20",
+   "exemple": "https://www.instagram.com/p/DhLmQPEgFGF/",
    "suivi": false
   },
   {
    "compte": "lesoussol.live",
    "nom": "Le sous-sol",
-   "soirees": 4,
+   "soirees": 6,
    "cite": 0,
    "hashtags": [
     "tunisnightlife",
-    "tunisparty",
+    "tunisnight",
     "soireetunis",
     "partytunisia"
    ],
    "lieux": [
     "Le Sous-sol"
    ],
-   "derniere": "2026-09-22",
-   "exemple": "https://www.instagram.com/p/DdmU2Cjo5xo/",
+   "derniere": "2026-11-28",
+   "exemple": "https://www.instagram.com/p/DgSDA13oKls/",
    "suivi": false
   },
   {
-   "compte": "beehiveclub",
-   "nom": "Bee Hive Club",
-   "soirees": 2,
-   "cite": 1,
-   "hashtags": [
-    "gammarth",
-    "tunisiannightlife"
-   ],
-   "lieux": [],
-   "derniere": "2026-12-14",
-   "exemple": "https://www.instagram.com/p/Dg8DB2dRXW6/",
-   "suivi": false
-  },
-  {
-   "compte": "restauranttanit_lyon",
-   "nom": "Restaurant TANIT Lyon",
-   "soirees": 3,
+   "compte": "joia.indoor.restaurant",
+   "nom": "Joïa Indoor Restaurant",
+   "soirees": 4,
    "cite": 0,
    "hashtags": [
+    "tunisnightlife"
+   ],
+   "lieux": [
+    "JOÏA Indoor – Menzah 4, Tunis",
+    "Avenue du 10 Décembre 1948, Menzah 4, Tunis",
+    "Menzah 4, Tunis"
+   ],
+   "derniere": "2026-11-30",
+   "exemple": "https://www.instagram.com/p/DgXpQ4KISTO/",
+   "suivi": false
+  },
+  {
+   "compte": "the_wave_hammamet",
+   "nom": "THE WAVE LOUNGE HAMMAMET",
+   "soirees": 4,
+   "cite": 0,
+   "hashtags": [
+    "hammametnightlife",
+    "nightlifetunisia"
+   ],
+   "lieux": [
+    "Hôtel Zenith Mrezga Hammamet",
+    "The Wave Lounge – Hôtel Zenith, Mrezga Hammamet",
+    "The Wave Lounge — Hôtel Zenith, Mrezga, Hammamet"
+   ],
+   "derniere": "2026-10-01",
+   "exemple": "https://www.instagram.com/p/Dd7zjYyEZc6/",
+   "suivi": false
+  },
+  {
+   "compte": "soiree_hammamet.sousse",
+   "nom": "Soirée Hammamet Sousse",
+   "soirees": 2,
+   "cite": 0,
+   "hashtags": [
+    "hammametnightlife",
     "soireetunis"
    ],
    "lieux": [
-    "TANIT – Spécialités Tunisiennes",
-    "TANIT – Lyon Guillotière"
+    "Hammamet Hotel Zénith 🇹🇳"
    ],
-   "derniere": "2026-12-14",
-   "exemple": "https://www.instagram.com/p/Dg7ZkVeBOL7/",
+   "derniere": "2026-12-21",
+   "exemple": "https://www.instagram.com/p/DhNd_xSo6DD/",
+   "suivi": false
+  },
+  {
+   "compte": "mk.events.official",
+   "nom": "MK EVENTS",
+   "soirees": 2,
+   "cite": 0,
+   "hashtags": [
+    "clubbingtunisie",
+    "partytunisia"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-20",
+   "exemple": "https://www.instagram.com/p/DhK0h8rN2o4/",
+   "suivi": false
+  },
+  {
+   "compte": "thebloom_gammarth",
+   "nom": "The Bloom Resto & Lounge",
+   "soirees": 2,
+   "cite": 0,
+   "hashtags": [
+    "gammarth",
+    "tunisnight"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-19",
+   "exemple": "https://www.instagram.com/p/DhIQ1pFiPlN/",
+   "suivi": false
+  },
+  {
+   "compte": "kasp3r__",
+   "nom": "Kasper",
+   "soirees": 2,
+   "cite": 0,
+   "hashtags": [
+    "afrohousetunisia"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-10",
+   "exemple": "https://www.instagram.com/p/DgwfeE1uF39/",
+   "suivi": false
+  },
+  {
+   "compte": "tmrs_mr",
+   "nom": "T Mrs & Mr",
+   "soirees": 2,
+   "cite": 0,
+   "hashtags": [
+    "tunisparty",
+    "partytunisia"
+   ],
+   "lieux": [],
+   "derniere": "2026-11-22",
+   "exemple": "https://www.instagram.com/p/DgCpRcQM5sa/",
+   "suivi": false
+  },
+  {
+   "compte": "rockysharma07",
+   "nom": "Ashish Ranjan",
+   "soirees": 2,
+   "cite": 0,
+   "hashtags": [
+    "tunistechno",
+    "afrohousetunisia"
+   ],
+   "lieux": [],
+   "derniere": "2026-11-03",
+   "exemple": "https://www.instagram.com/p/DfQzJ4MMbit/",
    "suivi": false
   },
   {
    "compte": "nafh_a31",
    "nom": "Nafha",
-   "soirees": 3,
+   "soirees": 2,
    "cite": 0,
    "hashtags": [
     "hammametnightlife",
-    "tunisparty",
-    "tunisiannightlife"
+    "nightlifetunisia"
    ],
    "lieux": [],
    "derniere": "2026-10-31",
-   "exemple": "https://www.instagram.com/p/DfK8WEys9uD/",
-   "suivi": false
-  },
-  {
-   "compte": "steps.club.sousse",
-   "nom": "",
-   "soirees": 0,
-   "cite": 2,
-   "hashtags": [],
-   "lieux": [],
-   "derniere": "",
-   "exemple": "",
-   "suivi": false
-  },
-  {
-   "compte": "venus_music_officiel",
-   "nom": "",
-   "soirees": 2,
-   "cite": 0,
-   "hashtags": [
-    "partytunisia"
-   ],
-   "lieux": [
-    "@ironbar.sousse"
-   ],
-   "derniere": "2026-12-14",
-   "exemple": "https://www.instagram.com/p/Dg8JluzIZHB/",
-   "suivi": false
-  },
-  {
-   "compte": "challenge.lounge",
-   "nom": "Challenge Lounge Hammamet",
-   "soirees": 2,
-   "cite": 0,
-   "hashtags": [
-    "hammametnightlife"
-   ],
-   "lieux": [
-    "Challenge Resto Lounge"
-   ],
-   "derniere": "2026-12-13",
-   "exemple": "https://www.instagram.com/p/Dg6BzBBoO5w/",
-   "suivi": false
-  },
-  {
-   "compte": "les.delices.de.tunis",
-   "nom": "Les délices de tunis",
-   "soirees": 2,
-   "cite": 0,
-   "hashtags": [
-    "tunisparty",
-    "soireetunis"
-   ],
-   "lieux": [
-    "264 avenue Félix Geneslay, 72100 Le Mans"
-   ],
-   "derniere": "2026-12-13",
-   "exemple": "https://www.instagram.com/p/Dg5ak2vChjC/",
-   "suivi": false
-  },
-  {
-   "compte": "beccalamarsoise",
-   "nom": "Becca La Marsoise",
-   "soirees": 2,
-   "cite": 0,
-   "hashtags": [
-    "tunisnight",
-    "tunisiannightlife"
-   ],
-   "lieux": [],
-   "derniere": "2026-12-12",
-   "exemple": "https://www.instagram.com/p/Dg1tB8jutVp/",
-   "suivi": false
-  },
-  {
-   "compte": "myriam_vibes",
-   "nom": "Myriam Vibes",
-   "soirees": 2,
-   "cite": 0,
-   "hashtags": [
-    "tunisparty",
-    "soireetunis"
-   ],
-   "lieux": [],
-   "derniere": "2026-11-08",
-   "exemple": "https://www.instagram.com/p/Dfe810UNQ76/",
+   "exemple": "https://www.instagram.com/p/DfKWsFyNFuU/",
    "suivi": false
   },
   {
@@ -201,7 +208,35 @@
    "suivi": false
   },
   {
-   "compte": "alg_paris",
+   "compte": "moroccobyjoseph",
+   "nom": "Morocco by Joseph",
+   "soirees": 2,
+   "cite": 0,
+   "hashtags": [
+    "clubbingtunisie",
+    "partytunisia"
+   ],
+   "lieux": [],
+   "derniere": "2026-10-23",
+   "exemple": "https://www.instagram.com/p/De2RBmxxiFC/",
+   "suivi": false
+  },
+  {
+   "compte": "paglax060",
+   "nom": "Rajneesh kumar",
+   "soirees": 2,
+   "cite": 0,
+   "hashtags": [
+    "tunistechno",
+    "afrohousetunisia"
+   ],
+   "lieux": [],
+   "derniere": "2026-10-05",
+   "exemple": "https://www.instagram.com/p/DeG-du3BUxV/",
+   "suivi": false
+  },
+  {
+   "compte": "toyroompune_",
    "nom": "",
    "soirees": 0,
    "cite": 1,
@@ -212,18 +247,7 @@
    "suivi": false
   },
   {
-   "compte": "olivia_gammarth",
-   "nom": "",
-   "soirees": 0,
-   "cite": 1,
-   "hashtags": [],
-   "lieux": [],
-   "derniere": "",
-   "exemple": "",
-   "suivi": false
-  },
-  {
-   "compte": "ironbar.sousse",
+   "compte": "waxbartunisie",
    "nom": "",
    "soirees": 0,
    "cite": 1,
@@ -245,41 +269,6 @@
    "suivi": false
   },
   {
-   "compte": "audiodrome_club",
-   "nom": "",
-   "soirees": 0,
-   "cite": 1,
-   "hashtags": [],
-   "lieux": [],
-   "derniere": "",
-   "exemple": "",
-   "suivi": false
-  },
-  {
-   "compte": "fabrikhalle",
-   "nom": "",
-   "soirees": 0,
-   "cite": 1,
-   "hashtags": [],
-   "lieux": [],
-   "derniere": "",
-   "exemple": "",
-   "suivi": false
-  },
-  {
-   "compte": "night_boom1996",
-   "nom": "Night Club Boom",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "hammametnightlife"
-   ],
-   "lieux": [],
-   "derniere": "2026-12-14",
-   "exemple": "https://www.instagram.com/p/Dg8rO-SIhZt/",
-   "suivi": false
-  },
-  {
    "compte": "papi_doux",
    "nom": "PAPIDOUX",
    "soirees": 1,
@@ -288,40 +277,10 @@
     "tunisnightlife"
    ],
    "lieux": [
-    "Papidoux – Belvédère"
+    "Papidoux – Bistrot · Bar à Vin"
    ],
-   "derniere": "2026-12-14",
-   "exemple": "https://www.instagram.com/p/Dg8cC5wR1WL/",
-   "suivi": false
-  },
-  {
-   "compte": "aina.tunis",
-   "nom": "AÏNA",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunisnightlife"
-   ],
-   "lieux": [
-    "AÏNA - Complexe Touristique Le Cap, Gammarth Avec le soutien"
-   ],
-   "derniere": "2026-12-14",
-   "exemple": "https://www.instagram.com/p/Dg77rhFtefo/",
-   "suivi": false
-  },
-  {
-   "compte": "amaretto.official",
-   "nom": "Amaretto",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunisparty"
-   ],
-   "lieux": [
-    "@olivia_gammarth"
-   ],
-   "derniere": "2026-12-14",
-   "exemple": "https://www.instagram.com/p/Dg7V_D5IYTN/",
+   "derniere": "2026-12-21",
+   "exemple": "https://www.instagram.com/p/DhNjEkCRanY/",
    "suivi": false
   },
   {
@@ -335,77 +294,335 @@
    "lieux": [
     "@nammos_mahdiaa"
    ],
-   "derniere": "2026-12-14",
-   "exemple": "https://www.instagram.com/p/Dg7qcvjRHph/",
+   "derniere": "2026-12-21",
+   "exemple": "https://www.instagram.com/p/DhNl3p7RYRb/",
    "suivi": false
   },
   {
-   "compte": "999999999_live",
-   "nom": "999999999",
+   "compte": "the_roof_gammarth",
+   "nom": "The Roof",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-12-14",
-   "exemple": "https://www.instagram.com/p/Dg78CE7hwpw/",
-   "suivi": false
-  },
-  {
-   "compte": "lamorozomusic",
-   "nom": "lamorozomusic",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-12-14",
-   "exemple": "https://www.instagram.com/p/Dg6Hn4NOJSl/",
-   "suivi": false
-  },
-  {
-   "compte": "chefeyad.tunisie",
-   "nom": "Chef Eyad Tunisia شيف اياد تونس",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunisparty"
+    "gammarth"
    ],
    "lieux": [
-    "Résidence Regency 3, Cité Les Pins, Les Berges du Lac 2, Tun"
+    "The Roof Gammarth – Tunisia"
    ],
-   "derniere": "2026-12-13",
-   "exemple": "https://www.instagram.com/p/Dg5JwftIKtj/",
+   "derniere": "2026-12-20",
+   "exemple": "https://www.instagram.com/p/DhLZcetBMVY/",
    "suivi": false
   },
   {
-   "compte": "sidi.bousaidvaldeurope",
-   "nom": "SIDI BOU SAID VAL D’EUROPE",
+   "compte": "nourhenmua",
+   "nom": "Nourhen Bensalem💄",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "gammarth"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-20",
+   "exemple": "https://www.instagram.com/p/DhLqhy4ttbs/",
+   "suivi": false
+  },
+  {
+   "compte": "le_panier__",
+   "nom": "Le Panier",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "lamarsa"
+   ],
+   "lieux": [
+    "Retrait lundi dès 14 h à La Marsa ou à El Menzah 6"
+   ],
+   "derniere": "2026-12-20",
+   "exemple": "https://www.instagram.com/p/DhK9yhtDdRP/",
+   "suivi": false
+  },
+  {
+   "compte": "forest_tunis",
+   "nom": "Forest Tunis",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
     "soireetunis"
    ],
    "lieux": [
-    "5 place Octogonale, 77700 Chessy – Val d’Europe. 📞 Réservati"
+    "Forest Hotel – Radisson Blu, Tunis"
    ],
-   "derniere": "2026-12-13",
-   "exemple": "https://www.instagram.com/p/Dg47zpLowrH/",
+   "derniere": "2026-12-20",
+   "exemple": "https://www.instagram.com/p/DhLR10wNk6H/",
    "suivi": false
   },
   {
-   "compte": "zozo.musik",
-   "nom": "Zozo",
+   "compte": "la.brise.terre.mer",
+   "nom": "La Brise • Restaurant vue mer",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "tunistechno"
+    "soireetunis"
+   ],
+   "lieux": [
+    "Rooftop La Brise, Soliman Erriadh"
+   ],
+   "derniere": "2026-12-20",
+   "exemple": "https://www.instagram.com/p/DhLQVs4NkGO/",
+   "suivi": false
+  },
+  {
+   "compte": "narnobeats",
+   "nom": "~ Nʌrno ~",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "afrohousetunisia"
    ],
    "lieux": [],
+   "derniere": "2026-12-20",
+   "exemple": "https://www.instagram.com/p/DhHuiSKxJqV/",
+   "suivi": false
+  },
+  {
+   "compte": "bandida.tn",
+   "nom": "BANDIDA🍒",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "gammarth"
+   ],
+   "lieux": [
+    "ORCELA Lounge · Hôtel Aqua Viva, Gammarth"
+   ],
+   "derniere": "2026-12-19",
+   "exemple": "https://www.instagram.com/p/DhJPGlhi5Gy/",
+   "suivi": false
+  },
+  {
+   "compte": "ramadan__mziri",
+   "nom": "رمضان مزيري Ramadan Mziri 🇬🇧",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "tunisnight"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-19",
+   "exemple": "https://www.instagram.com/p/DhJDOINI6ym/",
+   "suivi": false
+  },
+  {
+   "compte": "baghdadjunior1",
+   "nom": "Baghdad Junior Lounge",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "soireetunis"
+   ],
+   "lieux": [
+    "Baghdad Junior — Rue Kemal Ataturk, Tunis centre-ville"
+   ],
+   "derniere": "2026-12-19",
+   "exemple": "https://www.instagram.com/p/DhIYwnEIHbr/",
+   "suivi": false
+  },
+  {
+   "compte": "f0xdj",
+   "nom": "FØX 🦊🎧",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "afrohousetunisia"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-19",
+   "exemple": "https://www.instagram.com/p/DhJSqa3A9tH/",
+   "suivi": false
+  },
+  {
+   "compte": "razvanguina",
+   "nom": "Razvan Guina",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "afrohousetunisia"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-19",
+   "exemple": "https://www.instagram.com/p/DhJNvRbo_QP/",
+   "suivi": false
+  },
+  {
+   "compte": "merydoll2",
+   "nom": "Meryem Messaoudi",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "yasminehammamet"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-18",
+   "exemple": "https://www.instagram.com/p/DhGD_esR9Pu/",
+   "suivi": false
+  },
+  {
+   "compte": "sarah_saadi1",
+   "nom": "Sarah Saadi",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "tunisnight"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-17",
+   "exemple": "https://www.instagram.com/p/DhEMB7Iu3T3/",
+   "suivi": false
+  },
+  {
+   "compte": "maraschino_tn",
+   "nom": "MARASCHINO®",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "tunisnight"
+   ],
+   "lieux": [
+    "LOCATION: Aïna Gammarth"
+   ],
+   "derniere": "2026-12-17",
+   "exemple": "https://www.instagram.com/p/DhDryggoLFM/",
+   "suivi": false
+  },
+  {
+   "compte": "hazar.mhadhbi",
+   "nom": "Hazar Mhadhbi",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "soireetunis"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-17",
+   "exemple": "https://www.instagram.com/p/DhDkE8HIKlH/",
+   "suivi": false
+  },
+  {
+   "compte": "cappuccino_lac",
+   "nom": "",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "soireetunis"
+   ],
+   "lieux": [
+    "Réservations ouvertes (tickets disponibles directement sur p"
+   ],
+   "derniere": "2026-12-17",
+   "exemple": "https://www.instagram.com/p/DhDEizWIMUz/",
+   "suivi": false
+  },
+  {
+   "compte": "lecomptoirdetunis",
+   "nom": "Le Comptoir de Tunis",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "soireetunis"
+   ],
+   "lieux": [
+    "Le Comptoir de Tunis"
+   ],
+   "derniere": "2026-12-16",
+   "exemple": "https://www.instagram.com/p/DhBVajigjhD/",
+   "suivi": false
+  },
+  {
+   "compte": "hbs_88",
+   "nom": "HBS",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "monastir"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-15",
+   "exemple": "https://www.instagram.com/p/Dg-mtHtxtyH/",
+   "suivi": false
+  },
+  {
+   "compte": "house_bxl",
+   "nom": "𝐓𝐡𝐞 𝐇𝐨𝐮𝐬𝐞",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "clubbingtunisie"
+   ],
+   "lieux": [
+    "MIRANO"
+   ],
+   "derniere": "2026-12-15",
+   "exemple": "https://www.instagram.com/p/Dg-l5q5NR21/",
+   "suivi": false
+  },
+  {
+   "compte": "bouryma_luxury_events",
+   "nom": "Bouryma events",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "lamarsa"
+   ],
+   "lieux": [
+    "Tennis Club de La Marsa"
+   ],
+   "derniere": "2026-12-14",
+   "exemple": "https://www.instagram.com/p/Dg8a3HlMyKB/",
+   "suivi": false
+  },
+  {
+   "compte": "wassim_siyaha_06",
+   "nom": "𝐋𝐞 𝐏𝐇É𝐍𝐈𝐗 🐦‍🔥",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "soireetunis"
+   ],
+   "lieux": [
+    "Hôtel Zénith – Hammamet, Tunisie 🇹🇳"
+   ],
+   "derniere": "2026-12-14",
+   "exemple": "https://www.instagram.com/p/Dg8aNEuNXw9/",
+   "suivi": false
+  },
+  {
+   "compte": "thecoastlineevents",
+   "nom": "THE COASTLINE EVENTS",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "soireetunis"
+   ],
+   "lieux": [
+    "TUNA BEACH CLUB - HABARADUWA"
+   ],
+   "derniere": "2026-12-14",
+   "exemple": "https://www.instagram.com/p/Dg7gy8QE90l/",
+   "suivi": false
+  },
+  {
+   "compte": "lamaisonbleue.tunis",
+   "nom": "Maison Bleu",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "soireetunis"
+   ],
+   "lieux": [
+    "141, Avenue de la liberté - Tunis"
+   ],
    "derniere": "2026-12-13",
-   "exemple": "https://www.instagram.com/p/Dg2GMVWNo1L/",
+   "exemple": "https://www.instagram.com/p/Dg5nB-kobJM/",
    "suivi": false
   },
   {
@@ -422,238 +639,139 @@
    "suivi": false
   },
   {
-   "compte": "tunisiafestus",
-   "nom": "Tunisia Fest",
+   "compte": "brandstar.official",
+   "nom": "BRAND STAR",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
     "tunisparty"
    ],
-   "lieux": [],
-   "derniere": "2026-12-11",
-   "exemple": "https://www.instagram.com/p/Dg0gsmmFVvu/",
-   "suivi": false
-  },
-  {
-   "compte": "nataliaprioriello",
-   "nom": "NAT ♡",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
+   "lieux": [
+    "Radisson Blu Tunis"
    ],
-   "lieux": [],
-   "derniere": "2026-12-11",
-   "exemple": "https://www.instagram.com/p/Dg0nTZ1SfRs/",
+   "derniere": "2026-12-12",
+   "exemple": "https://www.instagram.com/p/Dg3MoR4oVsT/",
    "suivi": false
   },
   {
-   "compte": "hard_solution_sample",
-   "nom": "Hard Solution",
+   "compte": "tuni.senslyon",
+   "nom": "Tuni'sens festival",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-12-11",
-   "exemple": "https://www.instagram.com/p/Dg0MusYoD9f/",
-   "suivi": false
-  },
-  {
-   "compte": "eviltwiinmusic",
-   "nom": "EVIL TWIIN",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-12-11",
-   "exemple": "https://www.instagram.com/p/Dgzb0hCohWp/",
-   "suivi": false
-  },
-  {
-   "compte": "lagoulue2026",
-   "nom": "La Goulue",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunisnight"
+    "tunisparty"
    ],
    "lieux": [
-    "3 Rue Hédi Nouira, Centre-ville"
+    "CCVA – 234 cours Émile-Zola, 69100 Villeurbanne"
    ],
-   "derniere": "2026-12-10",
-   "exemple": "https://www.instagram.com/p/DgxYMlFNlQq/",
+   "derniere": "2026-12-12",
+   "exemple": "https://www.instagram.com/p/Dg2IYp6xFbE/",
    "suivi": false
   },
   {
-   "compte": "lebistrottunis",
-   "nom": "Le bistrot de Tunis",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunisnight"
-   ],
-   "lieux": [
-    "4 Rue Hédi Nouira, Centre-ville"
-   ],
-   "derniere": "2026-12-10",
-   "exemple": "https://www.instagram.com/p/DgwBWsXtukS/",
-   "suivi": false
-  },
-  {
-   "compte": "voyagram.tn",
-   "nom": "Voyagram",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "soireetunis"
-   ],
-   "lieux": [],
-   "derniere": "2026-12-10",
-   "exemple": "https://www.instagram.com/p/Dgw_NJhFVfy/",
-   "suivi": false
-  },
-  {
-   "compte": "lepilau",
-   "nom": "Le Pilau",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "soireetunis"
-   ],
-   "lieux": [
-    "Le PILAU – Hôtel Nour Congress & Resort, Bizerte"
-   ],
-   "derniere": "2026-12-09",
-   "exemple": "https://www.instagram.com/p/DguG13oN151/",
-   "suivi": false
-  },
-  {
-   "compte": "this.is.type",
-   "nom": "TYPÉ",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-12-09",
-   "exemple": "https://www.instagram.com/p/DguGbZfh6zh/",
-   "suivi": false
-  },
-  {
-   "compte": "amical.events",
-   "nom": "amical.events",
+   "compte": "_theventist",
+   "nom": "Theventist",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
     "partytunisia"
    ],
-   "lieux": [
-    "Secret Location"
-   ],
-   "derniere": "2026-12-08",
-   "exemple": "https://www.instagram.com/p/DgsiUCjDZFs/",
+   "lieux": [],
+   "derniere": "2026-12-12",
+   "exemple": "https://www.instagram.com/p/Dg3SZjHopC9/",
    "suivi": false
   },
   {
-   "compte": "olea.music",
-   "nom": "OLEA",
+   "compte": "beergardenhammamet",
+   "nom": "Beer Garden Brasserie &Steakhouse",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "tunistechno"
+    "hammametnightlife"
    ],
    "lieux": [],
-   "derniere": "2026-12-08",
-   "exemple": "https://www.instagram.com/p/DgsCUnCI95Q/",
+   "derniere": "2026-12-11",
+   "exemple": "https://www.instagram.com/p/DgzdEZrIVxk/",
    "suivi": false
   },
   {
-   "compte": "thebloom_gammarth",
-   "nom": "The Bloom Resto & Lounge",
+   "compte": "roohelmedinalounge",
+   "nom": "Rooh El Medina Lounge",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "gammarth"
+    "hammametnightlife"
+   ],
+   "lieux": [
+    "Lieu : Rooh El Medina Lounge – Hammamet"
+   ],
+   "derniere": "2026-12-09",
+   "exemple": "https://www.instagram.com/p/DgvVb8nCYAL/",
+   "suivi": false
+  },
+  {
+   "compte": "afrohousecommunity",
+   "nom": "Afro House Community ❤️‍🔥",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "afrohousetunisia"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-09",
+   "exemple": "https://www.instagram.com/p/DgmpjomN6g_/",
+   "suivi": false
+  },
+  {
+   "compte": "hana_arfaoui",
+   "nom": "HANA ARFAOUI",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "tunisnightlife"
    ],
    "lieux": [],
    "derniere": "2026-12-07",
-   "exemple": "https://www.instagram.com/p/DgoH8GSKU7Y/",
+   "exemple": "https://www.instagram.com/p/DgqDxYmCArY/",
    "suivi": false
   },
   {
-   "compte": "thebridge__tunis",
-   "nom": "The Bridge Official",
+   "compte": "tunisianexperience",
+   "nom": "The Tunisian experience",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "tunisiannightlife"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-07",
+   "exemple": "https://www.instagram.com/p/DgpX1srot0c/",
+   "suivi": false
+  },
+  {
+   "compte": "tunivisions_foundation",
+   "nom": "Tunivisions Foundation",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
     "tunisnight"
    ],
-   "lieux": [
-    "Hôtel Radisson Blu - Tunis"
-   ],
-   "derniere": "2026-12-07",
-   "exemple": "https://www.instagram.com/p/DgqDCgHofMH/",
+   "lieux": [],
+   "derniere": "2026-12-06",
+   "exemple": "https://www.instagram.com/p/Dgng5wwiPvy/",
    "suivi": false
   },
   {
-   "compte": "pointbartunis",
-   "nom": "Poinbar Tunis",
+   "compte": "kido__vibe",
+   "nom": "KIDO 🪐",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "soireetunis"
-   ],
-   "lieux": [
-    "Point Bar – Hôtel Belvédère Fourati, 10 Avenue des États-Uni"
-   ],
-   "derniere": "2026-12-07",
-   "exemple": "https://www.instagram.com/p/Dgpyd1uqym7/",
-   "suivi": false
-  },
-  {
-   "compte": "breezil.wav",
-   "nom": "BREEZIL",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
+    "djerbanight"
    ],
    "lieux": [],
-   "derniere": "2026-12-07",
-   "exemple": "https://www.instagram.com/p/DfWv-_TxrB5/",
-   "suivi": false
-  },
-  {
-   "compte": "tn.nv.clb",
-   "nom": "Tunis Nouveau Club - تونس النادي الجديد",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunisnight"
-   ],
-   "lieux": [
-    "Five venues across Lafayette, one festival bracelet"
-   ],
-   "derniere": "2026-12-04",
-   "exemple": "https://www.instagram.com/p/Dgif6FLtbU-/",
-   "suivi": false
-  },
-  {
-   "compte": "fran.ziz.ca",
-   "nom": "Franzizca",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-12-04",
-   "exemple": "https://www.instagram.com/p/DgcsoDztneu/",
+   "derniere": "2026-12-05",
+   "exemple": "https://www.instagram.com/p/DglFmbyBX_Q/",
    "suivi": false
   },
   {
@@ -670,156 +788,44 @@
    "suivi": false
   },
   {
-   "compte": "punyapatilp",
-   "nom": "punya",
+   "compte": "bhaaskar.9133",
+   "nom": "Bhaaskar Chaubey ( Chaubey ji )",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
     "tunistechno"
+   ],
+   "lieux": [],
+   "derniere": "2026-12-03",
+   "exemple": "https://www.instagram.com/p/DgfPorHtUST/",
+   "suivi": false
+  },
+  {
+   "compte": "soussatv18",
+   "nom": "سوسة TV",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "sousse"
    ],
    "lieux": [],
    "derniere": "2026-12-02",
-   "exemple": "https://www.instagram.com/p/Dgcy1DZIDbl/",
+   "exemple": "https://www.instagram.com/p/DgcFm0tgPMZ/",
    "suivi": false
   },
   {
-   "compte": "orientwave.tunisia",
-   "nom": "ORIENT WAVE | TUNISIA",
+   "compte": "ana_hcord",
+   "nom": "✞𝐀.𝐋♡︎",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
     "soireetunis"
    ],
    "lieux": [
-    "The Z Hotel Sfax"
-   ],
-   "derniere": "2026-11-30",
-   "exemple": "https://www.instagram.com/p/DgXT_jMt6Fd/",
-   "suivi": false
-  },
-  {
-   "compte": "parisianochams",
-   "nom": "Parisiano Chams Mankour",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "clubbingtunisie"
-   ],
-   "lieux": [
-    "12 avenue des Entrepreneurs"
-   ],
-   "derniere": "2026-11-30",
-   "exemple": "https://www.instagram.com/p/DgXhM0MgudE/",
-   "suivi": false
-  },
-  {
-   "compte": "cafclcc",
-   "nom": "TotalEnergies CAFCL & CAFCC 🏆",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunisnight"
-   ],
-   "lieux": [],
-   "derniere": "2026-11-28",
-   "exemple": "https://www.instagram.com/p/DgSu5Pko-TJ/",
-   "suivi": false
-  },
-  {
-   "compte": "mamma_mia_beach_bar",
-   "nom": "Mamma Mia Restaurant Beach Bar",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "nightlifetunisia"
-   ],
-   "lieux": [
-    "Mamma Mia – Rosa Beach, Monastir"
+    "Yasmine Hammamet 🇹🇳"
    ],
    "derniere": "2026-11-26",
-   "exemple": "https://www.instagram.com/p/DgOFzRRBYPC/",
-   "suivi": false
-  },
-  {
-   "compte": "photons_music",
-   "nom": "Photons 🪩",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-11-26",
-   "exemple": "https://www.instagram.com/p/DgHlVSfMcLA/",
-   "suivi": false
-  },
-  {
-   "compte": "wassim.ben.slimane",
-   "nom": "Ouassim Ben Slimane",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "soireetunis"
-   ],
-   "lieux": [
-    "CASA TUNISIA"
-   ],
-   "derniere": "2026-11-25",
-   "exemple": "https://www.instagram.com/p/DgLLXLTIya9/",
-   "suivi": false
-  },
-  {
-   "compte": "habibi.ya.party",
-   "nom": "💎Habibi ya - حبيبي يا💎",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "soireetunis"
-   ],
-   "lieux": [
-    "B CLUB – GENÈVE 🇨🇭"
-   ],
-   "derniere": "2026-11-25",
-   "exemple": "https://www.instagram.com/p/DgJ7ESehk8K/",
-   "suivi": false
-  },
-  {
-   "compte": "nicjohnston",
-   "nom": "Nic Johnston",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-11-25",
-   "exemple": "https://www.instagram.com/p/DgLj1tbiwN0/",
-   "suivi": false
-  },
-  {
-   "compte": "dj.abir_officiel",
-   "nom": "DJ ABIR HMILA",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunisparty"
-   ],
-   "lieux": [],
-   "derniere": "2026-11-23",
-   "exemple": "https://www.instagram.com/p/DgGUJDiN-3O/",
-   "suivi": false
-  },
-  {
-   "compte": "tmrs_mr",
-   "nom": "T Mrs & Mr",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunisparty"
-   ],
-   "lieux": [],
-   "derniere": "2026-11-22",
-   "exemple": "https://www.instagram.com/p/DgCpRcQM5sa/",
+   "exemple": "https://www.instagram.com/p/DgOVHTnoHO-/",
    "suivi": false
   },
   {
@@ -838,18 +844,81 @@
    "suivi": false
   },
   {
-   "compte": "wissemsouifi",
-   "nom": "Wissem Souifi",
+   "compte": "mouhibattouchi",
+   "nom": "",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "soireetunis"
+    "nightlifetunisia"
    ],
-   "lieux": [
-    "𝐆𝐨𝐥𝐝𝐞𝐧 𝐂𝐚𝐫𝐭𝐡𝐚𝐠𝐞 𝐇𝐨𝐭𝐞𝐥 & 𝐑𝐞𝐬𝐢𝐝𝐞𝐧𝐜𝐞 𝐆𝐚𝐦𝐦𝐚𝐫𝐭𝐡"
+   "lieux": [],
+   "derniere": "2026-11-22",
+   "exemple": "https://www.instagram.com/p/DgDgVGhiAGy/",
+   "suivi": false
+  },
+  {
+   "compte": "achraf_werghi",
+   "nom": "moment catcher",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "tunisnight"
    ],
-   "derniere": "2026-11-18",
-   "exemple": "https://www.instagram.com/p/Df5Xg1fm9Cs/",
+   "lieux": [],
+   "derniere": "2026-11-20",
+   "exemple": "https://www.instagram.com/p/Df-fe4psxND/",
+   "suivi": false
+  },
+  {
+   "compte": "yallahabibi_us",
+   "nom": "YALLA HABIBI",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "tunisnight"
+   ],
+   "lieux": [],
+   "derniere": "2026-11-19",
+   "exemple": "https://www.instagram.com/p/Df6EyD7C5mK/",
+   "suivi": false
+  },
+  {
+   "compte": "dj__viv",
+   "nom": "DJ VIV",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "clubbingtunisie"
+   ],
+   "lieux": [],
+   "derniere": "2026-11-19",
+   "exemple": "https://www.instagram.com/p/Df7_y5sCBbf/",
+   "suivi": false
+  },
+  {
+   "compte": "discoarab",
+   "nom": "Disco Arabesquo // ديسكو أرابسكو",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "nightlifetunisia"
+   ],
+   "lieux": [],
+   "derniere": "2026-11-19",
+   "exemple": "https://www.instagram.com/p/Df74A4TugET/",
+   "suivi": false
+  },
+  {
+   "compte": "a_millennial__mom",
+   "nom": "Komal Surti♡",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "afrohousetunisia"
+   ],
+   "lieux": [],
+   "derniere": "2026-11-16",
+   "exemple": "https://www.instagram.com/p/DfzSXonKBOa/",
    "suivi": false
   },
   {
@@ -858,7 +927,7 @@
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "afrohousetunisia"
+    "tunistechno"
    ],
    "lieux": [],
    "derniere": "2026-11-14",
@@ -866,16 +935,18 @@
    "suivi": false
   },
   {
-   "compte": "taoufik_hasnaoui",
-   "nom": "Taoufik Hasnaoui",
+   "compte": "pointbartunis",
+   "nom": "Poinbar Tunis",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
     "soireetunis"
    ],
-   "lieux": [],
+   "lieux": [
+    "Point Bar – Hôtel Belvédère Fourati, Tunis"
+   ],
    "derniere": "2026-11-13",
-   "exemple": "https://www.instagram.com/p/Dfs1YeQOPC7/",
+   "exemple": "https://www.instagram.com/p/DfsTiUNvmxn/",
    "suivi": false
   },
   {
@@ -884,7 +955,7 @@
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "afrohousetunisia"
+    "tunistechno"
    ],
    "lieux": [],
    "derniere": "2026-11-13",
@@ -892,16 +963,44 @@
    "suivi": false
   },
   {
-   "compte": "arlobhai",
-   "nom": "Arlo Bhai",
+   "compte": "elhamra_gammarth",
+   "nom": "El Hamra Gammarth",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "afrohousetunisia"
+    "gammarth"
    ],
    "lieux": [],
-   "derniere": "2026-11-13",
-   "exemple": "https://www.instagram.com/p/DfrJu2tvZ2T/",
+   "derniere": "2026-11-12",
+   "exemple": "https://www.instagram.com/p/Dfo6WS_xjs-/",
+   "suivi": false
+  },
+  {
+   "compte": "velvet.sousse",
+   "nom": "Velvet",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "nightlifetunisia"
+   ],
+   "lieux": [
+    "Velvet Sousse – Your next night out starts here!"
+   ],
+   "derniere": "2026-11-12",
+   "exemple": "https://www.instagram.com/p/DfqKoaYI9Ij/",
+   "suivi": false
+  },
+  {
+   "compte": "jlayelbenarbia",
+   "nom": "Ben Arbia Jlayel",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "nightlifetunisia"
+   ],
+   "lieux": [],
+   "derniere": "2026-11-11",
+   "exemple": "https://www.instagram.com/p/Dfm_xWVx8U4/",
    "suivi": false
   },
   {
@@ -918,21 +1017,21 @@
    "suivi": false
   },
   {
-   "compte": "move_nightclub",
-   "nom": "Move Nightclub Exeter",
+   "compte": "myriam_vibes",
+   "nom": "Myriam Vibes",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "tunistechno"
+    "tunisparty"
    ],
    "lieux": [],
-   "derniere": "2026-11-06",
-   "exemple": "https://www.instagram.com/p/DfZ08fWjoqq/",
+   "derniere": "2026-11-08",
+   "exemple": "https://www.instagram.com/p/Dfe810UNQ76/",
    "suivi": false
   },
   {
-   "compte": "jackiehollander",
-   "nom": "Jackie Hollander",
+   "compte": "wasted",
+   "nom": "WASTED",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
@@ -940,72 +1039,100 @@
    ],
    "lieux": [],
    "derniere": "2026-11-04",
-   "exemple": "https://www.instagram.com/p/DfU4kT2B0WB/",
+   "exemple": "https://www.instagram.com/p/DfU6jjjhA0g/",
    "suivi": false
   },
   {
-   "compte": "m.bxsv",
-   "nom": "MURAD",
+   "compte": "sameur_ha",
+   "nom": "AkA MAWKLI 7alazoun",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-11-01",
-   "exemple": "https://www.instagram.com/p/DfK1fvHsLK4/",
-   "suivi": false
-  },
-  {
-   "compte": "chida.mohamed_",
-   "nom": "Mohamed Chida | Tunisian Photographer & Videographer 📸",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
+    "afrohousetunisia"
    ],
    "lieux": [],
    "derniere": "2026-10-30",
-   "exemple": "https://www.instagram.com/p/DfGZ--3IeXW/",
+   "exemple": "https://www.instagram.com/p/DfH-ymejvxE/",
    "suivi": false
   },
   {
-   "compte": "mariodaia__",
-   "nom": "Mario Daia",
+   "compte": "shivani_vibes66",
+   "nom": "Shivani Podisetti",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "lamarsa"
+    "tunistechno"
    ],
    "lieux": [],
-   "derniere": "2026-10-25",
-   "exemple": "https://www.instagram.com/p/De5wHPwnF3r/",
+   "derniere": "2026-10-28",
+   "exemple": "https://www.instagram.com/p/DfBVZNJyf8Z/",
    "suivi": false
   },
   {
-   "compte": "d_zar22",
-   "nom": "Dhia Zarrouki",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunisnight"
-   ],
-   "lieux": [],
-   "derniere": "2026-10-24",
-   "exemple": "https://www.instagram.com/p/De4shEAMIyD/",
-   "suivi": false
-  },
-  {
-   "compte": "ilye_s31k",
-   "nom": "Ilyes Mansour",
+   "compte": "akankshaa._01",
+   "nom": "Akanksha Chaudhary",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
     "clubbingtunisie"
    ],
    "lieux": [],
+   "derniere": "2026-10-24",
+   "exemple": "https://www.instagram.com/p/De3gUKFqFlw/",
+   "suivi": false
+  },
+  {
+   "compte": "patchwork_aouina_lac2",
+   "nom": "Patchwork",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "soireetunis"
+   ],
+   "lieux": [
+    "𝗣𝗮𝘁𝗰𝗵𝘄𝗼𝗿𝗸 𝗟'𝗔𝗼𝘂𝗶𝗻𝗮 vous donne rendez-vous pour une soirée ex"
+   ],
    "derniere": "2026-10-22",
-   "exemple": "https://www.instagram.com/p/DYR1L6atmcr/",
+   "exemple": "https://www.instagram.com/p/Deyo8zFDBW4/",
+   "suivi": false
+  },
+  {
+   "compte": "alexxdaoudd",
+   "nom": "Alexander Daoud الكسندر داود",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "tunisnight"
+   ],
+   "lieux": [],
+   "derniere": "2026-10-21",
+   "exemple": "https://www.instagram.com/p/Dew1qhyIIkz/",
+   "suivi": false
+  },
+  {
+   "compte": "martyclubgammarth",
+   "nom": "Marty club",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "gammarth"
+   ],
+   "lieux": [],
+   "derniere": "2026-10-20",
+   "exemple": "https://www.instagram.com/p/DeupmDaJGTb/",
+   "suivi": false
+  },
+  {
+   "compte": "vaidikavyass",
+   "nom": "Vaidika Vyas",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "clubbingtunisie"
+   ],
+   "lieux": [],
+   "derniere": "2026-10-15",
+   "exemple": "https://www.instagram.com/p/Deg_ycUg6mA/",
    "suivi": false
   },
   {
@@ -1022,18 +1149,18 @@
    "suivi": false
   },
   {
-   "compte": "elhammra.vip.hammamet",
-   "nom": "El Hammra VIP Hammamet",
+   "compte": "tunisian_rooom",
+   "nom": "Tunisian_Room",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "hammametnightlife"
+    "tunisiannightlife"
    ],
    "lieux": [
-    "https://maps.app.goo.gl/4Namo7wHrpVCdvLt6"
+    "Secret location"
    ],
-   "derniere": "2026-10-13",
-   "exemple": "https://www.instagram.com/p/DeczfnDKDPG/",
+   "derniere": "2026-10-14",
+   "exemple": "https://www.instagram.com/p/DefWoKOtuDA/",
    "suivi": false
   },
   {
@@ -1042,7 +1169,7 @@
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "afrohousetunisia"
+    "tunistechno"
    ],
    "lieux": [],
    "derniere": "2026-10-13",
@@ -1063,217 +1190,111 @@
    "suivi": false
   },
   {
-   "compte": "bjarne.lan",
-   "nom": "Bjarne Langenohl",
+   "compte": "story.the.club",
+   "nom": "Story The Club",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "tunistechno"
+    "nightlifetunisia"
    ],
    "lieux": [],
-   "derniere": "2026-10-08",
-   "exemple": "https://www.instagram.com/p/Dd6ETRIK6_x/",
+   "derniere": "2026-10-10",
+   "exemple": "https://www.instagram.com/p/DeUL1O3DJvU/",
    "suivi": false
   },
   {
-   "compte": "akona.official",
-   "nom": "Akona",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-10-07",
-   "exemple": "https://www.instagram.com/p/DeLHYEehh3f/",
-   "suivi": false
-  },
-  {
-   "compte": "jaax.music",
-   "nom": "Jaax",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-10-06",
-   "exemple": "https://www.instagram.com/p/DeIIRHdETGC/",
-   "suivi": false
-  },
-  {
-   "compte": "salontoutart",
-   "nom": "Salon Tout-Art",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "soireetunis"
-   ],
-   "lieux": [
-    "OÙ ? 1 rue des Feuillantines, 75005 Paris"
-   ],
-   "derniere": "2026-10-05",
-   "exemple": "https://www.instagram.com/p/DeHPkXesp_n/",
-   "suivi": false
-  },
-  {
-   "compte": "_40forty_",
-   "nom": "FORTY / RUSSIAN RAVER",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-10-05",
-   "exemple": "https://www.instagram.com/p/DeGyzjaIRBQ/",
-   "suivi": false
-  },
-  {
-   "compte": "paglax060",
-   "nom": "Rajneesh kumar",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "afrohousetunisia"
-   ],
-   "lieux": [],
-   "derniere": "2026-10-05",
-   "exemple": "https://www.instagram.com/p/DeG-du3BUxV/",
-   "suivi": false
-  },
-  {
-   "compte": "fahad_ahmad_ansari",
-   "nom": "Fahad",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "afrohousetunisia"
-   ],
-   "lieux": [],
-   "derniere": "2026-09-29",
-   "exemple": "https://www.instagram.com/p/Dd4Jqo5SICU/",
-   "suivi": false
-  },
-  {
-   "compte": "pushpendralaughs",
-   "nom": "Pushpendra Laughs",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "afrohousetunisia"
-   ],
-   "lieux": [],
-   "derniere": "2026-09-28",
-   "exemple": "https://www.instagram.com/p/Dd1RpKmTd52/",
-   "suivi": false
-  },
-  {
-   "compte": "333cxt",
-   "nom": "333CXT",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [],
-   "derniere": "2026-09-27",
-   "exemple": "https://www.instagram.com/p/DdcA0vJsJUT/",
-   "suivi": false
-  },
-  {
-   "compte": "imen.saidiiiii",
-   "nom": "Imen Saidi",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "soireetunis"
-   ],
-   "lieux": [
-    "LILLE 🇫🇷"
-   ],
-   "derniere": "2026-09-26",
-   "exemple": "https://www.instagram.com/p/DdxCFoQIeRy/",
-   "suivi": false
-  },
-  {
-   "compte": "t72.ae",
-   "nom": "T72",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunistechno"
-   ],
-   "lieux": [
-    "P7 Arena, Media One Hotel, Dubai"
-   ],
-   "derniere": "2026-09-21",
-   "exemple": "https://www.instagram.com/p/DdjhY-MDdE1/",
-   "suivi": false
-  },
-  {
-   "compte": "kido__vibe",
-   "nom": "KIDO 🪐",
+   "compte": "zahoujerbi",
+   "nom": "Al Zahou Jerbi - الزّهو الجربي 🇹🇳",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
     "djerbanight"
    ],
    "lieux": [],
-   "derniere": "2026-09-20",
-   "exemple": "https://www.instagram.com/p/DdhoVeyMLz-/",
+   "derniere": "2026-10-04",
+   "exemple": "https://www.instagram.com/p/DeFbdAMIGAc/",
    "suivi": false
   },
   {
-   "compte": "molo.tunis",
-   "nom": "Molo",
+   "compte": "dj.khalilogene",
+   "nom": "DJ KHALILOGENE",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "tunisnightlife"
+    "nightlifetunisia"
    ],
-   "lieux": [],
-   "derniere": "2026-09-18",
-   "exemple": "https://www.instagram.com/p/DdbmpnLozIO/",
+   "lieux": [
+    "Montréal"
+   ],
+   "derniere": "2026-10-02",
+   "exemple": "https://www.instagram.com/p/Dd_bnUmqJD7/",
    "suivi": false
   },
   {
-   "compte": "liancee.official",
-   "nom": "LianCee | DJ/Producer",
+   "compte": "unfilteredaanya",
+   "nom": "_Aanya_",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "tunistechno"
+    "clubbingtunisie"
    ],
    "lieux": [],
+   "derniere": "2026-09-22",
+   "exemple": "https://www.instagram.com/p/DdfB1QITSYb/",
+   "suivi": false
+  },
+  {
+   "compte": "luxenightlife.events",
+   "nom": "LUXE NIGHTLIFE EVENTS",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "clubbingtunisie"
+   ],
+   "lieux": [
+    "@toyroompune_"
+   ],
    "derniere": "2026-09-17",
-   "exemple": "https://www.instagram.com/p/DdZbjTfNTgu/",
+   "exemple": "https://www.instagram.com/p/DdYa5oXhLqY/",
    "suivi": false
   },
   {
-   "compte": "__ninjalee_",
-   "nom": "Lynx",
+   "compte": "latino__hammamet",
+   "nom": "LATINO HAMMAMET",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "tunistechno"
+    "hammametnightlife"
    ],
    "lieux": [],
-   "derniere": "2026-09-16",
-   "exemple": "https://www.instagram.com/p/DdXBX_JzFR2/",
+   "derniere": "2026-09-10",
+   "exemple": "https://www.instagram.com/p/DdAsWqOCoNI/",
    "suivi": false
   },
   {
-   "compte": "music.by.kaboobi",
-   "nom": "kaboobi☆",
+   "compte": "meetmyvibes",
+   "nom": "MEET MY VIBES",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "tunistechno"
+    "monastir"
    ],
    "lieux": [],
-   "derniere": "2026-09-15",
-   "exemple": "https://www.instagram.com/p/DdU0d4WhJLt/",
+   "derniere": "2026-09-09",
+   "exemple": "https://www.instagram.com/p/DdE731Rx-zb/",
+   "suivi": false
+  },
+  {
+   "compte": "trusty0uuu",
+   "nom": "TRUSTY",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "tunisiadj"
+   ],
+   "lieux": [],
+   "derniere": "2026-09-06",
+   "exemple": "https://www.instagram.com/p/Dc8YgaeIVDF/",
    "suivi": false
   },
   {
@@ -1282,11 +1303,24 @@
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "tunisnight"
+    "tunisiannightlife"
    ],
    "lieux": [],
    "derniere": "2026-09-04",
    "exemple": "https://www.instagram.com/p/Dc4Vu5xAw9o/",
+   "suivi": false
+  },
+  {
+   "compte": "ami.ndee_02",
+   "nom": "𝐀𝐌𝐈𝐍𝐃𝐄𝐄 | CONTENT CREATOR 🧿💘",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "clubbingtunisie"
+   ],
+   "lieux": [],
+   "derniere": "2026-09-03",
+   "exemple": "https://www.instagram.com/p/Dc0z8U_gjaa/",
    "suivi": false
   },
   {
@@ -1303,18 +1337,29 @@
    "suivi": false
   },
   {
-   "compte": "lionsclubtunismedina",
-   "nom": "Lions Club Tunis Medina",
+   "compte": "ronimusix",
+   "nom": "Jaron Sharf",
    "soirees": 1,
    "cite": 0,
    "hashtags": [
-    "soireetunis"
+    "clubbingtunisie"
    ],
-   "lieux": [
-    "Espace Le Chalet Events – Arôme Resto Café, Sidi Thabet"
+   "lieux": [],
+   "derniere": "2026-08-28",
+   "exemple": "https://www.instagram.com/p/DclhBXtRqn_/",
+   "suivi": false
+  },
+  {
+   "compte": "mumbaiclublife",
+   "nom": "Mumbai Nightlife | Clubs & Lifestyle",
+   "soirees": 1,
+   "cite": 0,
+   "hashtags": [
+    "clubbingtunisie"
    ],
-   "derniere": "2026-08-29",
-   "exemple": "https://www.instagram.com/p/DcotlRruSEp/",
+   "lieux": [],
+   "derniere": "2026-08-25",
+   "exemple": "https://www.instagram.com/p/DcebVSeTL2O/",
    "suivi": false
   },
   {
@@ -1341,34 +1386,6 @@
    "lieux": [],
    "derniere": "2026-08-23",
    "exemple": "https://www.instagram.com/p/DcZEVQlIOeH/",
-   "suivi": false
-  },
-  {
-   "compte": "manzo_soukra",
-   "nom": "Manzo",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "tunisiannightlife"
-   ],
-   "lieux": [
-    "Le Boeuf sur le toit - La Soukra"
-   ],
-   "derniere": "2026-08-19",
-   "exemple": "https://www.instagram.com/p/DcPTANqt_jx/",
-   "suivi": false
-  },
-  {
-   "compte": "montasar_bsb",
-   "nom": "dj montassar",
-   "soirees": 1,
-   "cite": 0,
-   "hashtags": [
-    "partytunisia"
-   ],
-   "lieux": [],
-   "derniere": "2026-08-19",
-   "exemple": "https://www.instagram.com/p/DcNAKC8lchw/",
    "suivi": false
   }
  ]
