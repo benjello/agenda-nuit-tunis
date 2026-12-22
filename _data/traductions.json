@@ -1,36 +1,24 @@
 {
  "titres": {
+  "26.12 Downtown Tunis": {
+   "ar": "26-12 في وسط تونس",
+   "en": "26.12 Downtown Tunis"
+  },
   "AKRAM MAG en concert": {
    "ar": "AKRAM MAG في حفل موسيقي",
    "en": "AKRAM MAG in concert"
   },
-  "Abir Kamel - Live Solo": {
-   "fr": "Abir Kamel - Live Solo",
-   "ar": "Abir Kamel - Live Solo"
+  "Adam's Airplane": {
+   "ar": "طائرة آدم الجوية",
+   "en": "Adam's Airplane"
   },
-  "Afterwork & Classics": {
-   "ar": "بعد العمل كلاسيكي",
-   "en": "Afterwork & Classics"
+  "Ameni Jouili Live Performance": {
+   "fr": "Ameni Jouili Live Performance",
+   "ar": "Ameni Jouili Live Performance"
   },
-  "An experience built on connection, emotion, and pure energy. A night where people come tog": {
-   "fr": "Une expérience construite sur la connexion, l'émotion et l'énergie pure. Une nuit où les gens viennent",
-   "ar": "تجربة مبنية على التواصل والعاطفة والطاقة النقية ليلة يأتي الناس فيها"
-  },
-  "Anis Aloui - Live Duo Aloui & Aloui": {
-   "fr": "Anis Aloui - Live Duo Aloui & Aloui",
-   "ar": "Anis Aloui - Live Duo Aloui"
-  },
-  "CHAÂBI IS NOT DEAD ! ZINA GASRINIA EDITION": {
-   "ar": "(تشابي) ليس ميتاً ZINA GASRINIA EDITION",
-   "en": "CHAABI IS NOT DEAD! ZINA GASRINIA EDITION"
-  },
-  "Chill Out Playlist": {
-   "ar": "شيل خارج بلايست",
-   "en": "Chill Out Playlist"
-  },
-  "Concert de Noël — Les voix du cœur": {
-   "ar": "قس عيد الميلاد - أصوات القلب",
-   "en": "Christmas Concert — Voices of the Heart"
+  "Brothers grimm bakery 23/12 ( 10H30-12H30 )": {
+   "ar": "مخبز الأخوة الرمّام 23/12 (10H30-12H30)",
+   "en": "Brothers grimm bakery 23/12 ( 10H30-12H30 )"
   },
   "DÎNER GALA – RÉVEILLON 2027 à Sfax": {
    "ar": "DINER GALA - REVEILLON 2027 in Sfax",
@@ -52,25 +40,25 @@
    "ar": "مرآة الأم الكبرى 22/12 (10: 30-12: 30)",
    "en": "Grand mother's mirror 22/12 ( 10:30-12:30 )"
   },
-  "Grouvie Social Club": {
-   "ar": "النادي الاجتماعي",
-   "en": "Social Club"
+  "Habibi Downtown : programme du 22 au 27 décembre": {
+   "ar": "حابي وسط المدينة: 22-27 كانون الأول/ديسمبر",
+   "en": "Habibi Downtown: December 22-27"
   },
-  "Hanadi Nsiri & Lotfi Percu - Live Show": {
-   "fr": "Hanadi Nsiri & Lotfi Percu - Spectacle en direct",
-   "ar": "هاندي نسيري لوتيفي بيركو - عرض حي"
+  "Ibtihel Ben Abdallah Live Performance": {
+   "fr": "Ibtihel Ben Abdallah Live Performance",
+   "ar": "Ibtihel Ben Abdallah Live Performance"
   },
-  "Happy Hour pour les bières tous les soir jusqu’à 21h": {
-   "ar": "ساعة سعيدة للجعة كل ليلة حتى الساعة التاسعة",
-   "en": "Happy hour for beers every night until 9pm"
+  "Joïa Indoor : programme du 22 au 26 décembre": {
+   "ar": "جويا داخلي: برنامج من 22 إلى 26 كانون الأول/ديسمبر",
+   "en": "Joia Indoor: programme from 22 to 26 December"
   },
-  "Hedgehog & candies ( 10H30-12H30 )": {
-   "ar": "حلوى هيدجوغ (10H30-12H30)",
-   "en": "Hedgehog & candies ( 10H30-12H30 )"
+  "Karaoke by Karima": {
+   "fr": "Karaoké de Karima",
+   "ar": "كاريما"
   },
-  "Menu Saint Sylvestre - Réveillon 2027": {
-   "ar": "مينو سانت سيلفستر عشية السنة الجديدة 2027",
-   "en": "Menu Saint Sylvestre - New Year's Eve 2027"
+  "OUTCST X RAVOLT - NYE": {
+   "ar": "OUTCST X RAVOLT - NYE",
+   "en": "OUTCST X RAVOLT - NYE"
   },
   "Old Time Blues": {
    "ar": "الزرق الزمان القديم",
@@ -112,51 +100,37 @@
    "ar": "Evening reveillon 2027",
    "en": "Evening reveillon 2027"
   },
+  "Tales of the old Days": {
+   "fr": "Contes des anciens jours",
+   "ar": "حكايات الأيام الخوالي"
+  },
   "The Comedy Nights": {
    "fr": "Les Soirées de Comédie",
    "ar": "ليلة الكوميديا"
   },
-  "The Tale of the Cave and the Secret of the Night": {
-   "fr": "Le conte de la grotte et le secret de la nuit",
-   "ar": "قصة المقهى وسر الليل"
-  },
-  "Tri-City pres. HearThug": {
-   "ar": "(تري سيتي) قريب. Hearthug",
-   "en": "Tri-City near. HearThug"
+  "The princess and the plumber 22/12": {
+   "fr": "La princesse et le plombier 22/12",
+   "ar": "الأميرة والسباك 22/12"
   },
   "Tuesday Night, Live at Le Cycliste": {
    "fr": "Mardi soir, en direct au Cycliste",
    "ar": "ليلة الثلاثاء، على الهواء مباشرة في \"لي سيكليست\""
   },
-  "World Of Tails 21/12": {
-   "fr": "Monde des queues 21/12",
-   "ar": "عالم التايلز 21/12"
-  },
-  "Yassine Taktek - Karaoke": {
-   "ar": "Yassine Taktek - Karaoke",
-   "en": "Yassine Taktek - Karaoke"
+  "Zora : programme du 23 au 26 décembre": {
+   "ar": "زورا: البرنامج 23-26 كانون الأول/ديسمبر",
+   "en": "Zora: programme 23-26 December"
   }
  },
  "notices": {
-  "_events/auto/ig-habibi-downtown/2026-12-19-an-experience-built-on-connection-emotion-and-pure-energy-a-.md": {
-   "cle": "621b765eb4b5",
-   "fr": "Une expérience construite sur la connexion, l'émotion et l'énergie pure.\nUne nuit où les gens se réunissent, lâchent, et ressentent quelque chose.\nCe samedi 19 décembre, nous apportons l'énergie à Habibi Downtown pour une nuit de musique, de mouvement et d'union.\n► VENUE: @habibidowntown_\n49, avenue Habib Bourguiba, Tunis\nOuverture des portes à 16 heures\nEntrée libre\nLa musique commence à 20h",
-   "ar": "تجربة مبنية على التواصل والعاطفة والطاقة النقية\nليلة يأتي فيها الناس معا، ترك، والشعور شيء.\nهذا السبت، ١٩ كانون الأول/ديسمبر، نجلب الطاقة إلى حابي داونتا في ليلة من الموسيقى والحركة والتآزر.\n<unk> VENUE: @habibidowntown_\n49, Avenue Habib Bourguiba, Tunis\nالباب مفتوح في 4 دقائق\n<unk> Free Entry\nالموسيقى تبدأ في الثامنة مساءً"
-  },
-  "_events/auto/ig-habibi-downtown/2026-12-20-chaabi-is-not-dead-zina-gasrinia-edition.md": {
-   "cle": "03e8b7a0525f",
-   "fr": "CHAÂBI N'EST PAS MORT !\nÉDITION DE LA ZINE GARINIA\nDe Kasserine aux scènes à travers la Tunisie, Zina Gasrinia maintient l'esprit de Chaâbi et Mezoued vivant à travers sa voix puissante et sa présence unique.\nUn patrimoine vivant, porté d'une génération à l'autre.\nCHAÂBI n'est pas mort.\nIl vit avec des vocaux comme des cris.\nC'est pas vrai.\nDimanche 20 décembre\nÀ partir de 20 heures\nLa ville de Tunis\nEntrée libre\nPrévu par @alymrabet .",
-   "ar": "\"تشابي\" ليست ميتة!\nZINA غارسيا EDITION <unk>\nFrom Kasserine to stages across Tunisia, Zina Gasrinia keeps the spirit of Chaâbi and Mezoued alive through her powerful voice and unique presence.\nتراث حي ينتقل من جيل إلى آخر\n(تشابي) ليس ميتاً\nإنها تعيش من خلال الفهود مثلها.\n<unk>\nالأحد، 20 ديسمبر\nمن 8 مساءً\n<unk> @habibidowntown_, Tunis\n<unk> Free entry\nمُنحت بواسطة @alymrabet."
+  "_events/auto/ig-hamdi-ryder/2026-12-26-26-12-downtown-tunis.md": {
+   "cle": "8294a40363fc",
+   "fr": "26.12 — Centre-ville de Tunis @letvingtième_lafayette_\nPas de règles.\nPas d'étiquettes.\nJuste des sons, de l'énergie brute et la bonne foule.\nUne nuit pour ceux qui se déplacent différemment.\nPerdu dans le rythme.\nTrouvé dans le GROUVIE.\n@astridwelt\n- Oui. - Oui.\n@thehamditheryder\n[___tij_bnhsne]\n@youstaaz\n- Dégagez vos plans.\nRassemblez votre peuple.\nFaites partie de ça.\n26 décembre\nAPP IJA dans la bio\nNe m'en parlez pas.\nIl y a quelqu'un.",
+   "ar": "26-12 - في وسط تونس @letwentyeight_lafayette_\nلا قواعد.\nلا علامات.\nمجرد أصوات، طاقة خام والجمهور الصحيح.\nليلة لأولئك الذين يتحركون بشكل مختلف.\nفقدت في الإيقاع.\nوجدت في الجروفي.\n@astridwelt\n@aminetrabelsi_\n@thehamditheryder\n@___tij_bnhsne\n@youstaaz\n<unk> تطهير خططك.\nإجمع قومك\nكن جزءاً منه.\n26 كانون الأول/ديسمبر\nIJA APP in bio\nلا تَصْرفُ حوله.\nكن هناك."
   },
   "_events/auto/ig-kadhem/2027-01-17-kadhem.md": {
    "cle": "546ec44892b9",
    "ar": "KADEM\nالتونسية المنتجة الموسيقية\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique fashion through melodic voice and remarkable productions.\nوقد تعاون بنشاط في الموقع الإلكتروني الدولي مع عدة بطاقات معترف بها مثل ستيويوكي، وسجلات أوين، وسجلات سيونا، وشركة Astral.\nDiscography and recent releases:\nOn the Low (2026)\nإلى مكان ما يذهب (2025)\nالحبّ يَقفلُ (2024)\nالوجهة النهائية (2023)",
    "en": "KADEM\nTunisian DJ & Music Producer\nDJ and Tunisian producer recognized for their electronic music world, Kadhem develops a unique style through melodic sounds and remarkable productions.\nActive on the international electronic scene, he has collaborated with several recognized labels such as Steyoyoke, Awen Records, Siona Records and Astral.\nDiscography and recent releases:\nOn the Low (2026)\nSomewhere To Go (2025)\nLove Lockdown (2024)\nFinal Destination (2023)"
-  },
-  "_events/auto/ig-rock-n-rolla/2026-12-19-happy-hour-pour-les-bieres-tous-les-soir-jusqua-21h.md": {
-   "cle": "2896d436b742",
-   "ar": "ساعة سعيدة للجعة كل ليلة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
-   "en": "Happy Hour for beers every night until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
   },
   "_events/auto/recurrentes/2026-12-23-rywa-live-band.md": {
    "cle": "58a3b23bf707",
@@ -167,6 +141,11 @@
    "cle": "58a3b23bf707",
    "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
    "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
+  },
+  "_events/auto/resident-advisor/2026-12-31-outcst-x-ravolt-nye.md": {
+   "cle": "6280c6f3e317",
+   "fr": "Organisé par Ben G\nOUTCST X RAVOLT - NYE 31.12.26 , DE 9h00 TILL LATE , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+   "ar": "Organisé par Ben G\nOUTCST X RAVOLT - NYE 31.12.26 <unk> from 9P.M TILL LATE <unk> <unk> GUESTLIST ONLY DM FOR CODE<unk> SECRET LOCATION - TUNIS"
   },
   "_events/auto/teskerti/2026-12-22-the-comedy-nights.md": {
    "cle": "d3dc780323d7",
@@ -183,20 +162,30 @@
    "ar": "الاحتفال بعشية العام الجديد 2027 مع (سيوريت إيفنس)\nليلة عائلية، إحتفالية وغير كحولية، محاكاة من قبل فنانين رائعين ومفاجئات جميلة.\nاستمتعوا بحفلة عشاء رويالية موقعة من قِبل طاهينا: مداخل الغورمت، طبقين من الإختيار، و حلوى لذيذة.\nالموسيقى و الفلك و العاطفة للترحيب بالعام الجديد في الجمال",
    "en": "Celebrate New Year's Eve 2027 with SEURETTE EVENTS!\nA family evening, festive and non-alcoholic, animated by great artists and beautiful surprises.\nEnjoy a Royal Dinner signed by our chef: gourmet entrances, two dishes of choice and a delicious dessert.\nMusic, gastronomy and conviviality to welcome the new year in beauty!"
   },
-  "_events/auto/tunis-events/2026-12-21-afterwork-classics.md": {
-   "cle": "73f3768b4d51",
-   "fr": "Afterwork & Classics nuit au Golden Rock avec heure de bonheur sur les bières toute la nuit: 10 Celtia ou Amstel pour 60 dt, 10 Beck's ou Heineken pour 70 dt. Réserve fortement recommandée.",
-   "ar": "بعد العمل ليلة كلاسيكية في \"جولدن روك\" مع ساعة سعيدة على الجعة طوال الليل 10 \"سيلتيا\" أو \"أمستن\" لـ60 نرداً، 10 \"بيك\" أو \"هينكين\" لـ70 نرداً وأوصي بقوة بالتحفظ."
+  "_events/auto/tunis-events/2026-12-22-ameni-jouili-live-performance.md": {
+   "cle": "645db311506e",
+   "fr": "Une performance live d'Ameni Jouili avec un DJ de Medy au 13ème étage, ouvert tous les jours de 18h à 01h. La réservation est fortement recommandée, et le stationnement est gardé et gratuit.",
+   "ar": "A live performance by Ameni Jouili with a DJ set by Medy on the 13th floor, open daily from 18h to 01h. ويوصى بقوة بالتحفظ، ويحرس موقف السيارات ويحرر."
   },
-  "_events/auto/tunis-events/2026-12-21-chill-out-playlist.md": {
-   "cle": "b795200e29f6",
-   "fr": "Refroidir la soirée playlist, à partir de 22h. Une partie du programme hebdomadaire.",
-   "ar": "اهدئي ليلة اللعب من 22 ساعة جزء من البرنامج الأسبوعي."
+  "_events/auto/tunis-events/2026-12-22-habibi-downtown-programme-du-22-au-27-decembre.md": {
+   "cle": "868c8c7e6500",
+   "fr": "mardi 22 décembre : Habibi Downtown Radio Playlist.\nmercredi 23 décembre : Renaissance du Cool.\njeudi 24 décembre : Lahira.\nvendredi 25 décembre : Boukchina Brothers.\nsamedi 26 décembre : Yasmin Sun.\ndimanche 27 décembre : رшني يا حبيبي.",
+   "ar": "mardi 22 décembre : Habi Downtown Radio Playlist.\nmercredi 23 décembre : Rebirth of the cool.\njeudi 24 décembre : Lahira.\nvendredi 25 décembre : Boukchina Brothers.\nsamedi 26 décembre : Yasmin Sun.\ndimanche 27 décembre : Curr."
   },
-  "_events/auto/tunis-events/2026-12-22-abir-kamel-live-solo.md": {
-   "cle": "3001517ea71d",
-   "fr": "Abir Kamel en solo, à partir de 22h.",
-   "ar": "(أبير كامل) يعيش بمفرده من الساعة 22"
+  "_events/auto/tunis-events/2026-12-22-ibtihel-ben-abdallah-live-performance.md": {
+   "cle": "081d510e631c",
+   "fr": "Performance en direct d'Ibtihel Ben Abdallah avec DJ Eminos résident. Heure heureuse de 18h à 21h; ouvert de 18h à 2h.",
+   "ar": "(أداء مباشر من قبل (إبتييل بن عبد الله (مع (دي جي إمينوس ساعة سعيدة من الساعة 18: 00 إلى الساعة 21؛ مفتوحة 6 مساء إلى 2 صباحاً."
+  },
+  "_events/auto/tunis-events/2026-12-22-joia-indoor-programme-du-22-au-26-decembre.md": {
+   "cle": "573c808e8014",
+   "fr": "mardi 22 décembre : Sahara Vibes.\nmercredi 23 décembre : Bosphorus Rythmes.\njeudi 24 décembre : Blues Night.\nvendredi 25 décembre : Musique du monde.\nsamedi 26 décembre : Reggae Night.",
+   "ar": "mardi 22 décembre : Sahara Vibes.\nmercredi 23 décembre : Bosphorus Rythmes.\nJudi 24 décembre : Blues night.\nvendredi 25 décembre : World Music.\nنفسدي 26 décembre : Reggae night."
+  },
+  "_events/auto/tunis-events/2026-12-22-karaoke-by-karima.md": {
+   "cle": "35af90fe56a8",
+   "fr": "Ouverte nuit de karaoké micro avec une bière happy hour jusqu'à 21h; 10 Celtia ou Amstel pour 60 dt, 10 Beck's ou Heineken pour 70 dt. Réserve fortement recommandée.",
+   "ar": "\"افتحي ليله المايك كاراوكي مع ساعة جعة سعيدة حتى الـ 21\" 10 \"سيلتيا\" أو \"أمستن\" لـ60 نرد وأوصي بقوة بالتحفظ."
   },
   "_events/auto/tunis-events/2026-12-22-old-time-blues.md": {
    "cle": "cf63e1e9cf07",
@@ -208,45 +197,20 @@
    "fr": "Live Session avec Chiheb Ben Lakhal, une soirée musicale avec une ambiance détendue. Entrée libre (entrée libre).",
    "ar": "جلسة حية مع (شيهب بن لاخال) أمسية موسيقية مع جو مسترخي دخول مجاني (مرتبة مؤقتة)."
   },
-  "_events/auto/tunis-events/2026-12-23-concert-de-noel-les-voix-du-cur.md": {
-   "cle": "2ea3c2a4e968",
-   "ar": "البيت الروسي في تونس يسره دعوتك إلى حفل إحتفالي مع فريق \"أصوات القلب\" الصوتي\nبينما نقترب من عيد الميلاد، دعونا نجتمع معا لتشارك لحظة موسيقية لطيفة في الإعداد الرائع لسانت فنسنت دي بول كاتدرال.\nتحت قبوها المرتفعة سوف تتردد بأغاني عيد الميلاد والعام الجديد، بالإضافة إلى حبل جميلة من خلفيات مختلفة",
-   "en": "The Russian House in Tunis is pleased to invite you to a festive concert with the vocal ensemble \"Voices of the Heart\", directed by lyrical singer and teacher Emira Dakhlia.\nAs we approach Christmas, let's meet together to share a nice musical moment in the magnificent setting of Saint Vincent de Paul Cathedral.\nUnder its high vaults will resonate with traditional Christmas and New Year's songs, as well as beautiful festive melodies from different backgrounds and performed in"
-  },
-  "_events/auto/tunis-events/2026-12-23-tri-city-pres-hearthug.md": {
-   "cle": "fb1f0c2367bd",
-   "fr": "Tri-City fait son retour à Aïna Gammarth cette pause d'hiver, ramenant l'équipage pour une autre nuit de musique, d'énergie et de bonnes personnes.\nPour cette édition, nous accueillons HearThug aux côtés de l'équipage de Tri-City pour un voyage à travers des rainures profondes, des rythmes hypnotiques et tout ce qui se trouve entre les deux.\nAttendez le B2B2B habituel de l'équipage, où trois sélecteurs se rencontrent derrière les ponts, se nourrissant mutuellement de l'énergie et laissant la musique prendre sa propre direction.\nUn stand, quatre perspectives, pas de borne",
-   "ar": "(تري سيتي) يعيدها إلى (أينا جامارث) في عطلة الشتاء هذه، ويعيد الطاقم إلى بعضه لليلة أخرى من الموسيقى والطاقة والناس الطيبين.\nمن أجل هذه الطبعة، نرحب بـ (هارتوغ) إلى جانب طاقم (تري سيتي) من أجل رحلة عبر الجاذبية العميقة، الإيقاعات المغناطيسية، وكل شيء بين.\nنتوقع من فريق \"بي2 بي2\" المعتاد من الطاقم، حيث يجتمع ثلاثة مختارين خلف الطوابق، يتغذون على طاقة بعضهم البعض ويسمحون للموسيقى أن تأخذ اتجاهها الخاص.\nكشك واحد، أربعة منظورات، لا حدود"
-  },
-  "_events/auto/tunis-events/2026-12-23-yassine-taktek-karaoke.md": {
-   "cle": "888a45b2ecfd",
-   "fr": "Karaoké avec Yassine Taktek, à partir de 22h.",
-   "ar": "كاروكي مع ياسين تاكتيك من 22 ساعة"
-  },
-  "_events/auto/tunis-events/2026-12-24-anis-aloui-live-duo-aloui-aloui.md": {
-   "cle": "c7a87abc12e1",
-   "fr": "Anis Aloui live duo Aloui & Aloui, à partir de 22h.",
-   "ar": "Anis Aloui live duo Aloui & Aloui, from 22h."
+  "_events/auto/tunis-events/2026-12-23-zora-programme-du-23-au-26-decembre.md": {
+   "cle": "d019597f497a",
+   "fr": "mercredi 23 décembre : Anis Aloui à Zora.\njeudi 24 décembre : Mystic Vibes à Zora.\nvendredi 25 décembre : Ahmad Saad & Hana Arfoui à Zora.\nsamedi 26 décembre : Anis Letaief à Zora.",
+   "ar": "mercredi 23 décembre : Anis Aloui at Zora.\nJudi 24 décembre : Mystic Vibes at Zora.\nvendredi 25 décembre : Ahmad Saad &quot; Hana Arfoui at Zora.\nsamedi 26 décembre : Anis Letaief at Zora."
   },
   "_events/auto/tunis-events/2026-12-25-el-fuego-x-faby.md": {
    "cle": "c2c157a55f33",
    "fr": "Faby (Pays-Bas) avec Nadsoons et Fery.",
    "ar": "Faby (هولندا) with Nadsoons and Fery."
   },
-  "_events/auto/tunis-events/2026-12-26-grouvie-social-club.md": {
-   "cle": "594961b5cfe3",
-   "fr": "Deuxième nuit de l'anniversaire, de retour à Tunis.",
-   "ar": "في الليلة الثانية من الذكرى في تونس"
-  },
-  "_events/auto/tunis-events/2026-12-26-hanadi-nsiri-lotfi-percu-live-show.md": {
-   "cle": "4d03fcfb7e32",
-   "fr": "Hanadi Nsiri et Lotfi Percu en direct, à partir de 22h.",
-   "ar": "هانادي نسيري و لوتيفي بيركو عرض حي من 22 ساعة"
-  },
-  "_events/auto/tunis-events/2026-12-31-menu-saint-sylvestre-reveillon-2027.md": {
-   "cle": "386d05ed4e67",
-   "fr": "Dîner avec le chanteur et guitariste Latifa Bouguerra, puis Spectre à minuit. 240 DT par personne, eau minérale inclus.",
-   "ar": "عشاء مع مغنية حية وجيتارية لاتيفا بوغيرا ثم سبيكتر في منتصف الليل 240 دي تي لكل شخص، بما في ذلك الماء المعدني."
+  "_events/auto/tunis-events/2026-12-25-sync.md": {
+   "cle": "529552e83d95",
+   "ar": "SYNC, the night of 25 December at the Retrowave Club, Gammarth. In platinum: Kadhem (Siona), Anis Houissa, Aziz Ouada, Baqoosh and F.Black. أدخل 30 دي تي طوال الليل",
+   "en": "SYNC, the night of 25 December at the Retrowave Club, Gammarth. In platinum: Kadhem (Siona), Anis Houissa, Aziz Ouada, Baqoosh and F.Black. Enter 30 DT all night."
   }
  }
 }

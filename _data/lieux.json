@@ -1,8 +1,7 @@
 {
  "index": {
-  "VENUE: habibidowntown_": "venue-habibidowntown",
-  "habibidowntown_ , Tunis": "habibidowntown-tunis",
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
+  "TBA - Secret Location": "tba-secret-location",
   "Maison de la culture de Nabeul": "maison-de-la-culture-de-nabeul",
   "Dar jeelen": "dar-jeelen",
   "Théâtre municipal de Tunis": "theatre-municipal-de-tunis",
@@ -17,15 +16,16 @@
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
   "complexe le relais": "complexe-le-relais",
   "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
-  "Golden Rock": "golden-rock",
-  "Le 6 Muret": "le-6-muret",
+  "Atmosphere Tunis": "atmosphere-tunis",
+  "Habibi Downtown": "habibi-downtown",
+  "Zora Lounge": "zora-lounge",
+  "Joïa Indoor": "joia-indoor",
+  "Rock N Rolla by Hotel Lido": "rock-n-rolla-by-hotel-lido",
   "The View Bistrot Marin": "the-view-bistrot-marin",
   "Brasserie Cycliste": "brasserie-cycliste",
-  "Saint Vincent de Paul Cathedral": "saint-vincent-de-paul-cathedral",
-  "AÏNA": "aina",
+  "Zora": "zora",
   "El Fuego": "el-fuego",
-  "Le Twenty Eight Lafayette": "le-twenty-eight-lafayette",
-  "La Maison": "la-maison"
+  "Retrowave Club": "retrowave-club"
  },
  "carte": [
   {
@@ -44,7 +44,7 @@
    "ville": "tunis",
    "lat": 36.81597,
    "lon": 10.30597,
-   "n": 3
+   "n": 2
   },
   {
    "slug": "theatre-municipal-de-tunis",
@@ -110,21 +110,21 @@
    "n": 1
   },
   {
+   "slug": "habibi-downtown",
+   "nom": "Habibi Downtown",
+   "type": "club",
+   "ville": "tunis",
+   "lat": 36.80006,
+   "lon": 10.18115,
+   "n": 1
+  },
+  {
    "slug": "el-fuego",
    "nom": "El Fuego",
    "type": "autre",
    "ville": "tunis",
    "lat": 36.85084,
    "lon": 10.14863,
-   "n": 1
-  },
-  {
-   "slug": "la-maison",
-   "nom": "La Maison",
-   "type": "centre",
-   "ville": "tunis",
-   "lat": 36.88204,
-   "lon": 10.33372,
    "n": 1
   }
  ]

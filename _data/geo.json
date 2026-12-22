@@ -1,6 +1,7 @@
 {
  "aina": null,
  "american legion michael steiner post 411": null,
+ "atmosphere tunis": null,
  "b7l9": null,
  "b7l9 art centre": null,
  "brasserie cycliste": null,
@@ -34,6 +35,10 @@
   35.88953,
   10.59305
  ],
+ "habibi downtown": [
+  36.80006,
+  10.18115
+ ],
  "habibi downtown av de paris tunis": null,
  "habibi downtown tunis": null,
  "habibidowntown": null,
@@ -51,6 +56,7 @@
   36.8428,
   10.19692
  ],
+ "joia indoor": null,
  "la maison": [
   36.88204,
   10.33372
@@ -92,12 +98,15 @@
   10.63912
  ],
  "restaurant l italien": null,
+ "retrowave club": null,
+ "rock n rolla by hotel lido": null,
  "rock n rolla la goulette": [
   36.81597,
   10.30597
  ],
  "russian house": null,
  "saint vincent de paul cathedral": null,
+ "tba secret location": null,
  "tba studio 52": null,
  "the comedy nights jolene comedy club mardi 22 decembre": null,
  "the view bistrot marin": null,
@@ -107,5 +116,7 @@
  ],
  "utica union tun the ind trade art": null,
  "venue habibidowntown": null,
- "vincci saphir palace spa": null
+ "vincci saphir palace spa": null,
+ "zora": null,
+ "zora lounge": null
 }
