@@ -4,7 +4,6 @@
   "TBA - Secret Location": "tba-secret-location",
   "Maison de la culture de Nabeul": "maison-de-la-culture-de-nabeul",
   "Dar jeelen": "dar-jeelen",
-  "Théâtre municipal de Tunis": "theatre-municipal-de-tunis",
   "Malibu café restaurant": "malibu-cafe-restaurant",
   "La Perle du Lac": "la-perle-du-lac",
   "Le PALACE – Complexe Miami": "le-palace-complexe-miami",
@@ -16,16 +15,23 @@
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
   "complexe le relais": "complexe-le-relais",
   "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
-  "Atmosphere Tunis": "atmosphere-tunis",
+  "Saint Vincent de Paul Cathedral": "saint-vincent-de-paul-cathedral",
+  "El Firma": "el-firma",
+  "Atmosphere Tunisphere": "atmosphere-tunisphere",
+  "Moods Club": "moods-club",
+  "The Roof": "the-roof",
+  "Foll'Amour": "foll-amour",
   "Habibi Downtown": "habibi-downtown",
-  "Zora Lounge": "zora-lounge",
-  "Joïa Indoor": "joia-indoor",
-  "Rock N Rolla by Hotel Lido": "rock-n-rolla-by-hotel-lido",
-  "The View Bistrot Marin": "the-view-bistrot-marin",
   "Brasserie Cycliste": "brasserie-cycliste",
+  "Le 28 Lafayette": "le-28-lafayette",
+  "Jolene": "jolene",
+  "Manzo": "manzo",
+  "MOLO": "molo",
+  "Rock N Rolla": "rock-n-rolla",
+  "AÏNA": "aina",
   "Zora": "zora",
-  "El Fuego": "el-fuego",
-  "Retrowave Club": "retrowave-club"
+  "Ora Club - Complexe Le Relais": "ora-club-complexe-le-relais",
+  "Selena": "selena"
  },
  "carte": [
   {
@@ -45,15 +51,6 @@
    "lat": 36.81597,
    "lon": 10.30597,
    "n": 2
-  },
-  {
-   "slug": "theatre-municipal-de-tunis",
-   "nom": "Théâtre municipal de Tunis",
-   "type": "theatre",
-   "ville": "tunis",
-   "lat": 36.79911,
-   "lon": 10.18081,
-   "n": 1
   },
   {
    "slug": "la-perle-du-lac",
@@ -110,6 +107,15 @@
    "n": 1
   },
   {
+   "slug": "el-firma",
+   "nom": "El Firma",
+   "type": "autre",
+   "ville": "tunis",
+   "lat": 37.00333,
+   "lon": 9.1001,
+   "n": 1
+  },
+  {
    "slug": "habibi-downtown",
    "nom": "Habibi Downtown",
    "type": "club",
@@ -119,12 +125,30 @@
    "n": 1
   },
   {
-   "slug": "el-fuego",
-   "nom": "El Fuego",
+   "slug": "le-28-lafayette",
+   "nom": "Le 28 Lafayette",
    "type": "autre",
    "ville": "tunis",
-   "lat": 36.85084,
-   "lon": 10.14863,
+   "lat": 36.81321,
+   "lon": 10.18154,
+   "n": 1
+  },
+  {
+   "slug": "molo",
+   "nom": "MOLO",
+   "type": "autre",
+   "ville": "tunis",
+   "lat": 36.92041,
+   "lon": 10.28933,
+   "n": 1
+  },
+  {
+   "slug": "rock-n-rolla",
+   "nom": "Rock N Rolla",
+   "type": "club",
+   "ville": "tunis",
+   "lat": 36.81597,
+   "lon": 10.30597,
    "n": 1
   }
  ]

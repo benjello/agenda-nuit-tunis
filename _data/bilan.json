@@ -295,9 +295,9 @@
  },
  {
   "semaine": "2026-S52",
-  "date": "2026-12-22",
-  "a_venir": 33,
-  "sept_jours": 19,
+  "date": "2026-12-23",
+  "a_venir": 40,
+  "sept_jours": 27,
   "sources_actives": 9,
   "sources_avec_evenements": 4,
   "sources_muettes": [
@@ -308,23 +308,22 @@
    "resident-advisor"
   ],
   "par_ville": {
-   "tunis": 13,
+   "tunis": 21,
    "nabeul": 6
   },
   "par_categorie": {
-   "concert": 7,
+   "concert": 13,
+   "club": 7,
    "festival": 6,
-   "club": 4,
-   "humour": 1,
-   "karaoke": 1
+   "humour": 1
   },
   "par_genre": {
-   "agenda": 18,
+   "agenda": 26,
    "collectif": 1
   },
   "par_source": {
-   "tunis-events": 10,
-   "teskerti": 7,
+   "tunis-events": 19,
+   "teskerti": 6,
    "ig-hamdi-ryder": 1,
    "recurrentes": 1
   }

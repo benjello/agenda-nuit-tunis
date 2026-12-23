@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "corriges": 0,
  "a_verifier": [],
  "granularite": {
@@ -50,14 +50,14 @@
     ]
    },
    "recurrentes": {
-    "n": 2,
+    "n": 1,
     "precis": 0,
     "pourcent": 0,
     "defauts": [
      {
       "code": "lien_general",
       "texte": "lien vers une page générale (programme, PDF, accueil), pas une fiche",
-      "n": 2,
+      "n": 1,
       "exemple": "Rywa Live Band"
      }
     ],
@@ -65,7 +65,7 @@
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 2
+      "n": 1
      }
     ]
    },
@@ -77,26 +77,26 @@
     "manques": []
    },
    "teskerti": {
-    "n": 18,
-    "precis": 18,
+    "n": 17,
+    "precis": 17,
     "pourcent": 100,
     "defauts": [],
     "manques": [
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 18
+      "n": 17
      },
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 15
+      "n": 17
      }
     ]
    },
    "tunis-events": {
-    "n": 10,
-    "precis": 10,
+    "n": 19,
+    "precis": 19,
     "pourcent": 100,
     "defauts": [],
     "manques": []
@@ -129,14 +129,14 @@
     ]
    },
    "recurrentes": {
-    "n": 2,
+    "n": 1,
     "precis": 0,
     "pourcent": 0,
     "defauts": [
      {
       "code": "lien_general",
       "texte": "lien vers une page générale (programme, PDF, accueil), pas une fiche",
-      "n": 2,
+      "n": 1,
       "exemple": "Rywa Live Band"
      }
     ],
@@ -144,34 +144,34 @@
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 2
+      "n": 1
      }
     ]
    },
+   "tunis_events": {
+    "n": 19,
+    "precis": 19,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
+   },
    "teskerti": {
-    "n": 18,
-    "precis": 18,
+    "n": 17,
+    "precis": 17,
     "pourcent": 100,
     "defauts": [],
     "manques": [
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 18
+      "n": 17
      },
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 15
+      "n": 17
      }
     ]
-   },
-   "tunis_events": {
-    "n": 10,
-    "precis": 10,
-    "pourcent": 100,
-    "defauts": [],
-    "manques": []
    },
    "resident_advisor": {
     "n": 1,

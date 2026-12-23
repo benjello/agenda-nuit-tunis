@@ -1,5 +1,5 @@
 {
- "lu_le": "2026-12-15",
+ "lu_le": "2026-12-23",
  "version": 3,
  "source": "OpenStreetMap (ODbL) et _data/clubs.yml",
  "lieux": [
@@ -717,6 +717,76 @@
    "osm": "https://www.openstreetmap.org/node/4639983076"
   },
   {
+   "nom": "BERMUDA RESTAURANT",
+   "type": "restaurant",
+   "ville": "sfax",
+   "adresse": "Avenue Teboulbi",
+   "horaires": "tous les jours, 24 h/24",
+   "horaires_en": "every day, 24/7",
+   "horaires_ar": "كل يوم، 24/24",
+   "lat": 34.77976,
+   "lon": 10.74316,
+   "osm": "https://www.openstreetmap.org/node/14492302631"
+  },
+  {
+   "nom": "CARAVANA",
+   "type": "restaurant",
+   "ville": "sfax",
+   "adresse": "Avenue Habib Bourguiba",
+   "horaires": "tous les jours, 24 h/24",
+   "horaires_en": "every day, 24/7",
+   "horaires_ar": "كل يوم، 24/24",
+   "lat": 34.802182,
+   "lon": 10.761139,
+   "osm": "https://www.openstreetmap.org/node/14496170623"
+  },
+  {
+   "nom": "Cook Tounsi",
+   "type": "restaurant",
+   "ville": "sfax",
+   "adresse": "Route de Tunis",
+   "horaires": "tous les jours, 24 h/24",
+   "horaires_en": "every day, 24/7",
+   "horaires_ar": "كل يوم، 24/24",
+   "lat": 34.83584,
+   "lon": 10.7543,
+   "osm": "https://www.openstreetmap.org/node/14495581367"
+  },
+  {
+   "nom": "Esskifa food",
+   "type": "restaurant",
+   "ville": "sfax",
+   "adresse": "Route Mahdia",
+   "horaires": "tous les jours, 24 h/24",
+   "horaires_en": "every day, 24/7",
+   "horaires_ar": "كل يوم، 24/24",
+   "lat": 34.7546503,
+   "lon": 10.77272,
+   "osm": "https://www.openstreetmap.org/node/14495581373"
+  },
+  {
+   "nom": "Floria",
+   "type": "restaurant",
+   "ville": "sfax",
+   "horaires": "tous les jours, 24 h/24",
+   "horaires_en": "every day, 24/7",
+   "horaires_ar": "كل يوم، 24/24",
+   "lat": 34.79436,
+   "lon": 10.80913,
+   "osm": "https://www.openstreetmap.org/node/14495536461"
+  },
+  {
+   "nom": "Mo5ek 3ejja",
+   "type": "restaurant",
+   "ville": "sfax",
+   "horaires": "tous les jours, 24 h/24",
+   "horaires_en": "every day, 24/7",
+   "horaires_ar": "كل يوم، 24/24",
+   "lat": 34.735545,
+   "lon": 10.75534,
+   "osm": "https://www.openstreetmap.org/node/14495647469"
+  },
+  {
    "nom": "Plan B",
    "type": "restaurant",
    "ville": "sfax",
@@ -727,6 +797,18 @@
    "lat": 34.7691162,
    "lon": 10.741416,
    "osm": "https://www.openstreetmap.org/node/5057353921"
+  },
+  {
+   "nom": "Restaurant Chaaben",
+   "type": "restaurant",
+   "ville": "sfax",
+   "adresse": "Avenue du 14 Janvier",
+   "horaires": "tous les jours, 24 h/24",
+   "horaires_en": "every day, 24/7",
+   "horaires_ar": "كل يوم، 24/24",
+   "lat": 34.739937,
+   "lon": 10.753257,
+   "osm": "https://www.openstreetmap.org/node/14495647468"
   },
   {
    "nom": "Restaurant Le Régal",
@@ -755,6 +837,30 @@
    "lat": 34.7420949,
    "lon": 10.7541043,
    "osm": "https://www.openstreetmap.org/node/4575662189"
+  },
+  {
+   "nom": "Teranga food",
+   "type": "restaurant",
+   "ville": "sfax",
+   "adresse": "Route de Gabes",
+   "horaires": "tous les jours, 24 h/24",
+   "horaires_en": "every day, 24/7",
+   "horaires_ar": "كل يوم، 24/24",
+   "lat": 34.678306,
+   "lon": 10.696398,
+   "osm": "https://www.openstreetmap.org/node/14496194502"
+  },
+  {
+   "nom": "كول صفاقسي koul sfaxi",
+   "type": "restaurant",
+   "ville": "sfax",
+   "adresse": "Route Manzel Chaker",
+   "horaires": "tous les jours, 24 h/24",
+   "horaires_en": "every day, 24/7",
+   "horaires_ar": "كل يوم، 24/24",
+   "lat": 34.7536903,
+   "lon": 10.71066,
+   "osm": "https://www.openstreetmap.org/node/14495596810"
   },
   {
    "nom": "3 Dauphins",
@@ -1020,19 +1126,6 @@
    "osm": "https://www.openstreetmap.org/node/13098765901",
    "cuisine": "française, italienne, tunisienne",
    "cuisine_en": "French, Italian, Tunisian"
-  },
-  {
-   "nom": "La Daurade",
-   "type": "restaurant",
-   "ville": "sousse",
-   "horaires": "mar-dim 20h-0h",
-   "horaires_en": "Tue-Sun 20:00-0:00",
-   "horaires_ar": "الثلاثاء-الأحد 20:00-0:00",
-   "lat": 35.8946724,
-   "lon": 10.5987539,
-   "osm": "https://www.openstreetmap.org/way/232001337",
-   "cuisine": "tunisienne, française",
-   "cuisine_en": "Tunisian, French"
   },
   {
    "nom": "Le Méditerranée",
@@ -1817,6 +1910,24 @@
    "osm": "https://www.openstreetmap.org/node/2609478028",
    "cuisine": "méditerranéenne",
    "cuisine_en": "Mediterranean"
+  },
+  {
+   "nom": "Benkay Sushi L'Aouina",
+   "type": "restaurant",
+   "ville": "tunis",
+   "adresse": "العوينة",
+   "horaires": "lun-dim 12h-22h",
+   "horaires_en": "Mon-Sun 12:00-22:00",
+   "horaires_ar": "الإثنين-الأحد 12:00-22:00",
+   "site": "https://benkay.tn/",
+   "instagram": "benkay_sushi",
+   "telephone": "+216 27 292 729",
+   "lat": 36.860539,
+   "lon": 10.260638,
+   "osm": "https://www.openstreetmap.org/node/14503502522",
+   "ferme": "22h",
+   "cuisine": "sushis",
+   "cuisine_en": "sushi"
   },
   {
    "nom": "Bistro Nippon",

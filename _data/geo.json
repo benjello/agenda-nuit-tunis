@@ -2,6 +2,7 @@
  "aina": null,
  "american legion michael steiner post 411": null,
  "atmosphere tunis": null,
+ "atmosphere tunisphere": null,
  "b7l9": null,
  "b7l9 art centre": null,
  "brasserie cycliste": null,
@@ -18,6 +19,10 @@
  "complexe le relais": null,
  "dar jeelen": null,
  "dar ziqua zaghouan": null,
+ "el firma": [
+  37.00333,
+  9.1001
+ ],
  "el fuego": [
   36.85084,
   10.14863
@@ -26,6 +31,7 @@
   36.36779,
   10.53735
  ],
+ "foll amour": null,
  "golden carthage tunis": [
   36.9057,
   10.3116
@@ -57,6 +63,7 @@
   10.19692
  ],
  "joia indoor": null,
+ "jolene": null,
  "la maison": [
   36.88204,
   10.33372
@@ -70,6 +77,10 @@
   36.81321,
   10.18154
  ],
+ "le 28 lafayette": [
+  36.81321,
+  10.18154
+ ],
  "le 6 muret": null,
  "le palace complexe miami": null,
  "le twenty eight lafayette": null,
@@ -78,10 +89,16 @@
   11.01306
  ],
  "malibu cafe restaurant": null,
+ "manzo": null,
+ "molo": [
+  36.92041,
+  10.28933
+ ],
  "montreal": [
   37.28135,
   9.85719
  ],
+ "moods club": null,
  "nlp boost 8 avenue de l universite tunis 2092 2092 tunis tunisia": null,
  "one resort": [
   35.76372,
@@ -91,6 +108,7 @@
   35.76372,
   10.7399
  ],
+ "ora club complexe le relais": null,
  "osiris club djerba": null,
  "quechlet el attarine": null,
  "radisson blu tunis": [
@@ -99,6 +117,10 @@
  ],
  "restaurant l italien": null,
  "retrowave club": null,
+ "rock n rolla": [
+  36.81597,
+  10.30597
+ ],
  "rock n rolla by hotel lido": null,
  "rock n rolla la goulette": [
   36.81597,
@@ -106,9 +128,11 @@
  ],
  "russian house": null,
  "saint vincent de paul cathedral": null,
+ "selena": null,
  "tba secret location": null,
  "tba studio 52": null,
  "the comedy nights jolene comedy club mardi 22 decembre": null,
+ "the roof": null,
  "the view bistrot marin": null,
  "theatre municipal de tunis": [
   36.79911,
