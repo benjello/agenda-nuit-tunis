@@ -15,23 +15,25 @@
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
   "complexe le relais": "complexe-le-relais",
   "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
-  "Saint Vincent de Paul Cathedral": "saint-vincent-de-paul-cathedral",
+  "Studio 52": "studio-52",
+  "Aïna": "aina",
+  "Atmosphere Tunis": "atmosphere-tunis",
+  "Le 28 Lafayette": "le-28-lafayette",
   "El Firma": "el-firma",
-  "Atmosphere Tunisphere": "atmosphere-tunisphere",
-  "Moods Club": "moods-club",
-  "The Roof": "the-roof",
+  "Ora Club - Complexe Le Relais": "ora-club-complexe-le-relais",
   "Foll'Amour": "foll-amour",
   "Habibi Downtown": "habibi-downtown",
-  "Brasserie Cycliste": "brasserie-cycliste",
-  "Le 28 Lafayette": "le-28-lafayette",
+  "Bee Hive Club": "bee-hive-club",
   "Jolene": "jolene",
   "Manzo": "manzo",
-  "MOLO": "molo",
-  "Rock N Rolla": "rock-n-rolla",
-  "AÏNA": "aina",
+  "The Roof": "the-roof",
+  "Moods Club": "moods-club",
+  "Point Bar - Hôtel Belvédère Fourati": "point-bar-hotel-belvedere-fourati",
+  "Brasserie Cycliste": "brasserie-cycliste",
+  "Selena": "selena",
+  "Rock N Rolla by Hotel Lido": "rock-n-rolla-by-hotel-lido",
   "Zora": "zora",
-  "Ora Club - Complexe Le Relais": "ora-club-complexe-le-relais",
-  "Selena": "selena"
+  "KAFFA Space": "kaffa-space"
  },
  "carte": [
   {
@@ -107,6 +109,24 @@
    "n": 1
   },
   {
+   "slug": "studio-52",
+   "nom": "Studio 52",
+   "type": "autre",
+   "ville": "tunis",
+   "lat": 35.66647,
+   "lon": 10.89152,
+   "n": 1
+  },
+  {
+   "slug": "le-28-lafayette",
+   "nom": "Le 28 Lafayette",
+   "type": "autre",
+   "ville": "tunis",
+   "lat": 36.81321,
+   "lon": 10.18154,
+   "n": 1
+  },
+  {
    "slug": "el-firma",
    "nom": "El Firma",
    "type": "autre",
@@ -122,33 +142,6 @@
    "ville": "tunis",
    "lat": 36.80006,
    "lon": 10.18115,
-   "n": 1
-  },
-  {
-   "slug": "le-28-lafayette",
-   "nom": "Le 28 Lafayette",
-   "type": "autre",
-   "ville": "tunis",
-   "lat": 36.81321,
-   "lon": 10.18154,
-   "n": 1
-  },
-  {
-   "slug": "molo",
-   "nom": "MOLO",
-   "type": "autre",
-   "ville": "tunis",
-   "lat": 36.92041,
-   "lon": 10.28933,
-   "n": 1
-  },
-  {
-   "slug": "rock-n-rolla",
-   "nom": "Rock N Rolla",
-   "type": "club",
-   "ville": "tunis",
-   "lat": 36.81597,
-   "lon": 10.30597,
    "n": 1
   }
  ]
