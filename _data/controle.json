@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "corriges": 0,
  "a_verifier": [],
  "granularite": {
@@ -20,11 +20,6 @@
      {
       "code": "sans_heure",
       "texte": "heure",
-      "n": 1
-     },
-     {
-      "code": "sans_image",
-      "texte": "image",
       "n": 1
      }
     ]
@@ -53,6 +48,13 @@
       "n": 2
      }
     ]
+   },
+   "ig-rock-n-rolla": {
+    "n": 1,
+    "precis": 1,
+    "pourcent": 100,
+    "defauts": [],
+    "manques": []
    },
    "recurrentes": {
     "n": 2,
@@ -95,49 +97,19 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 15
+      "n": 17
      }
     ]
    },
    "tunis-events": {
-    "n": 19,
-    "precis": 19,
+    "n": 18,
+    "precis": 18,
     "pourcent": 100,
     "defauts": [],
     "manques": []
    }
   },
   "scrapers": {
-   "instagram": {
-    "n": 5,
-    "precis": 0,
-    "pourcent": 0,
-    "defauts": [
-     {
-      "code": "lieu_vague",
-      "texte": "lieu à préciser",
-      "n": 5,
-      "exemple": "26.12 Downtown Tunis"
-     }
-    ],
-    "manques": [
-     {
-      "code": "sans_heure",
-      "texte": "heure",
-      "n": 5
-     },
-     {
-      "code": "sans_image",
-      "texte": "image",
-      "n": 1
-     },
-     {
-      "code": "sans_notice",
-      "texte": "notice",
-      "n": 2
-     }
-    ]
-   },
    "recurrentes": {
     "n": 2,
     "precis": 0,
@@ -158,9 +130,34 @@
      }
     ]
    },
+   "instagram": {
+    "n": 6,
+    "precis": 1,
+    "pourcent": 17,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 5,
+      "exemple": "26.12 Downtown Tunis"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 5
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 2
+     }
+    ]
+   },
    "tunis_events": {
-    "n": 19,
-    "precis": 19,
+    "n": 18,
+    "precis": 18,
     "pourcent": 100,
     "defauts": [],
     "manques": []
@@ -179,7 +176,7 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 15
+      "n": 17
      }
     ]
    },

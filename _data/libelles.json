@@ -9,16 +9,6 @@
   "fr": "1 approche Salih bin Mahmoud",
   "en": "1 Salih bin Mahmoud approach"
  },
- "10 avenue des États-Unis": {
-  "de": "fr",
-  "ar": "10 United States Avenue",
-  "en": "10 United States Avenue"
- },
- "10 avenue des États-Unis, Tunis, Tunis": {
-  "de": "fr",
-  "ar": "10 US Avenue, Tunis, Tunis",
-  "en": "10 US Avenue, Tunis, Tunis"
- },
  "13th floor": {
   "de": "fr",
   "ar": "الطابق الثالث عشر",
@@ -129,6 +119,11 @@
   "fr": "98191329 Imam Muslam Al-Sabajaj",
   "en": "98191329 Imam Muslam Al-Sabajaj"
  },
+ "A Robot's Dream 26/12": {
+  "de": "fr",
+  "ar": "حلم الروبوت 26/12",
+  "en": "A Robot's Dream 26/12"
+ },
  "AKRAM MAG en concert": {
   "de": "fr",
   "ar": "AKRAM MAG في حفل موسيقي",
@@ -144,20 +139,15 @@
   "ar": "Acquaviva Gammarth, Gammarth",
   "en": "Acquaviva Gammarth, Gammarth"
  },
- "Afro Night with DJ GadRanGa": {
-  "de": "en",
-  "fr": "Soirée Afro avec DJ GadRanGa",
-  "ar": "ليلة افريقية مع دي جي غادرانجا"
- },
  "Agendas et billetteries": {
   "de": "fr",
   "ar": "جداول الأعمال والتذاكر",
   "en": "Agendas and ticketing"
  },
- "Ameni Harrabi Live Performance at Atmosphere Tunis": {
-  "de": "en",
-  "fr": "Ameni Harrabi Performance en direct à Atmosphere Tunis",
-  "ar": "Ameni Harrabi Live Performance at Atmosphere Tunis"
+ "Al Disco Al Arabi VIP": {
+  "de": "fr",
+  "ar": "Al Disco Al Arabi VIP",
+  "en": "Al Disco Al Arabi VIP"
  },
  "Atmosphere Tunis": {
   "de": "fr",
@@ -243,16 +233,6 @@
   "de": "fr",
   "ar": "(أكسل دي) Bodega",
   "en": "Axel D. Bodega"
- },
- "Aïna": {
-  "de": "fr",
-  "ar": "Aïna",
-  "en": "Aïna"
- },
- "Aïna : programme du 22 au 26 décembre": {
-  "de": "fr",
-  "ar": "أينا: البرنامج في الفترة من 22 إلى 26 كانون الأول/ديسمبر",
-  "en": "Aïna: programme from 22 to 26 December"
  },
  "BERMUDA RESTAURANT": {
   "de": "fr",
@@ -398,11 +378,6 @@
   "de": "fr",
   "ar": "الملاهي الليلية العامة، مساءات المواضيع، الفنادق والمنتجعات",
   "en": "General nightclubs, theme evenings, hotels and resorts"
- },
- "Brasserie Cycliste": {
-  "de": "fr",
-  "ar": "Brewery Cycliste",
-  "en": "Brewery Cycliste"
  },
  "Breeze on Pool": {
   "de": "fr",
@@ -559,25 +534,15 @@
   "ar": "التجمعات والجمعيات ورجال الدين والفنانين",
   "en": "Collectives, associations, DJs and artists"
  },
- "Complexe Le Boeuf sur le Toit": {
+ "Complexe Le Relais": {
   "de": "fr",
-  "ar": "لحم البقر على مركب الرووف",
-  "en": "The Beef on the Roof Complex"
+  "ar": "Le Relais Complex",
+  "en": "Le Relais Complex"
  },
- "Complexe Le Boeuf sur le Toit, La Soukra, La Soukra": {
+ "Complexe Le Relais, La Marsa, La Marsa": {
   "de": "fr",
-  "ar": "\"مركبة لحم البقر على السطح، \"السوكرا\"، \"سوكرا\"",
-  "en": "The Beef Complex on the Roof, The Sokra, The Sokra"
- },
- "Complexe Le Cap": {
-  "de": "fr",
-  "ar": "Cape Town Complex",
-  "en": "Cape Town Complex"
- },
- "Complexe Le Cap, Gammarth, Gammarth": {
-  "de": "fr",
-  "ar": "Cape Town Complex, Gammarth, Gammarth",
-  "en": "Cape Town Complex, Gammarth, Gammarth"
+  "ar": "Le Relais Complex, La Marsa, La Marsa",
+  "en": "Le Relais Complex, La Marsa, La Marsa"
  },
  "Complexe Moods": {
   "de": "fr",
@@ -589,6 +554,16 @@
   "ar": "Moods Complex, Gammarth, Gammarth",
   "en": "Moods Complex, Gammarth, Gammarth"
  },
+ "Complexe Trinidad": {
+  "de": "fr",
+  "ar": "Trinidad Complex",
+  "en": "Trinidad Complex"
+ },
+ "Complexe Trinidad , Gammarth, Marsa 2080, Marsa": {
+  "de": "fr",
+  "ar": "Trinidad Complex, Gammarth, Marsa 2080, Marsa",
+  "en": "Trinidad Complex, Gammarth, Marsa 2080, Marsa"
+ },
  "Complexe sportif Miami": {
   "de": "fr",
   "ar": "Miami Sports Complex",
@@ -598,11 +573,6 @@
   "de": "fr",
   "ar": "Miami Sports Complex, Sidi Mansour Road Km 2, Sfax 3094",
   "en": "Miami Sports Complex, Sidi Mansour Road Km 2, Sfax 3094"
- },
- "Concert Khalil J": {
-  "de": "fr",
-  "ar": "خليل ج.",
-  "en": "Khalil J Concert"
  },
  "Concert live": {
   "de": "en",
@@ -644,20 +614,10 @@
   "ar": "دقّة دقّة دقّة.",
   "en": "DIP EAT REPEAT."
  },
- "DJ GadRanGa": {
-  "de": "fr",
-  "ar": "DJ GadRanGa",
-  "en": "DJ GadRanGa"
- },
  "DJ live, lounge et cocktails": {
   "de": "fr",
   "ar": "Live DJ, lounge and cocktails",
   "en": "Live DJ, lounge and cocktails"
- },
- "Dali Dady": {
-  "de": "fr",
-  "ar": "دالي دادي",
-  "en": "Dali Dady"
  },
  "Dar Ali": {
   "de": "fr",
@@ -714,11 +674,6 @@
   "ar": "Gala 2027-Family Alcohol-Free Dinner",
   "en": "Gala 2027-Family Alcohol-Free Dinner"
  },
- "EMP1RE Showcase - New Album": {
-  "de": "fr",
-  "ar": "EMP1RE Showcase - New Album",
-  "en": "EMP1RE Showcase - New Album"
- },
  "Eddisco Records (Instagram)": {
   "de": "fr",
   "ar": "سجلات اديسكو (Instagram)",
@@ -754,6 +709,16 @@
   "ar": "El Firma: programme from 22 to 26 December",
   "en": "El Firma: programme from 22 to 26 December"
  },
+ "El Fuego": {
+  "de": "fr",
+  "ar": "El Fuego",
+  "en": "El Fuego"
+ },
+ "El Fuego x Faby": {
+  "de": "fr",
+  "ar": "El Fuego x Faby",
+  "en": "El Fuego x Faby"
+ },
  "El Guitoune": {
   "de": "fr",
   "ar": "El Guitoune",
@@ -779,6 +744,16 @@
   "ar": "النحلة",
   "en": "El bey"
  },
+ "Entre Potes : Arbi Weld Gaddour, Salah Barka et Steevy": {
+  "de": "fr",
+  "ar": "بين بوتس: أربي ويلد غادور، صلاح بركا وستيفي",
+  "en": "Between Potes: Arbi Weld Gaddour, Salah Barka and Steevy"
+ },
+ "Espace Artea": {
+  "de": "fr",
+  "ar": "فضاء أرتسيا",
+  "en": "Artea space"
+ },
  "Esskifa food": {
   "de": "fr",
   "ar": "غذاء إسكيفا",
@@ -793,6 +768,11 @@
   "de": "fr",
   "ar": "حانة المساء",
   "en": "Evening bar"
+ },
+ "Exceptionnellement ce vendredi ! HIGH GAIN LIVE": {
+  "de": "en",
+  "fr": "Exceptionnellement ce vendredi ! EN VUE D'HAUTE GAGNE",
+  "ar": "إستثنائية سي فندردي! HIGH GAIN LIVE"
  },
  "Family Bar": {
   "de": "fr",
@@ -969,6 +949,16 @@
   "ar": "نادي هافانا",
   "en": "Havana Club"
  },
+ "Hotel Lido": {
+  "de": "fr",
+  "ar": "Hotel Lido",
+  "en": "Hotel Lido"
+ },
+ "Hotel Lido, La Goulette": {
+  "de": "fr",
+  "ar": "Hotel Lido, La Goulette",
+  "en": "Hotel Lido, La Goulette"
+ },
  "Hotel Regency Hammamet": {
   "de": "fr",
   "ar": "Hotel Regency Hammamet",
@@ -979,25 +969,10 @@
   "ar": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar.",
   "en": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar."
  },
- "Hôtel L'Ambassadeur": {
-  "de": "fr",
-  "ar": "Hotel L'mbassador",
-  "en": "Hotel L'Ambassador"
- },
- "Hôtel L'Ambassadeur, Tunis": {
-  "de": "fr",
-  "ar": "Hotel L'mbassador, Tunis",
-  "en": "Hotel L'Ambassador, Tunis"
- },
  "Hôtel Toskana World - TANFOUS": {
   "de": "fr",
   "ar": "Toskana World Hotel - TANFOUS",
   "en": "Toskana World Hotel - TANFOUS"
- },
- "I will be tomorrow 24/12 ( 10H30-12H30 )": {
-  "de": "fr",
-  "ar": "سأكون غدا 24/12 ( 10:30-12:30)",
-  "en": "I will be tomorrow 24/12 ( 10:30-12:30 )"
  },
  "IT'S FRIDAY THE 13TH IDO 7AGUI KROLIK ORLOK SHAKIRA YASMIN SUN NOV 13 10PM - 4AM STEPS SOUSSE TICKETS LINK IN BIO ARTWORK NXOITXA": {
   "de": "en",
@@ -1008,11 +983,6 @@
   "de": "fr",
   "ar": "هو (فورنو)",
   "en": "He Forno"
- },
- "Imed Aziz - Live Performance": {
-  "de": "en",
-  "fr": "Imed Aziz - Performance en direct",
-  "ar": "Imed Aziz - Live Performance"
  },
  "Instituts et centres culturels": {
   "de": "fr",
@@ -1064,6 +1034,11 @@
   "ar": "KAFFA Space",
   "en": "KAFFA Space"
  },
+ "KASO Showcase and Mahdi Baccouch Live Band": {
+  "de": "en",
+  "fr": "Showcase de KASO et Mahdi Baccouch Live Band",
+  "ar": "KASO Showcase and Mahdi Baccouch Live Band"
+ },
  "Kadhem (Instagram)": {
   "de": "fr",
   "ar": "كادهيم (Instagram)",
@@ -1083,6 +1058,11 @@
   "de": "fr",
   "ar": "Kino Bar",
   "en": "Kino Bar"
+ },
+ "L'Aouina, Tunis, Tunis": {
+  "de": "fr",
+  "ar": "L'Aouina, Tunis, Tunis",
+  "en": "L'Aouina, Tunis, Tunis"
  },
  "L'Institut national des sciences appliquées et de technologie ou INSAT est un établissement universitaire tunisien rattaché à l'université de Carthage.": {
   "de": "fr",
@@ -1123,11 +1103,6 @@
   "de": "fr",
   "ar": "La Marsa 2070",
   "en": "La Marsa 2070"
- },
- "La Marsa, Tunis, La Marsa": {
-  "de": "fr",
-  "ar": "La Marsa, Tunis, La Marsa",
-  "en": "La Marsa, Tunis, La Marsa"
  },
  "La Perla Beach": {
   "de": "fr",
@@ -1178,6 +1153,11 @@
   "de": "fr",
   "ar": "The Farfalle Suite",
   "en": "The Farfalle Suite"
+ },
+ "La Superstar Imed Aziz": {
+  "de": "fr",
+  "ar": "النجمة النجمية (أحمد عزيز)",
+  "en": "The Superstar Imed Aziz"
  },
  "La Villa Beach": {
   "de": "fr",
@@ -1239,6 +1219,16 @@
   "ar": "لحم البقر على السطح، الـ(سوكرا)، الـ(سكرا)",
   "en": "The Beef on the Roof, The Sokra, The Sokra"
  },
+ "Le Boeuf sur le toit": {
+  "de": "fr",
+  "ar": "لحم البقر على السطح",
+  "en": "The Beef on the Roof"
+ },
+ "Le Boeuf sur le toit, La Soukra": {
+  "de": "fr",
+  "ar": "لحم البقر على السطح، السوكرا",
+  "en": "The Beef on the Roof, The Soukra"
+ },
  "Le Bristol": {
   "de": "fr",
   "ar": "\"البريستول\"",
@@ -1248,6 +1238,16 @@
   "de": "fr",
   "ar": "كيب تاون",
   "en": "Cape Town"
+ },
+ "Le Cap Gammarth": {
+  "de": "fr",
+  "ar": "Cape Gammarth",
+  "en": "Cape Gammarth"
+ },
+ "Le Cap Gammarth, zone touristique, Gammarth": {
+  "de": "fr",
+  "ar": "كيب جامارث، منطقة سياحية، جامارث",
+  "en": "Cape Gammarth, tourist area, Gammarth"
  },
  "Le Cap, Gammarth 2070, Gammarth": {
   "de": "fr",
@@ -1369,6 +1369,16 @@
   "ar": "الأماكن",
   "en": "Places"
  },
+ "MOLO": {
+  "de": "fr",
+  "ar": "MOLO",
+  "en": "MOLO"
+ },
+ "MOLO : programme du 23 au 25 décembre": {
+  "de": "fr",
+  "ar": "مورو: البرنامج في الفترة من 23 إلى 25 كانون الأول/ديسمبر",
+  "en": "MOLO: programme from 23 to 25 December"
+ },
  "Mahdia": {
   "de": "fr",
   "ar": "Mahdia",
@@ -1399,10 +1409,10 @@
   "ar": "مانزو: البرنامج في الفترة من 22 إلى 27 كانون الأول/ديسمبر",
   "en": "Manzo: programme from 22 to 27 December"
  },
- "Marco en showcase": {
+ "Marsa": {
   "de": "fr",
-  "ar": "(ماركو) في (شوتيد)",
-  "en": "Marco in Showcase"
+  "ar": "Marsa",
+  "en": "Marsa"
  },
  "Maya Club": {
   "de": "fr",
@@ -1474,6 +1484,11 @@
   "ar": "الباب القادم",
   "en": "Next Door"
  },
+ "Nouha Ghorbel Live Performance": {
+  "de": "en",
+  "fr": "Nouha Ghorbel Performance en direct",
+  "ar": "Nouha Ghorbel Live Performance"
+ },
  "Noura Benmahmoud": {
   "de": "fr",
   "ar": "Noura Benmahmoud",
@@ -1509,30 +1524,30 @@
   "ar": "OUTCST X RAVOLT - NYE",
   "en": "OUTCST X RAVOLT - NYE"
  },
+ "Ocheq El Mezoued invite Tlili Gafsi et Aziz Bejaoui": {
+  "de": "fr",
+  "ar": "Ocheq El Mezued invites Tli Gafsi and Aziz Bejaoui",
+  "en": "Ocheq El Mezued invites Tlili Gafsi and Aziz Bejaoui"
+ },
  "Oiseau Bleu": {
   "de": "fr",
   "ar": "الطائر الأزرق",
   "en": "Blue bird"
  },
- "Ommek tangou 24/12": {
+ "Ora Club - Le Relais": {
   "de": "fr",
-  "ar": "Ommek tangou 24/12",
-  "en": "Ommek tangou 24/12"
- },
- "Ora Club - Complexe Le Relais": {
-  "de": "fr",
-  "ar": "نادي أورا - معقد لي ريلاييس",
-  "en": "Ora Club - Complex Le Relais"
- },
- "Oriental Show : Zied Saiid et les Fawazir d'Alf Lila W Lila": {
-  "de": "fr",
-  "ar": "العرض الشرقي: زيد سايد وفاوازير من ألف ليلا وليلى",
-  "en": "Oriental Show: Zied Saiid and the Fawazir by Alf Lila W Lila"
+  "ar": "نادي أورا - لي ريلاي",
+  "en": "Ora Club - Le Relais"
  },
  "Osiris Club Djerba": {
   "de": "fr",
   "ar": "نادي أوزيريس ديربا",
   "en": "Osiris Club Djerba"
+ },
+ "Oussema Guesmy Live Band": {
+  "de": "en",
+  "fr": "Oussema Guesmy Live Band",
+  "ar": "Oussema Guesmy Live Band"
  },
  "Pachuca Beach Hammamet": {
   "de": "fr",
@@ -1574,11 +1589,6 @@
   "ar": "Platinum Metalika Foam",
   "en": "Platinum Metalika Foam"
  },
- "Point Bar - Hôtel Belvédère Fourati": {
-  "de": "fr",
-  "ar": "Point Bar - Hotel Belvédere Fourati",
-  "en": "Point Bar - Hotel Belvédere Fourati"
- },
  "Pool Party Club Hammamet": {
   "de": "en",
   "fr": "Pool Party Club Hammamet",
@@ -1609,15 +1619,20 @@
   "ar": "قناديل رمضان",
   "en": "Qanadil Ramadan"
  },
+ "Radisson Blu Hotel": {
+  "de": "fr",
+  "ar": "Radisson Blu Hotel",
+  "en": "Radisson Blu Hotel"
+ },
+ "Radisson Blu Hotel, 13th floor, Tunis": {
+  "de": "fr",
+  "ar": "Radisson Blu Hotel, 13th floor, Tunis",
+  "en": "Radisson Blu Hotel, 13th floor, Tunis"
+ },
  "Radisson Blu Tunis": {
   "de": "fr",
   "ar": "Radisson Blu Tunis",
   "en": "Radisson Blu Tunis"
- },
- "Radisson Blu Tunis, 13th floor, Tunis": {
-  "de": "fr",
-  "ar": "Radisson Blu Tunis, 13th floor, Tunis",
-  "en": "Radisson Blu Tunis, 13th floor, Tunis"
  },
  "Ramadan du Beït ech-chaâr": {
   "de": "fr",
@@ -1669,10 +1684,15 @@
   "ar": "مطعم تون تون",
   "en": "Ton Ton Restaurant"
  },
- "Rock N Rolla by Hotel Lido": {
-  "de": "en",
-  "fr": "Rock N Rolla par Hôtel Lido",
-  "ar": "روك نرولا، فندق ليدو"
+ "Retrowave Club": {
+  "de": "fr",
+  "ar": "نادي الموجات المتجددة",
+  "en": "Retrowave Club"
+ },
+ "Rock N Rolla": {
+  "de": "fr",
+  "ar": "روك ان رول",
+  "en": "Rock N Rolla"
  },
  "Rock'n'Rolla": {
   "de": "fr",
@@ -1789,11 +1809,6 @@
   "ar": "Salsa Disco Djerba",
   "en": "Salsa Disco Djerba"
  },
- "Samouka and the Wise Turtle": {
-  "de": "en",
-  "fr": "Samouka et la tortue sage",
-  "ar": "Samouka and the Wise Turtle"
- },
  "Saveurs créatives, ambiance authentique. Bienvenue à L’Imprévu. By l’aromate\nRéservation +21693207204": {
   "de": "en",
   "fr": "Saveurs créatifs, ambiance authentique.\nBienvenue à L'Imprévu.\nPar aromate\nRéservation +21693207204",
@@ -1804,10 +1819,10 @@
   "ar": "الغرفة السرية",
   "en": "Secret Room"
  },
- "Selena": {
+ "Selena La Soukra": {
   "de": "fr",
-  "ar": "سيلينا",
-  "en": "Selena"
+  "ar": "Selena La Soukra",
+  "en": "Selena La Soukra"
  },
  "Selimo's Bar": {
   "de": "fr",
@@ -1854,20 +1869,10 @@
   "ar": "Smashburgers\nMutuelleville - La Marsa - Utopia\nOPEN 7/7, 11.30 a.m.-00 a.m.\nGLOVO - KOOL - YASSIR\nأفضل برجر 2024",
   "en": "Smashburgers\nMutuelleville - La Marsa - Utopia\nOPEN 7/7 , 11.30 a.m.-00 a.m.\nGLOVO - KOOL - YASSIR\nBest Burger 2024"
  },
- "Soirée Jasmins Nostalgie": {
-  "de": "fr",
-  "ar": "Jasmins Nostalgia Evening",
-  "en": "Jasmins Nostalgia Evening"
- },
  "Soirée Réveillon 2027 Saphir Palace": {
   "de": "fr",
   "ar": "عشية السنة الجديدة 2027 قصر سابهير",
   "en": "New Year's Eve 2027 Sapphire Palace"
- },
- "Soirée de Noël avec Dali Dady": {
-  "de": "fr",
-  "ar": "حفلة عيد الميلاد مع دالي دادي",
-  "en": "Christmas Party with Dali Dady"
  },
  "Soirée reveillon 2027 | ora club": {
   "de": "fr",
@@ -1954,11 +1959,6 @@
   "ar": "TBA - Secret Rental",
   "en": "TBA - Secret Rental"
  },
- "Tales Colored by Children's Brushes": {
-  "de": "en",
-  "fr": "Des contes colorés par des pinceaux pour enfants",
-  "ar": "حكايات ملونة من قبل بروشات الأطفال"
- },
  "Tangerine Rooftop": {
   "de": "fr",
   "ar": "Tangerine Rooftop",
@@ -1994,6 +1994,11 @@
   "fr": "Les Célèbres",
   "ar": "الشهيرة"
  },
+ "The Forest Speaks": {
+  "de": "en",
+  "fr": "La forêt parle",
+  "ar": "The Forest Speaks"
+ },
  "The Globe Discotheque": {
   "de": "en",
   "fr": "Le Globe Discothèque",
@@ -2023,6 +2028,11 @@
   "de": "en",
   "fr": "Le Club de la famille Sunset",
   "ar": "نادي عائلة (سنت)"
+ },
+ "The Well of Wonders 25/12": {
+  "de": "en",
+  "fr": "Le bien des merveilles 25/12",
+  "ar": "بئر العجائب 25/12"
  },
  "Théâtre": {
   "de": "fr",
@@ -2129,6 +2139,11 @@
   "ar": "Vincci Sapphire Palace Spa",
   "en": "Vincci Sapphire Palace & Spa"
  },
+ "Who said meow 26/12 ( 10H30-12H30 )": {
+  "de": "fr",
+  "ar": "الذي قال ميو 26/12 (10:30-12:30)",
+  "en": "Who said meow 26/12 ( 10:30-12:30 )"
+ },
  "Yasmine Hammamet 8050": {
   "de": "fr",
   "ar": "Yasmine Hammamet 8050",
@@ -2148,16 +2163,6 @@
   "de": "fr",
   "ar": "يوكا تونس",
   "en": "Yüka Tunis"
- },
- "ZANZANA: The School of Rock": {
-  "de": "en",
-  "fr": "ZANZANA: L'École de Rock",
-  "ar": "مدرسة الروك"
- },
- "Zaher Live Band": {
-  "de": "en",
-  "fr": "Zaher Live Band",
-  "ar": "Zaher Live Band"
  },
  "Zone touristique Hammamet sud": {
   "de": "fr",
@@ -2333,6 +2338,11 @@
   "de": "fr",
   "ar": "رطبة",
   "en": "wet flamingo"
+ },
+ "zone touristique": {
+  "de": "fr",
+  "ar": "منطقة السياحة",
+  "en": "tourist area"
  },
  "ساحة فرحات حشاد, سوسة": {
   "de": "ar",

@@ -10,8 +10,8 @@ source: "resident-advisor"
 source_name: "Resident Advisor (Tunisie)"
 image: "assets/images/cd052f8bd637.png"
 ajoute: "2026-12-22"
-liste: "Entrée sur liste"
 auto: true
+liste: "Entrée sur liste"
 ---
 
 Organisé par Ben G

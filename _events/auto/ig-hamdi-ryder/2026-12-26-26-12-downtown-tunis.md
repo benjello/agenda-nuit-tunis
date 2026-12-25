@@ -7,6 +7,7 @@ category: "club"
 link: "https://www.instagram.com/p/DhOG80kt9ch/"
 source: "ig-hamdi-ryder"
 source_name: "Hamdi RydEr (Instagram)"
+image: "assets/programmes/ig-hamdi-ryder/2ba9005c53c8.jpg"
 ajoute: "2026-12-22"
 auto: true
 ---

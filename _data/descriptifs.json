@@ -22,6 +22,11 @@
  "lieux": {},
  "musees": {},
  "pages": {
+  "https://teskerti.tn/evenement/a-robots-dream-2612": {
+   "texte": "",
+   "verifie": "2026-12-25",
+   "vu": "2026-12-25"
+  },
   "https://teskerti.tn/evenement/adams-airplane": {
    "texte": "",
    "verifie": "2026-12-22",
@@ -30,7 +35,7 @@
   "https://teskerti.tn/evenement/akram-mag-en-concert": {
    "texte": "Une soirée exceptionnelle pour célébrer le passage à la nouvelle année !\nUne nuit de fête, de musique et de gastronomie dans une ambiance exceptionnelle avec :\nEntre côtes , sauce champignons, grillées ou poisson, crevettes panées…\nDeux poissons au choix (loup ou dorade ), poulpe, crevettes, seiche…",
    "verifie": "2026-12-07",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/ayla-2112": {
    "texte": "",
@@ -50,17 +55,17 @@
   "https://teskerti.tn/evenement/dhamoiz-2512-10h30-12h30": {
    "texte": "",
    "verifie": "2026-12-24",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/diner-gala-2027-familiale-et-sans-alcool": {
    "texte": "Célébrez le Réveillon 2027 avec SOEURETTE EVENTS ! Une soirée familiale, festive et sans alcool, animée par de grands artistes et de belles surprises.\nSavourez un Dîner Royal signé par notre chef : des entrées gourmandes, deux plats au choix et un délicieux dessert.\nMusique, gastronomie et convivialité pour accueillir la nouvelle année en beauté !",
    "verifie": "2026-12-11",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/diner-gala-reveillon-2027-a-sfax": {
    "texte": "",
    "verifie": "2026-12-16",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/forest-illusions-2212": {
    "texte": "",
@@ -115,32 +120,32 @@
   "https://teskerti.tn/evenement/ramy-ayach": {
    "texte": "",
    "verifie": "2026-12-04",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/reveillon-2027-a-lhotel-regency-hammamet": {
    "texte": "Veuillez contacter Rezgui Voyage aux numéros suivants afin de choisir votre table:",
    "verifie": "2026-12-10",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/reveillon-2027-a-lhotel-toskana-world": {
    "texte": "Veuillez contacter Rezgui Voyage aux numéros suivants afin de choisir votre table:",
    "verifie": "2026-12-10",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/reveillon-2027-el-mouradi-hammamet": {
    "texte": "Veuillez contacter Rezgui Voyage aux numéros suivants afin de choisir votre table avant de procéder au paiement :",
    "verifie": "2026-12-09",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/reveillon-2027-hotel-golf-residence-kantaoui": {
    "texte": "",
    "verifie": "2026-12-10",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/reveillon-chic-golden-carthage": {
    "texte": "",
    "verifie": "2026-12-05",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/samouka-and-the-wise-turtle": {
    "texte": "",
@@ -150,12 +155,12 @@
   "https://teskerti.tn/evenement/soiree-reveillon-2027-ora-club": {
    "texte": "",
    "verifie": "2026-12-11",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/soiree-reveillon-2027-saphir-palace": {
    "texte": "Veuillez contacter Rezgui Voyage aux numéros suivants afin de choisir votre table avant de procéder au paiement :",
    "verifie": "2026-12-09",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/tales-colored-by-childrens-brushes": {
    "texte": "",
@@ -175,7 +180,12 @@
   "https://teskerti.tn/evenement/the-faithful-guardian-2512": {
    "texte": "",
    "verifie": "2026-12-24",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
+  },
+  "https://teskerti.tn/evenement/the-forest-speaks": {
+   "texte": "",
+   "verifie": "2026-12-25",
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/the-princess-and-the-plumber-2212": {
    "texte": "",
@@ -186,6 +196,16 @@
    "texte": "",
    "verifie": "2026-12-10",
    "vu": "2026-12-21"
+  },
+  "https://teskerti.tn/evenement/the-well-of-wonders-2512": {
+   "texte": "",
+   "verifie": "2026-12-25",
+   "vu": "2026-12-25"
+  },
+  "https://teskerti.tn/evenement/who-said-meow-2612-10h30-12h30": {
+   "texte": "",
+   "verifie": "2026-12-25",
+   "vu": "2026-12-25"
   },
   "https://teskerti.tn/evenement/world-of-tails-2112": {
    "texte": "",
@@ -500,7 +520,7 @@
   },
   "collectifs:eddisco-records": {
    "verifie": "2026-12-09",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "collectifs:evenements-facebook": {
    "verifie": "2026-12-09",
@@ -512,11 +532,11 @@
   },
   "collectifs:habibi-downtown": {
    "verifie": "2026-12-09",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "collectifs:hamdi-ryder": {
    "verifie": "2026-12-09",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "collectifs:jaou-tunis": {
    "verifie": "2026-12-09",
@@ -524,7 +544,7 @@
   },
   "collectifs:kadhem": {
    "verifie": "2026-12-09",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "collectifs:nf-event": {
    "verifie": "2026-12-10",
@@ -536,14 +556,14 @@
   },
   "collectifs:rock-n-rolla-la-goulette": {
    "verifie": "2026-12-09",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "collectifs:soirees-de-chaque-semaine": {
    "source": "site officiel",
    "texte": "ToNight Tunis : l'agenda de la nuit. Contribute to benjello/agenda-nuit-tunis development by creating an account on GitHub.",
    "url": "https://github.com/benjello/agenda-nuit-tunis/blob/main/_data/recurrentes.yml",
    "verifie": "2026-11-18",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "collectifs:steppers-sound-system": {
    "verifie": "2026-12-09",
@@ -558,14 +578,14 @@
    "texte": "Concerts, Festivals, Expositions, Sport ▻ Réservez vos places sur Teskerti ! Le n°1 du E-ticket en Tunisie - Paiement 100% sécurisé.",
    "url": "https://teskerti.tn/",
    "verifie": "2026-11-08",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "collectifs:tunis-events": {
    "source": "site officiel",
    "texte": "IT'S FRIDAY THE 13TH IDO 7AGUI KROLIK ORLOK SHAKIRA YASMIN SUN NOV 13 10PM - 4AM STEPS SOUSSE TICKETS LINK IN BIO ARTWORK NXOITXA",
    "url": "https://tunis.events/nightlife",
    "verifie": "2026-11-08",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "collectifs:tunisia-comedy-festival": {
    "verifie": "2026-12-09",
@@ -592,7 +612,7 @@
   },
   "lieux:atmosphere-tunis": {
    "verifie": "2026-12-22",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:atmosphere-tunisphere": {
    "verifie": "2026-12-23",
@@ -608,7 +628,7 @@
   },
   "lieux:bee-hive-club": {
    "verifie": "2026-12-24",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:brasserie-cycliste": {
    "verifie": "2026-12-21",
@@ -636,11 +656,11 @@
   },
   "lieux:complexe-le-relais": {
    "verifie": "2026-12-20",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:dar-jeelen": {
    "verifie": "2026-12-10",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:dar-ziqua": {
    "verifie": "2026-11-08",
@@ -648,23 +668,27 @@
   },
   "lieux:el-firma": {
    "verifie": "2026-12-23",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:el-fuego": {
    "verifie": "2026-12-21",
-   "vu": "2026-12-22"
+   "vu": "2026-12-25"
   },
   "lieux:el-mouradi-hammamet": {
    "verifie": "2026-12-09",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
+  },
+  "lieux:espace-artea": {
+   "verifie": "2026-12-25",
+   "vu": "2026-12-25"
   },
   "lieux:foll-amour": {
    "verifie": "2026-12-23",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:golden-carthage-tunis": {
    "verifie": "2026-12-05",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:golden-rock": {
    "verifie": "2026-12-21",
@@ -672,11 +696,11 @@
   },
   "lieux:golf-residence-hotel": {
    "verifie": "2026-12-10",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:habibi-downtown": {
    "verifie": "2026-12-09",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:habibidowntown": {
    "verifie": "2026-12-19",
@@ -692,11 +716,11 @@
   },
   "lieux:hotel-regency-hammamet": {
    "verifie": "2026-12-10",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:hotel-toskana-world-tanfous": {
    "verifie": "2026-12-10",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:insat": {
    "langue": "fr",
@@ -712,11 +736,11 @@
   },
   "lieux:jolene": {
    "verifie": "2026-12-23",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:kaffa-space": {
    "verifie": "2026-12-24",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:la-maison": {
    "verifie": "2026-12-21",
@@ -724,7 +748,7 @@
   },
   "lieux:la-perle-du-lac": {
    "verifie": "2026-12-11",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:la-verriere-cafe-resto": {
    "verifie": "2026-12-19",
@@ -736,7 +760,7 @@
   },
   "lieux:le-28-lafayette": {
    "verifie": "2026-12-23",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:le-6-muret": {
    "verifie": "2026-12-21",
@@ -744,7 +768,7 @@
   },
   "lieux:le-palace-complexe-miami": {
    "verifie": "2026-12-16",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:le-twenty-eight-lafayette": {
    "verifie": "2026-12-21",
@@ -752,19 +776,19 @@
   },
   "lieux:maison-de-la-culture-de-nabeul": {
    "verifie": "2026-12-10",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:malibu-cafe-restaurant": {
    "verifie": "2026-12-07",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:manzo": {
    "verifie": "2026-12-23",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:molo": {
    "verifie": "2026-12-23",
-   "vu": "2026-12-23"
+   "vu": "2026-12-25"
   },
   "lieux:montreal": {
    "verifie": "2026-11-08",
@@ -772,7 +796,7 @@
   },
   "lieux:moods-club": {
    "verifie": "2026-12-23",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:nlp-boost-8-avenue-de-l-universite": {
    "verifie": "2026-11-08",
@@ -785,6 +809,10 @@
   "lieux:ora-club-complexe-le-relais": {
    "verifie": "2026-12-23",
    "vu": "2026-12-24"
+  },
+  "lieux:ora-club-le-relais": {
+   "verifie": "2026-12-25",
+   "vu": "2026-12-25"
   },
   "lieux:osiris-club": {
    "verifie": "2026-12-05",
@@ -800,7 +828,7 @@
   },
   "lieux:radisson-blu-tunis": {
    "verifie": "2026-12-04",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:restaurant-litalien": {
    "verifie": "2026-12-11",
@@ -808,11 +836,11 @@
   },
   "lieux:retrowave-club": {
    "verifie": "2026-12-22",
-   "vu": "2026-12-22"
+   "vu": "2026-12-25"
   },
   "lieux:rock-n-rolla": {
    "verifie": "2026-12-20",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:rock-n-rolla-by-hotel-lido": {
    "verifie": "2026-12-22",
@@ -830,13 +858,17 @@
    "verifie": "2026-12-23",
    "vu": "2026-12-24"
   },
+  "lieux:selena-la-soukra": {
+   "verifie": "2026-12-25",
+   "vu": "2026-12-25"
+  },
   "lieux:studio-52": {
    "verifie": "2026-12-24",
    "vu": "2026-12-24"
   },
   "lieux:tba-secret-location": {
    "verifie": "2026-12-22",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:tba-studio-52": {
    "verifie": "2026-11-17",
@@ -848,7 +880,7 @@
   },
   "lieux:the-roof": {
    "verifie": "2026-12-23",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:the-view-bistrot-marin": {
    "verifie": "2026-12-21",
@@ -872,11 +904,11 @@
   },
   "lieux:vincci-saphir-palace-spa": {
    "verifie": "2026-12-09",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:zora": {
    "verifie": "2026-12-22",
-   "vu": "2026-12-24"
+   "vu": "2026-12-25"
   },
   "lieux:zora-lounge": {
    "verifie": "2026-12-22",
