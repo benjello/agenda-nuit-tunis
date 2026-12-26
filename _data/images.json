@@ -1,43 +1,163 @@
 {
  "_bilan": {
   "autre fiche": 0,
-  "cassees": 2,
+  "cassees": 0,
   "categorie": 0,
-  "copiees": 18,
-  "date": "2026-12-26T11:45:14",
+  "copiees": 0,
+  "date": "2026-12-26T16:41:00",
   "images": 25,
-  "lien": 2,
+  "lien": 0,
   "lieu": 0
+ },
+ "assets/images/144e49a1256f.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/1d67c01ee8bd.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/1e85bc1b991b.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/27f09408985c.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/3e373b20a2e4.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/424ee30dc6b2.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/4c28281ee052.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/8b18e7a183e9.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/8c3e57911af7.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/8c487c69fb42.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/91f72d6d51b3.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/9a4a26c8afa1.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/bba90ee4d8a6.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/cd052f8bd637.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/cd13403fc6c3.png": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/d1cfd42643d0.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/d6dace2315d6.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/e6486c541fe6.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/ec164a8d4005.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
+ },
+ "assets/images/f800ea473a1a.jpg": {
+  "detail": "",
+  "echecs": 0,
+  "etat": "ok",
+  "verifiee": "2026-12-26T16:41:00"
  },
  "assets/programmes/ig-hamdi-ryder/2ba9005c53c8.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
+  "verifiee": "2026-12-26T16:41:00"
  },
  "assets/programmes/ig-kadhem/07440808f60b.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
+  "verifiee": "2026-12-26T16:41:00"
  },
  "assets/programmes/ig-kadhem/61dea174ce18.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
+  "verifiee": "2026-12-26T16:41:00"
  },
  "assets/programmes/ig-kadhem/bf9695578e16.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
+  "verifiee": "2026-12-26T16:41:00"
  },
  "assets/programmes/ig-rock-n-rolla/1f9a7e34c232.jpg": {
   "detail": "",
   "echecs": 0,
   "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
+  "verifiee": "2026-12-26T16:41:00"
  },
  "copie:https://tunis.events/og/event/30l2e3/fr.png": "assets/images/946673c6a880.png",
  "copie:https://tunis.events/og/event/3DRWbk/fr.png": "assets/images/7c3bc8565325.png",
@@ -53,144 +173,6 @@
  "copie:https://tunis.events/og/event/klvgE3/fr.png": "assets/images/f438a6405157.png",
  "copie:https://tunis.events/og/event/mE2Ov3/fr.png": "assets/images/86836cb9615b.png",
  "copie:https://tunis.events/og/event/mqE91m/fr.png": "assets/images/b20f3c2ade44.png",
- "https://api.tunis.events/storage/06c3c48bf099fd1fe5280b88946f1fbd.jpg": {
-  "copie": "assets/images/9a4a26c8afa1.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/151b4a999d0daad7365cf85a11924d1c.jpg": {
-  "copie": "assets/images/91f72d6d51b3.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/2c96394e1971f64f954b1617e18b8de9.jpg": {
-  "copie": "assets/images/8b18e7a183e9.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/38826e720a7545fe210e7883b5f60dcb.jpg": {
-  "copie": "assets/images/144e49a1256f.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/455a2f4e4b9fccc7aa1fde3e6bacb7f1.jpg": {
-  "copie": "assets/images/27f09408985c.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/7edb4d336b6a796d675e63e71d5dd21c.jpg": {
-  "copie": "assets/images/4c28281ee052.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/8e0470bdf9a8377217d9fa2d575eb365.jpg": {
-  "copie": "assets/images/bba90ee4d8a6.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/92c8dd5540000a36bcde1a903c46be5b.jpg": {
-  "copie": "assets/images/1d67c01ee8bd.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/9320b390ed556d31d3df639b3444ad3a.jpg": {
-  "copie": "assets/images/424ee30dc6b2.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/9f22816ed2035dc786951fcf6868fe9e.jpg": {
-  "copie": "assets/images/ec164a8d4005.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/ba5d71fa06dc15a58c85fb27a45dff9e.jpg": {
-  "copie": "assets/images/d6dace2315d6.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/c90c39e3ac8a3ecd406923b35a35bb77.jpg": {
-  "copie": "assets/images/d1cfd42643d0.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/d07ffd2fde346d602af8cce4296d40b1.jpg": {
-  "copie": "assets/images/8c3e57911af7.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/d7c2a543a62f55bf22557805c7ebdec9.jpg": {
-  "copie": "assets/images/8c487c69fb42.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/e07831c10061698929dcdfaf5d234013.jpg": {
-  "copie": "assets/images/f800ea473a1a.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/e74932a933188267adabcdc13bcd0965.jpg": {
-  "copie": "assets/images/e6486c541fe6.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://api.tunis.events/storage/e94ecff241294e6e0d3f24cbb3ae905d.jpg": {
-  "copie": "assets/images/3e373b20a2e4.jpg",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://images.ra.co/f30a28aae9ab067b4f0526112738e3791266ce20.png": {
-  "copie": "assets/images/cd052f8bd637.png",
-  "detail": "",
-  "echecs": 0,
-  "etat": "ok",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://tunis.events/storage/67841556f148c103b9d271952963face9.jpg": {
-  "detail": "HTTP 404",
-  "echecs": 1,
-  "etat": "cassee",
-  "verifiee": "2026-12-26T11:45:14"
- },
- "https://tunis.events/storage/7eddae28c51fb2aeff28858a6dcbde7d.jpg": {
-  "detail": "HTTP 404",
-  "echecs": 1,
-  "etat": "cassee",
-  "verifiee": "2026-12-26T11:45:14"
- },
  "lien:https://tunis.events/events/30l2e3/connivences-211126-aina": "assets/images/946673c6a880.png",
  "lien:https://tunis.events/events/3DRWbk/connivences-121226-aina": "assets/images/7c3bc8565325.png",
  "lien:https://tunis.events/events/3jQxEm/sync-retrowave-club": "assets/images/2d0a54eef2d6.png",
