@@ -11,7 +11,6 @@ source_name: "Rock'n'Rolla La Goulette (Instagram)"
 image: "assets/programmes/ig-rock-n-rolla/1f9a7e34c232.jpg"
 ajoute: "2026-12-25"
 reservation: "+216 28 306 587"
-autres_sources: [{"name": "tunis.events (agenda)", "link": "https://tunis.events/events/kM6Npm/high-gain-special-metallica-rock-n-rolla", "source": "tunis-events"}]
 auto: true
 ---
 

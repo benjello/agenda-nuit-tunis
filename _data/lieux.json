@@ -15,25 +15,24 @@
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
   "complexe le relais": "complexe-le-relais",
   "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
-  "Ora Club - Le Relais": "ora-club-le-relais",
-  "El Firma": "el-firma",
-  "El Fuego": "el-fuego",
-  "Le 28 Lafayette": "le-28-lafayette",
-  "Foll'Amour": "foll-amour",
-  "Habibi Downtown": "habibi-downtown",
-  "Rock N Rolla": "rock-n-rolla",
-  "KAFFA Space": "kaffa-space",
-  "Jolene": "jolene",
-  "Bee Hive Club": "bee-hive-club",
-  "Selena La Soukra": "selena-la-soukra",
-  "Manzo": "manzo",
-  "MOLO": "molo",
-  "Atmosphere Tunis": "atmosphere-tunis",
+  "Aïna": "aina",
   "The Roof": "the-roof",
+  "Or Cela": "or-cela",
+  "Treesome": "treesome",
+  "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
+  "Ora Club - Complexe Le Relais": "ora-club-complexe-le-relais",
+  "El Firma": "el-firma",
+  "Foll'Amour": "foll-amour",
+  "Le Twenty Eight Lafayette": "le-twenty-eight-lafayette",
+  "Habibi Downtown": "habibi-downtown",
+  "Jolene": "jolene",
+  "Manzo": "manzo",
+  "Rock N Rolla by Hotel Lido": "rock-n-rolla-by-hotel-lido",
+  "Espace Artea": "espace-artea",
   "Moods Club": "moods-club",
-  "Retrowave Club": "retrowave-club",
   "Zora": "zora",
-  "Espace Artea": "espace-artea"
+  "The Roof Gammarth": "the-roof-gammarth",
+  "Tunis Gambit": "tunis-gambit"
  },
  "carte": [
   {
@@ -118,48 +117,12 @@
    "n": 1
   },
   {
-   "slug": "el-fuego",
-   "nom": "El Fuego",
-   "type": "autre",
-   "ville": "tunis",
-   "lat": 36.85084,
-   "lon": 10.14863,
-   "n": 1
-  },
-  {
-   "slug": "le-28-lafayette",
-   "nom": "Le 28 Lafayette",
-   "type": "autre",
-   "ville": "tunis",
-   "lat": 36.81321,
-   "lon": 10.18154,
-   "n": 1
-  },
-  {
    "slug": "habibi-downtown",
    "nom": "Habibi Downtown",
    "type": "club",
    "ville": "tunis",
    "lat": 36.80006,
    "lon": 10.18115,
-   "n": 1
-  },
-  {
-   "slug": "rock-n-rolla",
-   "nom": "Rock N Rolla",
-   "type": "club",
-   "ville": "tunis",
-   "lat": 36.81597,
-   "lon": 10.30597,
-   "n": 1
-  },
-  {
-   "slug": "molo",
-   "nom": "MOLO",
-   "type": "autre",
-   "ville": "tunis",
-   "lat": 36.92041,
-   "lon": 10.28933,
    "n": 1
   }
  ]
