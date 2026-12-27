@@ -10,8 +10,8 @@ source: "tunis-events"
 source_name: "tunis.events (agenda)"
 image: "assets/images/453dc1d8cb98.jpg"
 ajoute: "2026-12-27"
-auto: true
 reservation: "+216 52 022 022"
+auto: true
 ---
 
 An evening of classical Arabic (tarab) songs with singer Amine Saied, accompanied by maestro Elyes Najjar on piano. Infoline: 52 022 022.
