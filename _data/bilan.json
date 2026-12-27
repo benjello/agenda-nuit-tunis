@@ -295,40 +295,39 @@
  },
  {
   "semaine": "2026-S52",
-  "date": "2026-12-26",
-  "a_venir": 43,
-  "sept_jours": 39,
+  "date": "2026-12-27",
+  "a_venir": 35,
+  "sept_jours": 32,
   "sources_actives": 9,
-  "sources_avec_evenements": 5,
+  "sources_avec_evenements": 4,
   "sources_muettes": [
    "ig-eddisco",
    "ig-habibi-downtown",
+   "ig-hamdi-ryder",
    "ig-kadhem",
    "ig-rock-n-rolla"
   ],
   "par_ville": {
-   "tunis": 26,
-   "nabeul": 10,
+   "tunis": 23,
+   "nabeul": 6,
    "monastir": 1,
    "sfax": 1,
    "sousse": 1
   },
   "par_categorie": {
-   "club": 21,
-   "concert": 10,
-   "festival": 6,
-   "humour": 2
+   "club": 20,
+   "concert": 9,
+   "festival": 2,
+   "humour": 1
   },
   "par_genre": {
-   "agenda": 38,
-   "collectif": 1
+   "agenda": 32
   },
   "par_source": {
-   "tunis-events": 19,
-   "teskerti": 17,
-   "ig-hamdi-ryder": 1,
-   "recurrentes": 1,
-   "resident-advisor": 1
+   "tunis-events": 16,
+   "teskerti": 13,
+   "resident-advisor": 2,
+   "recurrentes": 1
   }
  }
 ]
