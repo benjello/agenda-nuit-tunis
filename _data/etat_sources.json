@@ -49,8 +49,8 @@
   "ig-eddisco": {
     "attente": null,
     "dernier_non_vide": "2026-12-09T19:00:01",
-    "dernier_passage": "2026-12-25T12:17:07",
-    "dernier_succes": "2026-12-25T12:17:07",
+    "dernier_passage": "2026-12-28T14:23:38",
+    "dernier_succes": "2026-12-28T14:23:38",
     "erreur": null,
     "nb": 0,
     "ok": true,
@@ -69,8 +69,8 @@
   "ig-habibi-downtown": {
     "attente": null,
     "dernier_non_vide": "2026-12-19T10:48:51",
-    "dernier_passage": "2026-12-25T12:17:07",
-    "dernier_succes": "2026-12-25T12:17:07",
+    "dernier_passage": "2026-12-28T14:23:38",
+    "dernier_succes": "2026-12-28T14:23:38",
     "erreur": null,
     "nb": 0,
     "ok": true,
@@ -79,13 +79,12 @@
   "ig-hamdi-ryder": {
     "attente": null,
     "dernier_non_vide": "2026-12-25T12:17:07",
-    "dernier_passage": "2026-12-25T12:17:07",
-    "dernier_succes": "2026-12-25T12:17:07",
+    "dernier_passage": "2026-12-28T14:23:38",
+    "dernier_succes": "2026-12-28T14:23:38",
     "erreur": null,
-    "nb": 1,
+    "nb": 0,
     "ok": true,
-    "premier_passage": "2026-11-08T11:38:40",
-    "sans_heure": 1
+    "premier_passage": "2026-11-08T11:38:40"
   },
   "ig-jaou-tunis": {
     "attente": null,
@@ -131,13 +130,12 @@
   "ig-rock-n-rolla": {
     "attente": null,
     "dernier_non_vide": "2026-12-25T12:17:07",
-    "dernier_passage": "2026-12-25T12:17:07",
-    "dernier_succes": "2026-12-25T12:17:07",
+    "dernier_passage": "2026-12-28T14:23:38",
+    "dernier_succes": "2026-12-28T14:23:38",
     "erreur": null,
-    "nb": 1,
+    "nb": 0,
     "ok": true,
-    "premier_passage": "2026-11-08T11:38:40",
-    "sans_heure": 0
+    "premier_passage": "2026-11-08T11:38:40"
   },
   "ig-techno-tunisia": {
     "attente": null,
@@ -169,9 +167,9 @@
   },
   "recurrentes": {
     "attente": null,
-    "dernier_non_vide": "2026-12-27T11:50:20",
-    "dernier_passage": "2026-12-27T11:50:20",
-    "dernier_succes": "2026-12-27T11:50:20",
+    "dernier_non_vide": "2026-12-28T14:23:38",
+    "dernier_passage": "2026-12-28T14:23:38",
+    "dernier_succes": "2026-12-28T14:23:38",
     "erreur": null,
     "nb": 2,
     "ok": true,
@@ -180,9 +178,9 @@
   },
   "resident-advisor": {
     "attente": null,
-    "dernier_non_vide": "2026-12-27T11:50:20",
-    "dernier_passage": "2026-12-27T11:50:20",
-    "dernier_succes": "2026-12-27T11:50:20",
+    "dernier_non_vide": "2026-12-28T14:23:38",
+    "dernier_passage": "2026-12-28T14:23:38",
+    "dernier_succes": "2026-12-28T14:23:38",
     "erreur": null,
     "nb": 2,
     "ok": true,
@@ -191,9 +189,9 @@
   },
   "teskerti": {
     "attente": null,
-    "dernier_non_vide": "2026-12-27T11:50:20",
-    "dernier_passage": "2026-12-27T11:50:20",
-    "dernier_succes": "2026-12-27T11:50:20",
+    "dernier_non_vide": "2026-12-28T14:23:38",
+    "dernier_passage": "2026-12-28T14:23:38",
+    "dernier_succes": "2026-12-28T14:23:38",
     "erreur": null,
     "nb": 13,
     "ok": true,
@@ -211,9 +209,9 @@
   },
   "tunis-events": {
     "attente": null,
-    "dernier_non_vide": "2026-12-27T11:50:20",
-    "dernier_passage": "2026-12-27T11:50:20",
-    "dernier_succes": "2026-12-27T11:50:20",
+    "dernier_non_vide": "2026-12-28T14:23:38",
+    "dernier_passage": "2026-12-28T14:23:38",
+    "dernier_succes": "2026-12-28T14:23:38",
     "erreur": null,
     "nb": 16,
     "ok": true,

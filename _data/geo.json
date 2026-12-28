@@ -89,6 +89,10 @@
  "le 6 muret": null,
  "le palace complexe miami": null,
  "le twenty eight lafayette": null,
+ "les dunes": [
+  35.92405,
+  10.5695
+ ],
  "les dunes le lounge": [
   35.92405,
   10.5695
@@ -108,6 +112,7 @@
   9.85719
  ],
  "moods club": null,
+ "moods club gammarth": null,
  "nlp boost 8 avenue de l universite tunis 2092 2092 tunis tunisia": null,
  "one resort": [
   35.76372,
@@ -121,12 +126,14 @@
  "ora club complexe le relais": null,
  "ora club le relais": null,
  "osiris club djerba": null,
+ "phebus gammarth resort and spa": null,
  "point bar hotel belvedere fourati": null,
  "quechlet el attarine": null,
  "radisson blu tunis": [
   36.40266,
   10.63912
  ],
+ "regency tunis hotel": null,
  "restaurant l italien": null,
  "retrowave club": null,
  "rock n rolla": [

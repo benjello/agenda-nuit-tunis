@@ -2,6 +2,6 @@
 title: "Bee Hive Club"
 noms: ["Bee Hive Club"]
 type: "club"
-adresse: "Hôtel Acqua Viva, Gammarth, Gammarth"
+adresse: "Acquaviva Gammarth, Gammarth"
 ville: "tunis"
 ---

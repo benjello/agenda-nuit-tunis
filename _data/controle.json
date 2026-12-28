@@ -1,29 +1,9 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "corriges": 0,
  "a_verifier": [],
  "granularite": {
   "sources": {
-   "ig-hamdi-ryder": {
-    "n": 1,
-    "precis": 0,
-    "pourcent": 0,
-    "defauts": [
-     {
-      "code": "lieu_vague",
-      "texte": "lieu à préciser",
-      "n": 1,
-      "exemple": "26.12 Downtown Tunis"
-     }
-    ],
-    "manques": [
-     {
-      "code": "sans_heure",
-      "texte": "heure",
-      "n": 1
-     }
-    ]
-   },
    "ig-kadhem": {
     "n": 2,
     "precis": 0,
@@ -48,13 +28,6 @@
       "n": 2
      }
     ]
-   },
-   "ig-rock-n-rolla": {
-    "n": 1,
-    "precis": 1,
-    "pourcent": 100,
-    "defauts": [],
-    "manques": []
    },
    "recurrentes": {
     "n": 2,
@@ -97,7 +70,7 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 11
+      "n": 13
      }
     ]
    },
@@ -110,6 +83,31 @@
    }
   },
   "scrapers": {
+   "instagram": {
+    "n": 2,
+    "precis": 0,
+    "pourcent": 0,
+    "defauts": [
+     {
+      "code": "lieu_vague",
+      "texte": "lieu à préciser",
+      "n": 2,
+      "exemple": "Festival full line up"
+     }
+    ],
+    "manques": [
+     {
+      "code": "sans_heure",
+      "texte": "heure",
+      "n": 2
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 2
+     }
+    ]
+   },
    "recurrentes": {
     "n": 2,
     "precis": 0,
@@ -126,31 +124,6 @@
      {
       "code": "sans_image",
       "texte": "image",
-      "n": 2
-     }
-    ]
-   },
-   "instagram": {
-    "n": 4,
-    "precis": 1,
-    "pourcent": 25,
-    "defauts": [
-     {
-      "code": "lieu_vague",
-      "texte": "lieu à préciser",
-      "n": 3,
-      "exemple": "26.12 Downtown Tunis"
-     }
-    ],
-    "manques": [
-     {
-      "code": "sans_heure",
-      "texte": "heure",
-      "n": 3
-     },
-     {
-      "code": "sans_notice",
-      "texte": "notice",
       "n": 2
      }
     ]
@@ -176,7 +149,7 @@
      {
       "code": "sans_notice",
       "texte": "notice",
-      "n": 11
+      "n": 13
      }
     ]
    },

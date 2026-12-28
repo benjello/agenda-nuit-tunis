@@ -329,5 +329,43 @@
    "resident-advisor": 2,
    "recurrentes": 1
   }
+ },
+ {
+  "semaine": "2026-S53",
+  "date": "2026-12-28",
+  "a_venir": 35,
+  "sept_jours": 32,
+  "sources_actives": 9,
+  "sources_avec_evenements": 4,
+  "sources_muettes": [
+   "ig-eddisco",
+   "ig-habibi-downtown",
+   "ig-hamdi-ryder",
+   "ig-kadhem",
+   "ig-rock-n-rolla"
+  ],
+  "par_ville": {
+   "tunis": 25,
+   "nabeul": 4,
+   "monastir": 1,
+   "sfax": 1,
+   "sousse": 1
+  },
+  "par_categorie": {
+   "club": 20,
+   "concert": 9,
+   "humour": 1,
+   "cabaret": 1,
+   "karaoke": 1
+  },
+  "par_genre": {
+   "agenda": 32
+  },
+  "par_source": {
+   "tunis-events": 16,
+   "teskerti": 13,
+   "resident-advisor": 2,
+   "recurrentes": 1
+  }
  }
 ]

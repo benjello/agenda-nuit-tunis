@@ -1,28 +1,12 @@
 {
  "titres": {
-  "26.12 Downtown Tunis": {
-   "ar": "26-12 في وسط تونس",
-   "en": "26.12 Downtown Tunis"
-  },
   "AKRAM MAG en concert": {
    "ar": "AKRAM MAG في حفل موسيقي",
    "en": "AKRAM MAG in concert"
   },
-  "Alf Lila w Lila VIP": {
-   "ar": "ألف ليلا وليلى",
-   "en": "Alf Lila w Lila VIP"
-  },
-  "Amine Saied at Selena La Soukra": {
-   "ar": "Amine Saied at Selena La Soukra",
-   "en": "Amine Saied at Selena La Soukra"
-  },
-  "Between Two Worlds": {
-   "ar": "بين عالمين",
-   "en": "Between Two Worlds"
-  },
-  "Biben Vol.3 : Christmas Edition": {
-   "ar": "Biben Vol.3 : Christmas Edition",
-   "en": "Biben Vol.3 : Christmas Edition"
+  "Alianza Live Band": {
+   "fr": "Groupe Alianza Live",
+   "ar": "Alianza Live Band"
   },
   "DÎNER GALA – RÉVEILLON 2027 à Sfax": {
    "ar": "DINER GALA - REVEILLON 2027 in Sfax",
@@ -32,21 +16,13 @@
    "ar": "Gala 2027-Family Alcohol-Free Dinner",
    "en": "Gala 2027-Family Alcohol-Free Dinner"
   },
-  "Exceptionnellement ce vendredi ! HIGH GAIN LIVE": {
-   "fr": "Exceptionnellement ce vendredi ! EN VUE D'HAUTE GAGNE",
-   "ar": "إستثنائية سي فندردي! HIGH GAIN LIVE"
-  },
   "Festival full line up": {
    "fr": "Festival en ligne",
    "ar": "خط المهرجان الكامل"
   },
-  "Forest : programme du 22 au 27 décembre": {
-   "ar": "الغابات: البرنامج 22-27 كانون الأول/ديسمبر",
-   "en": "Forest: programme 22-27 December"
-  },
-  "Habibi Downtown : programme du 22 au 27 décembre": {
-   "ar": "حابي وسط المدينة: 22-27 كانون الأول/ديسمبر",
-   "en": "Habibi Downtown: December 22-27"
+  "Firas Zayoud Live Performance": {
+   "fr": "Firas Zayoud Performance en direct",
+   "ar": "Firas Zayoud Live Performance"
   },
   "IIHF WORLD JUNIOR CHAMPIONSHIP LIVE STREAMING TV CHANNEL": {
    "fr": "IIHF JUNIOR JAMPIONSHIP LIVE STREAMING TÉLÉVISION CHANNEL",
@@ -56,17 +32,13 @@
    "ar": "Jazz &apos; Ches",
    "en": "Jazz & Chess"
   },
-  "Jolene : programme du 22 au 27 décembre": {
-   "ar": "جولين: البرنامج في الفترة من 22 إلى 27 كانون الأول/ديسمبر",
-   "en": "Jolene: programme from 22 to 27 December"
+  "Jolene Idol Karaoke": {
+   "ar": "Jolene Idol Karaoke",
+   "en": "Jolene Idol Karaoke"
   },
-  "Les Dunes : programme du 22 au 27 décembre": {
-   "ar": "The Dunes: programme from 22 to 27 December",
-   "en": "The Dunes: programme from 22 to 27 December"
-  },
-  "Manzo : programme du 22 au 27 décembre": {
-   "ar": "مانزو: البرنامج في الفترة من 22 إلى 27 كانون الأول/ديسمبر",
-   "en": "Manzo: programme from 22 to 27 December"
+  "Layali MOODS": {
+   "ar": "ليالي مودس",
+   "en": "Layali MOODS"
   },
   "New Year's Eve avec Ask Live Band": {
    "ar": "عشية السنة الجديدة مع \"إسألي لايف باند\"",
@@ -75,6 +47,10 @@
   "OUTCST X RAVOLT - NYE": {
    "ar": "OUTCST X RAVOLT - NYE",
    "en": "OUTCST X RAVOLT - NYE"
+  },
+  "Open Mic with Leila Bent Amara": {
+   "fr": "Ouvrir Mic avec Leila Bent Amara",
+   "ar": "ميك مفتوح مع ليلى بنت أمارا"
   },
   "Ramy Ayach": {
    "ar": "Ramy Ayach",
@@ -88,9 +64,9 @@
    "ar": "Réveillon 2027 - Hotel Golf Residence Kantaoui",
    "en": "Réveillon 2027 - Hotel Golf Residence Kantaoui"
   },
-  "Réveillon 2027 au Moods": {
-   "ar": "عشية السنة الجديدة 2027 في المودز",
-   "en": "New Year's Eve 2027 at the Moods"
+  "Réveillon 2027 au Sous-Sol": {
+   "ar": "عشية السنة الجديدة 2027 في سوس - سول",
+   "en": "New Year's Eve 2027 at the Sous-Sol"
   },
   "Réveillon 2027 | el mouradi hammamet": {
    "ar": "ليلة رأس السنة 2027",
@@ -116,30 +92,36 @@
    "ar": "Social Groove Company",
    "en": "Social Groove Company"
   },
+  "Soirée Réveillon - Regency tunis": {
+   "ar": "السنة الجديدة - التون الاحتياط",
+   "en": "Evening New Year - Regency tunis"
+  },
   "Soirée Réveillon 2027 Saphir Palace": {
    "ar": "عشية السنة الجديدة 2027 قصر سابهير",
    "en": "New Year's Eve 2027 Sapphire Palace"
+  },
+  "Soirée orientale Moez Ayadi": {
+   "ar": "موز أيادي الشرقية",
+   "en": "Moez Ayadi Eastern Evening"
   },
   "Soirée reveillon 2027 | ora club": {
    "ar": "Evening reveillon 2027",
    "en": "Evening reveillon 2027"
   },
-  "The little ant's dreams 27/12 ( 10H30-12H30 )": {
-   "fr": "Les rêves de la petite fourmi 27/12 ( 10H30-12H30 )",
-   "ar": "أحلام النملة الصغيرة 27/12 (10H30-12H30)"
+  "Soirée reveillon | Hotel Phébus gammarth": {
+   "ar": "المساء إعادة التصفير",
+   "en": "Evening reveillon"
+  },
+  "This week": {
+   "ar": "هذا الأسبوع",
+   "en": "This week"
+  },
+  "شارع الحمراء": {
+   "fr": "La rue Rouge.",
+   "en": "Red Street."
   }
  },
  "notices": {
-  "_events/auto/ig-hamdi-ryder/2026-12-26-26-12-downtown-tunis.md": {
-   "cle": "8294a40363fc",
-   "fr": "26.12 — Centre-ville de Tunis @letvingtième_lafayette_\nPas de règles.\nPas d'étiquettes.\nJuste des sons, de l'énergie brute et la bonne foule.\nUne nuit pour ceux qui se déplacent différemment.\nPerdu dans le rythme.\nTrouvé dans le GROUVIE.\n@astridwelt\n- Oui. - Oui.\n@thehamditheryder\n[___tij_bnhsne]\n@youstaaz\n- Dégagez vos plans.\nRassemblez votre peuple.\nFaites partie de ça.\n26 décembre\nAPP IJA dans la bio\nNe m'en parlez pas.\nIl y a quelqu'un.",
-   "ar": "26-12 - في وسط تونس @letwentyeight_lafayette_\nلا قواعد.\nلا علامات.\nمجرد أصوات، طاقة خام والجمهور الصحيح.\nليلة لأولئك الذين يتحركون بشكل مختلف.\nفقدت في الإيقاع.\nوجدت في الجروفي.\n@astridwelt\n@aminetrabelsi_\n@thehamditheryder\n@___tij_bnhsne\n@youstaaz\n<unk> تطهير خططك.\nإجمع قومك\nكن جزءاً منه.\n26 كانون الأول/ديسمبر\nIJA APP in bio\nلا تَصْرفُ حوله.\nكن هناك."
-  },
-  "_events/auto/ig-rock-n-rolla/2026-12-25-exceptionnellement-ce-vendredi-high-gain-live.md": {
-   "cle": "aff1df7cb460",
-   "ar": "بشكل إستثنائي هذا الجمعةِ!\nHIGH GAIN LIVE\nساعة سعيدة للجعة حتى الساعة التاسعة مساءً\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nالحفظ المرغوب فيه إلى حد بعيد\n28 306 587",
-   "en": "Exceptionally this Friday!\nHIGH GAIN LIVE\nHappy Hour for beers until 9pm\n10xCeltia = 60 dt\n10x Amstel = 60 dt\n10x Becks = 70 dt\n10x Heineken = 70 dt\nReservation highly desired\n.28 306 587"
-  },
   "_events/auto/recurrentes/2026-12-30-rywa-live-band.md": {
    "cle": "58a3b23bf707",
    "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
@@ -170,75 +152,70 @@
    "ar": "الاحتفال بعشية العام الجديد 2027 مع (سيوريت إيفنس)\nليلة عائلية، إحتفالية وغير كحولية، محاكاة من قبل فنانين رائعين ومفاجئات جميلة.\nاستمتعوا بحفلة عشاء رويالية موقعة من قِبل طاهينا: مداخل الغورمت، طبقين من الإختيار، و حلوى لذيذة.\nالموسيقى و الفلك و العاطفة للترحيب بالعام الجديد في الجمال",
    "en": "Celebrate New Year's Eve 2027 with SEURETTE EVENTS!\nA family evening, festive and non-alcoholic, animated by great artists and beautiful surprises.\nEnjoy a Royal Dinner signed by our chef: gourmet entrances, two dishes of choice and a delicious dessert.\nMusic, gastronomy and conviviality to welcome the new year in beauty!"
   },
-  "_events/auto/tunis-events/2026-12-27-alf-lila-w-lila-vip.md": {
-   "cle": "df9251f96199",
-   "ar": "-مساء حي وعرض أورينتال مع هوسني زايشي وتشيراز بيدوي، الذي يستضيفه داديك. -50% على الجعة القوية والكحول حتى الساعة 11: 00 مساءً",
-   "en": "Live evening and Oriental show with Hosni Zaichi and Chiraz Bedoui, hosted by Dadik. -50% on strong beers and alcohols until 11:00 p.m."
-  },
-  "_events/auto/tunis-events/2026-12-27-amine-saied-at-selena-la-soukra.md": {
-   "cle": "a6d3f47e1ef6",
-   "fr": "Une soirée de chansons classiques arabes (tarab) avec la chanteuse Amine Saied, accompagnée du maestro Elyes Najjar au piano. Ligne d'information : 52 022 022.",
-   "ar": "مساء من الأغاني العربية الكلاسيكية مع المغنية أمين سعيد، مصحوبة بمايسترو إيليس نججار على البيانو. Infoline: 52 022 022."
-  },
-  "_events/auto/tunis-events/2026-12-27-biben-vol-3-christmas-edition.md": {
-   "cle": "5e5cb60c08d9",
-   "ar": "A little nostalgia of the Tumblr era (2010-2016) and some Christmas magic. (جي بوي) و (تاشاك) على اللوحة",
-   "en": "A little nostalgia of the Tumblr era (2010-2016) and some Christmas magic. J Boy and Tshak on the plate."
-  },
-  "_events/auto/tunis-events/2026-12-27-forest-programme-du-22-au-27-decembre.md": {
-   "cle": "e7302eca5430",
-   "ar": "الثلاثاء 22 كانون الأول/ديسمبر: لالو تشيخاوي وأسامة غاسمي.\nالأربعاء، 23 كانون الأول/ديسمبر:\nالخميس 24 كانون الأول/ديسمبر: فرقة ويام لايف.\nالجمعة 25 كانون الأول/ديسمبر \"شارمي دي l'rient.\nالسبت 26 كانون الأول/ديسمبر (واثيك)\nالأحد 27 كانون الأول/ديسمبر: كراوكي من تال.",
-   "en": "Tuesday 22 December: Lallou Chikhaoui and Osama Gasmi.\nWednesday 23 December: بونوار.\nThursday 24 December: Weam Live Band.\nFriday 25 December: Charme de l'Orient.\nSaturday 26th December: Wathik.\nSunday 27 December: Karaoké by Talel."
-  },
-  "_events/auto/tunis-events/2026-12-27-habibi-downtown-programme-du-22-au-27-decembre.md": {
-   "cle": "868c8c7e6500",
-   "fr": "mardi 22 décembre : Habibi Downtown Radio Playlist.\nmercredi 23 décembre : Renaissance du Cool.\njeudi 24 décembre : Lahira.\nvendredi 25 décembre : Boukchina Brothers.\nsamedi 26 décembre : Yasmin Sun.\ndimanche 27 décembre : رшني يا حبيبي.",
-   "ar": "mardi 22 décembre : Habi Downtown Radio Playlist.\nmercredi 23 décembre : Rebirth of the cool.\njeudi 24 décembre : Lahira.\nvendredi 25 décembre : Boukchina Brothers.\nsamedi 26 décembre : Yasmin Sun.\ndimanche 27 décembre : Curr."
-  },
-  "_events/auto/tunis-events/2026-12-27-jolene-programme-du-22-au-27-decembre.md": {
-   "cle": "c26528a0b488",
-   "ar": "الثلاثاء 22 كانون الأول/ديسمبر: ليلة الكوميديا.\nالأربعاء 23 كانون الأول/ديسمبر: جوليان إيدول كاروكي.\nالخميس 24 كانون الأول/ديسمبر: رانا زروق.\nالجمعة 25 كانون الأول/ديسمبر: تسعون.\nالسبت، 26 ديسمبر (الريدو)\nالأحد 27 كانون الأول/ديسمبر: سامر لوسيت &quot; ألا ترابلزسي &quot; .",
-   "en": "Tuesday 22 December: Comedy Nights.\nWednesday 23 December: Jolene Idol Karaoke.\nThursday 24 December: Rana Zarrouk.\nFriday 25 December: Nineties.\nSaturday, December 26th: The Rideau.\nSunday 27th December: Samer Lussit & Ala Trabelssi."
-  },
-  "_events/auto/tunis-events/2026-12-27-les-dunes-programme-du-22-au-27-decembre.md": {
-   "cle": "3e72fadbc450",
-   "ar": "الثلاثاء 22 كانون الأول/ديسمبر: ليلة كاراوكي مع هايثم سامود.\nالأربعاء 23 كانون الأول/ديسمبر آلة الزمن الرجعية (90 و2000) مع دالي ناجار\nالخميس 24 كانون الأول/ديسمبر: (سانتا ليل) مع (يستاز) و(بنكا)\nالجمعة 25 كانون الأول/ديسمبر: في هاوس مع راسم ودالي ديفا.\nالسبت 26 كانون الأول/ديسمبر: يوم السبت (فيفر) و(بنكا) و(بادر) على الهواء مباشرة.\nالأحد 27 كانون الأول/ديسمبر: يوم الأحد مع بنكا",
-   "en": "Tuesday 22 December: Karaoké night with Haithem Sammoud.\nWednesday 23 December: The Throwback Time Machine (90's and 2000's) with Dali Najar.\nThursday 24 December: Santa Night with Youstaaz and Benka.\nFriday 25 December: In House with Rassem and Dali Diva.\nSaturday 26 December: Saturday Fever, Benka and Bader live.\nSunday 27 December: Sunday Madness with Benka."
-  },
-  "_events/auto/tunis-events/2026-12-27-manzo-programme-du-22-au-27-decembre.md": {
-   "cle": "0d22a091d377",
-   "ar": "الثلاثاء 22 كانون الأول/ديسمبر: ميو مانزو، رنب، وهيب هوب مع سلاما (ليلة السيدات).\nالأربعاء، 23 كانون الأول/ديسمبر: صيغت على النحو التالي: صيغت على النحو المحدد في نادي أفريكا كاسيت.\nالخميس 24 كانون الأول/ديسمبر: صنع في تونس مع فرقة كويليدي، ثم مجموعة إسا دي جي.\nالجمعة 25 كانون الأول/ديسمبر: مانزو كيتش، مجموعة سلما دي جي وارتجاج حي.\nالسبت 26 كانون الأول/ديسمبر: لازارا لايف باند، ثم ايسا دي جي.\nالأحد 27 كانون الأول/ديسمبر: أصدقاء عيسى، مجموعة حية.",
-   "en": "Tuesday 22 December: Mio Manzo, RnB and hip-hop with Slama (ladies' night).\nWednesday, December 23 : 的ي的اعا的 عالمي的 with Afrika Cassette Club.\nThursday 24 December: Made in Tunisia with Khouildy's Band, then Issa DJ set.\nFriday 25 December: Manzo Kitsch, Slama DJ set and live percussion.\nSaturday 26th December: Laazara Live Band, then Issa DJ set.\nSunday 27 December: Issa & Friends, live set."
-  },
   "_events/auto/tunis-events/2026-12-28-jazz-chess.md": {
    "cle": "ef61d78aa01d",
    "fr": "Une soirée jazz et échecs avec El Firma, rejointe par Ahmed Ajabi au saxophone, Wassim Benrhouma à la contrebasse, Mohammed Khachnaoui à la batterie et Aymen Louhibi à la guitare.",
    "ar": "A jazz and chess night with El Firma, joined by Ahmed Ajabi on saxophone, Wassim Benrhouma on double bass, Mohammed Khachnaoui on drums and Aymen Louhibi on guitar."
+  },
+  "_events/auto/tunis-events/2026-12-28-layali-moods.md": {
+   "cle": "41683b87482e",
+   "fr": "Une soirée de rythmes orientaux et de bonnes musiques avec DJ Dawsser. Bonne heure jusqu'à 23h.",
+   "ar": "مساء من الإيقاعات و الموسيقى الجيدة مع دي جي داوسر ساعة سعيدة حتى الساعة 23"
+  },
+  "_events/auto/tunis-events/2026-12-28-open-mic-with-leila-bent-amara.md": {
+   "cle": "13209f78e901",
+   "fr": "Un ensemble live de Leila Bent Amara suivi d'un micro ouvert. Heureuse de 12h à 19h.",
+   "ar": "(أقامت (ليلى بنت أمارا وتبعها ميكروفون مفتوح ساعة سعيدة من 12 ساعة إلى 19 ساعة"
   },
   "_events/auto/tunis-events/2026-12-28-social-groove-company.md": {
    "cle": "f615e4c52652",
    "fr": "Des artistes de différents horizons prennent le relais pour une soirée jazzy groovy. Linéarité: Yasmine Jardi Quintet, Marwen Ouni, Hedi Fehem, Omar el Ouaer et Ala Bejaoui.",
    "ar": "الفنانون من خلفيات مختلفة يأخذون على المسرح من أجل ليلة جزي Line-up: Yasmine Jardi Quintet, Marwen Ouni, Hedi Fehem, Omar el Ouaer and Ala Bejaoui."
   },
+  "_events/auto/tunis-events/2026-12-28-soiree-orientale-moez-ayadi.md": {
+   "cle": "90050cad9281",
+   "fr": "Une nuit orientale exceptionnelle avec Moez Ayadi. Réservations par téléphone au 52 022 022.",
+   "ar": "ليلة استثنائية مع (موز أيادي) الحجز بالهاتف على 022 52"
+  },
+  "_events/auto/tunis-events/2026-12-28-this-week.md": {
+   "cle": "203fd82f10c6",
+   "fr": "lundi 28 décembre : lundi Funday.\nmardi 29 décembre : Karaoké Night.\nmercredi 30 décembre : The Throwback Time Machine 90's & 2000's.",
+   "ar": "lundi 28 décembre : Monday Funday.\nmardi 29 décembre : Karaoké night.\n\"مرسيدي 30 ديسيمبر\" \"الساعة الـ 90\" 2000\""
+  },
+  "_events/auto/tunis-events/2026-12-29-boombastic.md": {
+   "cle": "ce809956117a",
+   "fr": "DJ Dawsser sur les ponts pour une soirée explosive. Bonne heure jusqu'à 23h.",
+   "ar": "DJ Dawsser على سطح السفينة لليلة متفجرة. ساعة سعيدة حتى الساعة 23"
+  },
+  "_events/auto/tunis-events/2026-12-29-firas-zayoud-live-performance.md": {
+   "cle": "926b1b18dead",
+   "fr": "Performance en direct de Firas Zayoud, avec le Hechek Bechek Show. 50% de réduction sur les bières, Smirnoff 1L et Johnnie Walker 1L jusqu'à 23h.",
+   "ar": "(أداء مباشر من قبل (فيراس زايد مع برنامج (هيشيك بيتشيك 50% من الجعة، سميرنوف 1L وجوني ووكر 1L حتى 11 مساءً"
+  },
+  "_events/auto/tunis-events/2026-12-30-evenement.md": {
+   "cle": "6590dcc00cd7",
+   "fr": "Une nuit 100% libanaise avec l'heure d'Happy jusqu'à 23h, animée par DJ Dawsser.",
+   "ar": "ليلة لبنانية بنسبة 100 في المائة مع ساعة سعيدة حتى الساعة 23: 00، تستضيفها DJ Dawsser."
+  },
   "_events/auto/tunis-events/2026-12-30-frequency-002.md": {
    "cle": "54671827def5",
    "fr": "BSF prend les ponts pour une nuit de musique et de bonnes vibrations. Une nuit, une fréquence.",
    "ar": "BSF يَأْخذُ الطوابقَ لa ليل مِنْ الموسيقى واليقظةِ الجيدةِ. ليلة واحدة، تردد واحد."
   },
-  "_events/auto/tunis-events/2026-12-31-mahrajanet-soiree-reveillon.md": {
-   "cle": "0476a9891cc9",
-   "fr": "Une soirée spéciale du Nouvel An pour dire au revoir à 2026.",
-   "ar": "ليلة رأس السنة الجديدة الخاصة لتوديع 2026"
+  "_events/auto/tunis-events/2026-12-30-jolene-idol-karaoke.md": {
+   "cle": "62a62f7d57eb",
+   "fr": "Soirée Karaoke animée par Karim Ghariani à Jolene. Attrape le micro et chante ton cœur.",
+   "ar": "ليلة كاروكي التي تستضيفها كاريم غارياني في جولين. خذ الميكروفون و غن قلبك"
   },
   "_events/auto/tunis-events/2026-12-31-new-year-s-eve-avec-ask-live-band.md": {
    "cle": "2958f339fa90",
    "ar": "The Manzo Eve with ask (mit) Live Band: Hakim Hammami on sing, Mohamed Ktari on guitar, Firas Boubaker on percussion, Anas Hamrouni on keyboard. إسا دي جي مجموعة.",
    "en": "The Manzo Eve with Ask (عش的) Live Band: Hakim Hammami on singing, Mohamed Ktari on guitar, Firas Boubaker on percussion, Anas Hamrouni on keyboard. Issa DJ set."
   },
-  "_events/auto/tunis-events/2026-12-31-reveillon-2027-au-moods.md": {
-   "cle": "5a89532848db",
-   "ar": "The passage to 2027 at the Moods Club with Alf Lila W Lila, Mahdi Baccouch and Zied Saiid.",
-   "en": "The passage to 2027 at the Moods Club with Alf Lila W Lila, Mahdi Baccouch and Zied Saiid."
+  "_events/auto/tunis-events/2026-12-31-reveillon-2027-au-sous-sol.md": {
+   "cle": "6a5ceb15d8de",
+   "ar": "ماذا لو بدأنا عام 2027 بشكل مختلف؟\nمرحباً بكم في سوس سول، منطقة إحتفالية بدون كحول، للاحتفال عشية السنة الجديدة في جو ودود مليء بالمفاجآت!\nLOS\nOn the programme: KP a gourmet dinner Comedy Show with AKA Jme3a A live evening with ChichBich\nمساء واحد، ثلاثة لبس، والكثير من اليقظة الجيدة للترحيب بالسنة الجديدة!\n٣١ كانون الأول/ديسمبر - ٩ مساء\nأماكن محدودة!\nالحجز وشراء التذاكر فقط برسالة خاصة.\n\"الراهب\"",
+   "en": "What if we start 2027 differently?\nWelcome to Sous-Sol, a festive area without alcohol, to celebrate New Year's Eve in a friendly atmosphere full of surprises!\n的\nOn the programme: 的 A gourmet dinner Comedy Show with AKA Jme3a A live evening with ChichBich\nOne evening, three ambiances and lots of good vibes to welcome the new year!\nDecember 31 – 9pm\nLimited places!\nReservations and ticket purchase exclusively by private message.\nThe Revei"
   },
   "_events/auto/tunis-events/2026-12-31-reveillon-2027-diner-gala.md": {
    "cle": "bf04b875a38d",
@@ -249,6 +226,11 @@
    "cle": "0f0b1b800173",
    "fr": "Le réveillon du Nouvel An au Bee Hive Club, line-up sera annoncé.",
    "ar": "ليلة رأس السنة في نادي (بي هيف) على وشك الإعلان"
+  },
+  "_events/auto/tunis-events/2027-01-02-alianza-live-band.md": {
+   "cle": "ba1ab3a0b406",
+   "fr": "Soirée explosive avec le groupe live Alianza, hébergé par Dadik. Réservations par téléphone.",
+   "ar": "ليلة متفجرة مع الفرقة الحية أليسانزا التي يستضيفها داديك الحجز بالهاتف."
   }
  }
 }

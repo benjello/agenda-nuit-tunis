@@ -9,6 +9,16 @@
   "fr": "1 approche Salih bin Mahmoud",
   "en": "1 Salih bin Mahmoud approach"
  },
+ "130 Avenue Taieb Mhiri Marsa": {
+  "de": "fr",
+  "ar": "130 Avenue Taieb Mhiri Marsa",
+  "en": "130 Avenue Taieb Mhiri Marsa"
+ },
+ "130 Avenue Taieb Mhiri Marsa, La Marsa": {
+  "de": "fr",
+  "ar": "130 Avenue Taieb Mhiri Marsa, La Marsa",
+  "en": "130 Avenue Taieb Mhiri Marsa, La Marsa"
+ },
  "141 شارع الحرية, تونس": {
   "de": "ar",
   "fr": "141 rue Freedom, Tunisie",
@@ -33,11 +43,6 @@
   "de": "ar",
   "fr": "24 Approches de démocratisation, Tunisie",
   "en": "24 Democratization approaches, Tunisia"
- },
- "26.12 Downtown Tunis": {
-  "de": "fr",
-  "ar": "26-12 في وسط تونس",
-  "en": "26.12 Downtown Tunis"
  },
  "28 شارع الحبيب بورقيبة, المرسى": {
   "de": "ar",
@@ -99,25 +104,30 @@
   "ar": "AKRAM MAG في حفل موسيقي",
   "en": "AKRAM MAG in concert"
  },
+ "Acquaviva Gammarth": {
+  "de": "fr",
+  "ar": "Acquaviva Gammarth",
+  "en": "Acquaviva Gammarth"
+ },
+ "Acquaviva Gammarth, Gammarth": {
+  "de": "fr",
+  "ar": "Acquaviva Gammarth, Gammarth",
+  "en": "Acquaviva Gammarth, Gammarth"
+ },
  "Agendas et billetteries": {
   "de": "fr",
   "ar": "جداول الأعمال والتذاكر",
   "en": "Agendas and ticketing"
  },
- "Aina Gammarth": {
-  "de": "fr",
-  "ar": "Aina Gammarth",
-  "en": "Aina Gammarth"
+ "Alianza Live Band": {
+  "de": "en",
+  "fr": "Groupe Alianza Live",
+  "ar": "Alianza Live Band"
  },
- "Alf Lila w Lila VIP": {
+ "Ariana": {
   "de": "fr",
-  "ar": "ألف ليلا وليلى",
-  "en": "Alf Lila w Lila VIP"
- },
- "Amine Saied at Selena La Soukra": {
-  "de": "fr",
-  "ar": "Amine Saied at Selena La Soukra",
-  "en": "Amine Saied at Selena La Soukra"
+  "ar": "Ariana",
+  "en": "Ariana"
  },
  "Ask Live Band": {
   "de": "en",
@@ -139,16 +149,6 @@
   "ar": "مناطق أخرى",
   "en": "Other regions"
  },
- "Av. Cyrus Legrand": {
-  "de": "fr",
-  "ar": "Av. سايروس ليغراند",
-  "en": "Av. Cyrus Legrand"
- },
- "Av. Cyrus Legrand, Tunis, Tunis": {
-  "de": "fr",
-  "ar": "Av. سايروس ليغراند، تونس، تونس",
-  "en": "Av. Cyrus Legrand, Tunis, Tunis"
- },
  "Avenue Fattouma Bourguiba": {
   "de": "fr",
   "ar": "Avenue Fattouma Bourguiba",
@@ -163,16 +163,6 @@
   "de": "fr",
   "ar": "Habib Bourguiba Avenue, El Jem",
   "en": "Habib Bourguiba Avenue, El Jem"
- },
- "Avenue Hedi Chaker": {
-  "de": "fr",
-  "ar": "Hedi Chaker Avenue",
-  "en": "Hedi Chaker Avenue"
- },
- "Avenue Hedi Chaker, Nabeul‎": {
-  "de": "fr",
-  "ar": "Hedi Chaker Avenue, Nabeul",
-  "en": "Hedi Chaker Avenue, Nabeul"
  },
  "Avenue Hédi Nouira, Ennasr 2": {
   "de": "fr",
@@ -224,10 +214,10 @@
   "ar": "(أكسل دي) Bodega",
   "en": "Axel D. Bodega"
  },
- "Aïna": {
+ "B.P 705 – 2078 Gammarth, La Marsa": {
   "de": "fr",
-  "ar": "Aïna",
-  "en": "Aïna"
+  "ar": "B.P 705 — 2078 Gammarth, La Marsa",
+  "en": "B.P 705 – 2078 Gammarth, La Marsa"
  },
  "BERMUDA RESTAURANT": {
   "de": "fr",
@@ -333,16 +323,6 @@
   "de": "fr",
   "ar": "Benkay Sushi L'Aouina",
   "en": "Benkay Sushi L'Aouina"
- },
- "Between Two Worlds": {
-  "de": "fr",
-  "ar": "بين عالمين",
-  "en": "Between Two Worlds"
- },
- "Biben Vol.3 : Christmas Edition": {
-  "de": "fr",
-  "ar": "Biben Vol.3 : Christmas Edition",
-  "en": "Biben Vol.3 : Christmas Edition"
  },
  "Billions Club": {
   "de": "fr",
@@ -534,16 +514,6 @@
   "ar": "التجمعات والجمعيات ورجال الدين والفنانين",
   "en": "Collectives, associations, DJs and artists"
  },
- "Complexe Le Cap": {
-  "de": "fr",
-  "ar": "Cape Town Complex",
-  "en": "Cape Town Complex"
- },
- "Complexe Le Cap, Gammarth, Gammarth": {
-  "de": "fr",
-  "ar": "Cape Town Complex, Gammarth, Gammarth",
-  "en": "Cape Town Complex, Gammarth, Gammarth"
- },
  "Complexe sportif Miami": {
   "de": "fr",
   "ar": "Miami Sports Complex",
@@ -724,11 +694,6 @@
   "ar": "حانة المساء",
   "en": "Evening bar"
  },
- "Exceptionnellement ce vendredi ! HIGH GAIN LIVE": {
-  "de": "en",
-  "fr": "Exceptionnellement ce vendredi ! EN VUE D'HAUTE GAGNE",
-  "ar": "إستثنائية سي فندردي! HIGH GAIN LIVE"
- },
  "Family Bar": {
   "de": "fr",
   "ar": "نقابة الأسرة",
@@ -769,6 +734,11 @@
   "ar": "المهرجانات الكهربائية، الهواء المفتوح، حفلات يومية",
   "en": "Festivals electro, open air, day parties"
  },
+ "Firas Zayoud Live Performance": {
+  "de": "en",
+  "fr": "Firas Zayoud Performance en direct",
+  "ar": "Firas Zayoud Live Performance"
+ },
  "First TV": {
   "de": "fr",
   "ar": "التلفزيون الأول",
@@ -778,16 +748,6 @@
   "de": "fr",
   "ar": "العودة إلى الوراء",
   "en": "Flash Back"
- },
- "Forest": {
-  "de": "fr",
-  "ar": "الغابات",
-  "en": "Forest"
- },
- "Forest : programme du 22 au 27 décembre": {
-  "de": "fr",
-  "ar": "الغابات: البرنامج 22-27 كانون الأول/ديسمبر",
-  "en": "Forest: programme 22-27 December"
  },
  "French, Italian, Tunisian": {
   "de": "fr",
@@ -879,11 +839,6 @@
   "ar": "Habi Downtown, Instagram",
   "en": "Habibi Downtown, Instagram"
  },
- "Habibi Downtown : programme du 22 au 27 décembre": {
-  "de": "fr",
-  "ar": "حابي وسط المدينة: 22-27 كانون الأول/ديسمبر",
-  "en": "Habibi Downtown: December 22-27"
- },
  "Hamdi RydEr (Instagram)": {
   "de": "fr",
   "ar": "حمدي ريدير (Instagram)",
@@ -974,10 +929,10 @@
   "ar": "Jolene",
   "en": "Jolene"
  },
- "Jolene : programme du 22 au 27 décembre": {
+ "Jolene Idol Karaoke": {
   "de": "fr",
-  "ar": "جولين: البرنامج في الفترة من 22 إلى 27 كانون الأول/ديسمبر",
-  "en": "Jolene: programme from 22 to 27 December"
+  "ar": "Jolene Idol Karaoke",
+  "en": "Jolene Idol Karaoke"
  },
  "Journaux": {
   "de": "fr",
@@ -1099,6 +1054,11 @@
   "ar": "The Farfalle Suite",
   "en": "The Farfalle Suite"
  },
+ "La Verrière (Le sous-sol)- Café Resto": {
+  "de": "fr",
+  "ar": "La Verrière (The basement) - Café Resto",
+  "en": "La Verrière (The basement) - Café Resto"
+ },
  "La Villa Beach": {
   "de": "fr",
   "ar": "Villa Beach",
@@ -1123,6 +1083,11 @@
   "de": "fr",
   "ar": "Las Perlas",
   "en": "Las Perlas"
+ },
+ "Layali MOODS": {
+  "de": "fr",
+  "ar": "ليالي مودس",
+  "en": "Layali MOODS"
  },
  "Layali el Qamar": {
   "de": "fr",
@@ -1149,6 +1114,11 @@
   "ar": "لحم البقر على السطح",
   "en": "The Beef on the Roof"
  },
+ "Le Boeuf sur le Toit, La Soukra": {
+  "de": "fr",
+  "ar": "لحم البقر على السطح، الـ(سكرا)",
+  "en": "The Beef on the Roof, The Sokra"
+ },
  "Le Boeuf sur le Toit, La Soukra, La Soukra": {
   "de": "fr",
   "ar": "لحم البقر على السطح، الـ(سوكرا)، الـ(سكرا)",
@@ -1158,16 +1128,6 @@
   "de": "fr",
   "ar": "\"البريستول\"",
   "en": "The Bristol"
- },
- "Le Bœuf sur le Toit": {
-  "de": "fr",
-  "ar": "لحم البقر على السطح",
-  "en": "The Beef on the Roof"
- },
- "Le Bœuf sur le Toit, La Soukra": {
-  "de": "fr",
-  "ar": "لحم البقر على السطح، الـ(سكرا)",
-  "en": "The Beef on the Roof, The Sokra"
  },
  "Le Cap": {
   "de": "fr",
@@ -1274,6 +1234,11 @@
   "ar": "\"الزنك\"",
   "en": "The zink"
  },
+ "Leila Bent Amara": {
+  "de": "fr",
+  "ar": "ليلى بنت أمارا",
+  "en": "Leila Bent Amara"
+ },
  "Les Berges du Lac 1": {
   "de": "fr",
   "ar": "The Berges du Lac 1",
@@ -1284,20 +1249,15 @@
   "ar": "The Berges du Lac 2",
   "en": "The Berges du Lac 2"
  },
+ "Les Cotes De Carthage": {
+  "de": "fr",
+  "ar": "Carthage Cotes",
+  "en": "Carthage Cotes"
+ },
  "Les Dunes": {
   "de": "fr",
   "ar": "دن",
   "en": "Dunes"
- },
- "Les Dunes : programme du 22 au 27 décembre": {
-  "de": "fr",
-  "ar": "The Dunes: programme from 22 to 27 December",
-  "en": "The Dunes: programme from 22 to 27 December"
- },
- "Les Dunes, le lounge": {
-  "de": "fr",
-  "ar": "(دونس)، (لونج)",
-  "en": "Dunes, the lounge"
  },
  "Lieu": {
   "de": "fr",
@@ -1324,11 +1284,6 @@
   "ar": "البيت الأزرق",
   "en": "Blue House"
  },
- "Maison de la culture de Nabeul": {
-  "de": "fr",
-  "ar": "Nabeul Culture House",
-  "en": "Nabeul Culture House"
- },
  "Malibu café restaurant": {
   "de": "fr",
   "ar": "مطعم قهوة ماليبو",
@@ -1338,11 +1293,6 @@
   "de": "fr",
   "ar": "Manzo",
   "en": "Manzo"
- },
- "Manzo : programme du 22 au 27 décembre": {
-  "de": "fr",
-  "ar": "مانزو: البرنامج في الفترة من 22 إلى 27 كانون الأول/ديسمبر",
-  "en": "Manzo: programme from 22 to 27 December"
  },
  "Maya Club": {
   "de": "fr",
@@ -1364,10 +1314,10 @@
   "ar": "الدير",
   "en": "Monastir"
  },
- "Moods Club": {
+ "Moods Club Gammarth": {
   "de": "fr",
-  "ar": "نادي المواد الغذائية",
-  "en": "Moods Club"
+  "ar": "نادي المودز غام مارث",
+  "en": "Moods Club Gammarth"
  },
  "Musée": {
   "de": "fr",
@@ -1464,6 +1414,11 @@
   "ar": "الطائر الأزرق",
   "en": "Blue bird"
  },
+ "Open Mic with Leila Bent Amara": {
+  "de": "en",
+  "fr": "Ouvrir Mic avec Leila Bent Amara",
+  "ar": "ميك مفتوح مع ليلى بنت أمارا"
+ },
  "Osiris Club Djerba": {
   "de": "fr",
   "ar": "نادي أوزيريس ديربا",
@@ -1483,6 +1438,11 @@
   "de": "fr",
   "ar": "Pasta Cosi",
   "en": "Pasta Cosi"
+ },
+ "Phebus Gammarth Resort and Spa": {
+  "de": "en",
+  "fr": "Phebus Gammarth Resort et Spa",
+  "ar": "Phebus Gammarth Resort and Spa"
  },
  "Pinky Bistro": {
   "de": "fr",
@@ -1553,6 +1513,11 @@
   "de": "fr",
   "ar": "Ramy Ayach",
   "en": "Ramy Ayach"
+ },
+ "Regency Tunis Hôtel": {
+  "de": "fr",
+  "ar": "Regency Tunis Hotel",
+  "en": "Regency Tunis Hotel"
  },
  "Resident Advisor (Tunisie)": {
   "de": "fr",
@@ -1684,10 +1649,10 @@
   "ar": "Réveillon 2027 - Hotel Golf Residence Kantaoui",
   "en": "Réveillon 2027 - Hotel Golf Residence Kantaoui"
  },
- "Réveillon 2027 au Moods": {
+ "Réveillon 2027 au Sous-Sol": {
   "de": "fr",
-  "ar": "عشية السنة الجديدة 2027 في المودز",
-  "en": "New Year's Eve 2027 at the Moods"
+  "ar": "عشية السنة الجديدة 2027 في سوس - سول",
+  "en": "New Year's Eve 2027 at the Sous-Sol"
  },
  "Réveillon 2027 | el mouradi hammamet": {
   "de": "fr",
@@ -1784,15 +1749,30 @@
   "ar": "Social Groove Company",
   "en": "Social Groove Company"
  },
+ "Soirée Réveillon - Regency tunis": {
+  "de": "fr",
+  "ar": "السنة الجديدة - التون الاحتياط",
+  "en": "Evening New Year - Regency tunis"
+ },
  "Soirée Réveillon 2027 Saphir Palace": {
   "de": "fr",
   "ar": "عشية السنة الجديدة 2027 قصر سابهير",
   "en": "New Year's Eve 2027 Sapphire Palace"
  },
+ "Soirée orientale Moez Ayadi": {
+  "de": "fr",
+  "ar": "موز أيادي الشرقية",
+  "en": "Moez Ayadi Eastern Evening"
+ },
  "Soirée reveillon 2027 | ora club": {
   "de": "fr",
   "ar": "Evening reveillon 2027",
   "en": "Evening reveillon 2027"
+ },
+ "Soirée reveillon | Hotel Phébus gammarth": {
+  "de": "fr",
+  "ar": "المساء إعادة التصفير",
+  "en": "Evening reveillon"
  },
  "Soirées DJ : électro, house, techno, afro, hip-hop…": {
   "de": "fr",
@@ -1869,6 +1849,11 @@
   "ar": "TBA - Secret Rental",
   "en": "TBA - Secret Rental"
  },
+ "THE ROOF Gammarth": {
+  "de": "en",
+  "fr": "LE ROI Gammarth",
+  "ar": "رومان غام مارث"
+ },
  "Tangerine Rooftop": {
   "de": "fr",
   "ar": "Tangerine Rooftop",
@@ -1914,11 +1899,6 @@
   "fr": "Le bar du jardin des palmiers",
   "ar": "حانة \"بالم غاردين\""
  },
- "The Roof Gammarth": {
-  "de": "en",
-  "fr": "Le toit Gammarth",
-  "ar": "(رووف جامارث)"
- },
  "The Secret Garden": {
   "de": "en",
   "fr": "Le jardin secret",
@@ -1929,10 +1909,15 @@
   "fr": "Le Club de la famille Sunset",
   "ar": "نادي عائلة (سنت)"
  },
- "The little ant's dreams 27/12 ( 10H30-12H30 )": {
+ "The View Bistrot Marin": {
   "de": "en",
-  "fr": "Les rêves de la petite fourmi 27/12 ( 10H30-12H30 )",
-  "ar": "أحلام النملة الصغيرة 27/12 (10H30-12H30)"
+  "fr": "La vue Bistrot Marin",
+  "ar": "The View Bistrot Marin"
+ },
+ "This week": {
+  "de": "fr",
+  "ar": "هذا الأسبوع",
+  "en": "This week"
  },
  "Théâtre": {
   "de": "fr",
@@ -1984,11 +1969,6 @@
   "ar": "تونس غامبي",
   "en": "Tunis Gambit"
  },
- "Tunis, Tunis": {
-  "de": "fr",
-  "ar": "تونس، تونس",
-  "en": "Tunis, Tunis"
- },
  "Tunisian, seafood, pasta, fish, noodles, octopus": {
   "de": "fr",
   "ar": "تونسي، المأكولات البحرية، المعكرونة، الأسماك، النبلاء، الأخطبوط",
@@ -2019,6 +1999,11 @@
   "fr": "Unidos Club par El Pacha",
   "ar": "نادي (إل باشا)"
  },
+ "V532+42X, Ariana, Ariana": {
+  "de": "fr",
+  "ar": "V532+42X, Ariana, Ariana",
+  "en": "V532+42X, Ariana, Ariana"
+ },
  "Vape - Store": {
   "de": "fr",
   "ar": "Vape - Store",
@@ -2044,6 +2029,11 @@
   "ar": "Vincci Sapphire Palace Spa",
   "en": "Vincci Sapphire Palace & Spa"
  },
+ "W7R2+5GW, Les Cotes De Carthage, Tunis, 2070, Gammarth 2070": {
+  "de": "fr",
+  "ar": "W7R2+5GW, Les Cotes De Carthage, Tunis, 2070, Gammarth 2070",
+  "en": "W7R2+5GW, Les Cotes De Carthage, Tunis, 2070, Gammarth 2070"
+ },
  "Yasmine Hammamet 8050": {
   "de": "fr",
   "ar": "Yasmine Hammamet 8050",
@@ -2068,16 +2058,6 @@
   "de": "fr",
   "ar": "منطقة السياحة حمممت جنوبا",
   "en": "Tourist area Hammamet South"
- },
- "Zonne touristique": {
-  "de": "fr",
-  "ar": "Tourist Zonne",
-  "en": "Tourist Zonne"
- },
- "Zonne touristique, Gammarth, Gammarth": {
-  "de": "fr",
-  "ar": "Tourist Zonne, Gammarth, Gammarth",
-  "en": "Tourist Zonne, Gammarth, Gammarth"
  },
  "burgers, chicken, fish, Italian, italian pizza, kebab, Mediterranean": {
   "de": "fr",
@@ -2153,11 +2133,6 @@
   "de": "fr",
   "ar": "اليابانيين، السوشي",
   "en": "japanese, sushi"
- },
- "le lounge": {
-  "de": "fr",
-  "ar": "\"اللونج\"",
-  "en": "the lounge"
  },
  "les indécis": {
   "de": "fr",
@@ -2258,6 +2233,11 @@
   "de": "ar",
   "fr": "La rue Habib, Burgabat.",
   "en": "Habib Street, Burgabat."
+ },
+ "شارع الحمراء": {
+  "de": "ar",
+  "fr": "La rue Rouge.",
+  "en": "Red Street."
  },
  "شارع الطيب المهيري": {
   "de": "ar",

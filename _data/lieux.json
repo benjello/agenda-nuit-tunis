@@ -3,7 +3,6 @@
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
   "TBA - Secret Location": "tba-secret-location",
   "Tool's - Club 71": "tool-s-club-71",
-  "Maison de la culture de Nabeul": "maison-de-la-culture-de-nabeul",
   "Malibu café restaurant": "malibu-cafe-restaurant",
   "La Perle du Lac": "la-perle-du-lac",
   "Le PALACE – Complexe Miami": "le-palace-complexe-miami",
@@ -15,21 +14,21 @@
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
   "complexe le relais": "complexe-le-relais",
   "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
-  "The Roof Gammarth": "the-roof-gammarth",
-  "Selena La Soukra": "selena-la-soukra",
-  "Aïna": "aina",
-  "Forest": "forest",
-  "Habibi Downtown": "habibi-downtown",
-  "Jolene": "jolene",
-  "Les Dunes, le lounge": "les-dunes-le-lounge",
-  "Manzo": "manzo",
+  "Phebus Gammarth Resort and Spa": "phebus-gammarth-resort-and-spa",
+  "Regency Tunis Hôtel": "regency-tunis-hotel",
   "Tunis Gambit": "tunis-gambit",
+  "Moods Club Gammarth": "moods-club-gammarth",
+  "The View Bistrot Marin": "the-view-bistrot-marin",
   "Le Twenty Eight Lafayette": "le-twenty-eight-lafayette",
+  "Selena La Soukra": "selena-la-soukra",
+  "Les Dunes": "les-dunes",
+  "Bee Hive Club": "bee-hive-club",
   "Brasserie Cycliste": "brasserie-cycliste",
-  "Aina Gammarth": "aina-gammarth",
-  "Moods Club": "moods-club",
+  "Jolene": "jolene",
+  "Manzo": "manzo",
+  "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
   "ORA Club – Complexe Le Relais": "ora-club-complexe-le-relais",
-  "Bee Hive Club": "bee-hive-club"
+  "THE ROOF Gammarth": "the-roof-gammarth"
  },
  "carte": [
   {
@@ -39,15 +38,6 @@
    "ville": "tunis",
    "lat": 36.81597,
    "lon": 10.30597,
-   "n": 3
-  },
-  {
-   "slug": "maison-de-la-culture-de-nabeul",
-   "nom": "Maison de la culture de Nabeul",
-   "type": "centre",
-   "ville": "nabeul",
-   "lat": 37.04804,
-   "lon": 11.01306,
    "n": 2
   },
   {
@@ -105,18 +95,9 @@
    "n": 1
   },
   {
-   "slug": "habibi-downtown",
-   "nom": "Habibi Downtown",
-   "type": "club",
-   "ville": "tunis",
-   "lat": 36.80006,
-   "lon": 10.18115,
-   "n": 1
-  },
-  {
-   "slug": "les-dunes-le-lounge",
-   "nom": "Les Dunes, le lounge",
-   "type": "club",
+   "slug": "les-dunes",
+   "nom": "Les Dunes",
+   "type": "autre",
    "ville": "tunis",
    "lat": 35.92405,
    "lon": 10.5695,
