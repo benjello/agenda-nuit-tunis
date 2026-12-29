@@ -364,11 +364,6 @@
   "ar": "الملاهي الليلية العامة، مساءات المواضيع، الفنادق والمنتجعات",
   "en": "General nightclubs, theme evenings, hotels and resorts"
  },
- "Brasserie Cycliste": {
-  "de": "fr",
-  "ar": "بريوري سيكست",
-  "en": "Brewery Cyclist"
- },
  "Breeze on Pool": {
   "de": "fr",
   "ar": "بريز على الصوف",
@@ -514,6 +509,16 @@
   "ar": "التجمعات والجمعيات ورجال الدين والفنانين",
   "en": "Collectives, associations, DJs and artists"
  },
+ "Complexe Le Relais - La Marsa": {
+  "de": "fr",
+  "ar": "Le Relais Complex - La Marsa",
+  "en": "Le Relais Complex - La Marsa"
+ },
+ "Complexe Le Relais - La Marsa, La Marsa": {
+  "de": "fr",
+  "ar": "Complex Le Relais - La Marsa, La Marsa",
+  "en": "Complex Le Relais - La Marsa, La Marsa"
+ },
  "Complexe sportif Miami": {
   "de": "fr",
   "ar": "Miami Sports Complex",
@@ -603,16 +608,6 @@
   "de": "fr",
   "ar": "الرمز",
   "en": "Discotheque"
- },
- "Downtown Tunis": {
-  "de": "fr",
-  "ar": "وسط مدينة تونس",
-  "en": "Downtown Tunis"
- },
- "Downtown Tunis, Tunis": {
-  "de": "fr",
-  "ar": "مدينة تونس، تونس",
-  "en": "Downtown Tunis, Tunis"
  },
  "DÎNER GALA – RÉVEILLON 2027 à Sfax": {
   "de": "fr",
@@ -869,16 +864,6 @@
   "ar": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar.",
   "en": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar."
  },
- "Hôtel Acqua Viva": {
-  "de": "fr",
-  "ar": "Hotel Acqua Viva",
-  "en": "Hotel Acqua Viva"
- },
- "Hôtel Acqua Viva, Gammarth, Gammarth": {
-  "de": "fr",
-  "ar": "Acqua Viva Hotel, Gammarth, Gammarth",
-  "en": "Acqua Viva Hotel, Gammarth, Gammarth"
- },
  "Hôtel Toskana World - TANFOUS": {
   "de": "fr",
   "ar": "Toskana World Hotel - TANFOUS",
@@ -914,25 +899,10 @@
   "ar": "ياباني، سوشي",
   "en": "Japanese, sushi"
  },
- "Jazz & Chess": {
-  "de": "fr",
-  "ar": "Jazz &apos; Ches",
-  "en": "Jazz & Chess"
- },
  "Jobi Beach Hammamet": {
   "de": "fr",
   "ar": "Jobi Beach Hammamet",
   "en": "Jobi Beach Hammamet"
- },
- "Jolene": {
-  "de": "fr",
-  "ar": "Jolene",
-  "en": "Jolene"
- },
- "Jolene Idol Karaoke": {
-  "de": "fr",
-  "ar": "Jolene Idol Karaoke",
-  "en": "Jolene Idol Karaoke"
  },
  "Journaux": {
   "de": "fr",
@@ -953,6 +923,11 @@
   "de": "fr",
   "ar": "Kairouan",
   "en": "Kairouan"
+ },
+ "Karaoke by Karima": {
+  "de": "en",
+  "fr": "Karaoké de Karima",
+  "ar": "كاريما"
  },
  "Karaoké": {
   "de": "fr",
@@ -1003,11 +978,6 @@
   "de": "fr",
   "ar": "La Marsa 2070",
   "en": "La Marsa 2070"
- },
- "La Marsa, Tunis, La Marsa": {
-  "de": "fr",
-  "ar": "La Marsa, Tunis, La Marsa",
-  "en": "La Marsa, Tunis, La Marsa"
  },
  "La Perla Beach": {
   "de": "fr",
@@ -1084,11 +1054,6 @@
   "ar": "Las Perlas",
   "en": "Las Perlas"
  },
- "Layali MOODS": {
-  "de": "fr",
-  "ar": "ليالي مودس",
-  "en": "Layali MOODS"
- },
  "Layali el Qamar": {
   "de": "fr",
   "ar": "ليالي القمار",
@@ -1114,11 +1079,6 @@
   "ar": "لحم البقر على السطح",
   "en": "The Beef on the Roof"
  },
- "Le Boeuf sur le Toit, La Soukra": {
-  "de": "fr",
-  "ar": "لحم البقر على السطح، الـ(سكرا)",
-  "en": "The Beef on the Roof, The Sokra"
- },
  "Le Boeuf sur le Toit, La Soukra, La Soukra": {
   "de": "fr",
   "ar": "لحم البقر على السطح، الـ(سوكرا)، الـ(سكرا)",
@@ -1129,15 +1089,15 @@
   "ar": "\"البريستول\"",
   "en": "The Bristol"
  },
- "Le Cap": {
+ "Le Cap Gammarth": {
   "de": "fr",
-  "ar": "كيب تاون",
-  "en": "Cape Town"
+  "ar": "Cape Gammarth",
+  "en": "Cape Gammarth"
  },
- "Le Cap, Gammarth 2070, Gammarth": {
+ "Le Cap Gammarth, Tunis, Gammarth": {
   "de": "fr",
-  "ar": "كيب تاون، جامارث 2070، جامارث",
-  "en": "Cape Town, Gammarth 2070, Gammarth"
+  "ar": "Cap Gammarth, Tunis, Gammarth",
+  "en": "Cap Gammarth, Tunis, Gammarth"
  },
  "Le Duplex": {
   "de": "fr",
@@ -1214,11 +1174,6 @@
   "ar": "The Tunis Municipal Theatre is the main scene in Tunis (Tunisia) and the mostknown scene in modern Tunisia.",
   "en": "The Tunis Municipal Theatre is the main theatre in Tunis (Tunisia) and the most famous theatre in modern Tunisia."
  },
- "Le Twenty Eight Lafayette": {
-  "de": "fr",
-  "ar": "The Twenty Eight Lafayette",
-  "en": "The Twenty Eight Lafayette"
- },
  "Le Vieux Port": {
   "de": "fr",
   "ar": "الميناء القديم",
@@ -1233,11 +1188,6 @@
   "de": "fr",
   "ar": "\"الزنك\"",
   "en": "The zink"
- },
- "Leila Bent Amara": {
-  "de": "fr",
-  "ar": "ليلى بنت أمارا",
-  "en": "Leila Bent Amara"
  },
  "Les Berges du Lac 1": {
   "de": "fr",
@@ -1273,6 +1223,11 @@
   "de": "fr",
   "ar": "الأماكن",
   "en": "Places"
+ },
+ "MOLO": {
+  "de": "fr",
+  "ar": "MOLO",
+  "en": "MOLO"
  },
  "Mahdia": {
   "de": "fr",
@@ -1369,6 +1324,11 @@
   "ar": "الباب القادم",
   "en": "Next Door"
  },
+ "Nomad Lounge": {
+  "de": "fr",
+  "ar": "Nomad Lounge",
+  "en": "Nomad Lounge"
+ },
  "Noura Benmahmoud": {
   "de": "fr",
   "ar": "Noura Benmahmoud",
@@ -1399,11 +1359,6 @@
   "ar": "ليالي في المدينة",
   "en": "Nights in the Medina"
  },
- "ORA Club – Complexe Le Relais": {
-  "de": "fr",
-  "ar": "أورا - نادي لي ريليس",
-  "en": "ORA Club – Le Relais Complex"
- },
  "OUTCST X RAVOLT - NYE": {
   "de": "fr",
   "ar": "OUTCST X RAVOLT - NYE",
@@ -1414,10 +1369,15 @@
   "ar": "الطائر الأزرق",
   "en": "Blue bird"
  },
- "Open Mic with Leila Bent Amara": {
-  "de": "en",
-  "fr": "Ouvrir Mic avec Leila Bent Amara",
-  "ar": "ميك مفتوح مع ليلى بنت أمارا"
+ "Ora Club - Le Relais": {
+  "de": "fr",
+  "ar": "نادي أورا - لي ريلاي",
+  "en": "Ora Club - Le Relais"
+ },
+ "Oriental & Occidental Show": {
+  "de": "fr",
+  "ar": "Oriental &quot; Occidental Show",
+  "en": "Oriental & Occidental Show"
  },
  "Osiris Club Djerba": {
   "de": "fr",
@@ -1559,6 +1519,11 @@
   "ar": "مطعم تون تون",
   "en": "Ton Ton Restaurant"
  },
+ "Rock N Rolla by Hotel Lido": {
+  "de": "en",
+  "fr": "Rock N Rolla par Hôtel Lido",
+  "ar": "روك نرولا، فندق ليدو"
+ },
  "Rock'n'Rolla": {
   "de": "fr",
   "ar": "روك رون رولا",
@@ -1669,11 +1634,6 @@
   "ar": "ليلة رأس السنة 2027 في فندق (توسكانا) العالمي",
   "en": "New Year's Eve 2027 at the Toskana World Hotel"
  },
- "Réveillon 2027 – Dîner Gala": {
-  "de": "fr",
-  "ar": "عشية السنة الجديدة 2027 - عشاء غالا",
-  "en": "New Year's Eve 2027 – Gala Dinner"
- },
  "Réveillon chic - Golden Carthage": {
   "de": "fr",
   "ar": "\"عشية السنة الجديدة\"",
@@ -1693,11 +1653,6 @@
   "de": "fr",
   "ar": "الغرفة السرية",
   "en": "Secret Room"
- },
- "Selena La Soukra": {
-  "de": "fr",
-  "ar": "Selena La Soukra",
-  "en": "Selena La Soukra"
  },
  "Selimo's Bar": {
   "de": "fr",
@@ -1744,11 +1699,6 @@
   "ar": "Smashburgers\nMutuelleville - La Marsa - Utopia\nOPEN 7/7, 11.30 a.m.-00 a.m.\nGLOVO - KOOL - YASSIR\nأفضل برجر 2024",
   "en": "Smashburgers\nMutuelleville - La Marsa - Utopia\nOPEN 7/7 , 11.30 a.m.-00 a.m.\nGLOVO - KOOL - YASSIR\nBest Burger 2024"
  },
- "Social Groove Company": {
-  "de": "fr",
-  "ar": "Social Groove Company",
-  "en": "Social Groove Company"
- },
  "Soirée Réveillon - Regency tunis": {
   "de": "fr",
   "ar": "السنة الجديدة - التون الاحتياط",
@@ -1758,11 +1708,6 @@
   "de": "fr",
   "ar": "عشية السنة الجديدة 2027 قصر سابهير",
   "en": "New Year's Eve 2027 Sapphire Palace"
- },
- "Soirée orientale Moez Ayadi": {
-  "de": "fr",
-  "ar": "موز أيادي الشرقية",
-  "en": "Moez Ayadi Eastern Evening"
  },
  "Soirée reveillon 2027 | ora club": {
   "de": "fr",
@@ -1919,6 +1864,11 @@
   "ar": "هذا الأسبوع",
   "en": "This week"
  },
+ "This week at MOLO": {
+  "de": "en",
+  "fr": "Cette semaine à MOLO",
+  "ar": "هذا الأسبوع في (مولو)"
+ },
  "Théâtre": {
   "de": "fr",
   "ar": "المسرح",
@@ -1963,11 +1913,6 @@
   "de": "fr",
   "ar": "تونس",
   "en": "Tunis"
- },
- "Tunis Gambit": {
-  "de": "fr",
-  "ar": "تونس غامبي",
-  "en": "Tunis Gambit"
  },
  "Tunisian, seafood, pasta, fish, noodles, octopus": {
   "de": "fr",
@@ -2033,6 +1978,11 @@
   "de": "fr",
   "ar": "W7R2+5GW, Les Cotes De Carthage, Tunis, 2070, Gammarth 2070",
   "en": "W7R2+5GW, Les Cotes De Carthage, Tunis, 2070, Gammarth 2070"
+ },
+ "Weekly Lineup": {
+  "de": "fr",
+  "ar": "خط أسبوعي",
+  "en": "Weekly Lineup"
  },
  "Yasmine Hammamet 8050": {
   "de": "fr",
@@ -2233,11 +2183,6 @@
   "de": "ar",
   "fr": "La rue Habib, Burgabat.",
   "en": "Habib Street, Burgabat."
- },
- "شارع الحمراء": {
-  "de": "ar",
-  "fr": "La rue Rouge.",
-  "en": "Red Street."
  },
  "شارع الطيب المهيري": {
   "de": "ar",

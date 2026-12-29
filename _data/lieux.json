@@ -16,18 +16,16 @@
   "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
   "Phebus Gammarth Resort and Spa": "phebus-gammarth-resort-and-spa",
   "Regency Tunis Hôtel": "regency-tunis-hotel",
-  "Tunis Gambit": "tunis-gambit",
   "Moods Club Gammarth": "moods-club-gammarth",
-  "The View Bistrot Marin": "the-view-bistrot-marin",
-  "Le Twenty Eight Lafayette": "le-twenty-eight-lafayette",
-  "Selena La Soukra": "selena-la-soukra",
-  "Les Dunes": "les-dunes",
   "Bee Hive Club": "bee-hive-club",
-  "Brasserie Cycliste": "brasserie-cycliste",
-  "Jolene": "jolene",
+  "The View Bistrot Marin": "the-view-bistrot-marin",
+  "Rock N Rolla by Hotel Lido": "rock-n-rolla-by-hotel-lido",
+  "Ora Club - Le Relais": "ora-club-le-relais",
+  "MOLO": "molo",
+  "Les Dunes": "les-dunes",
+  "Nomad Lounge": "nomad-lounge",
   "Manzo": "manzo",
   "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
-  "ORA Club – Complexe Le Relais": "ora-club-complexe-le-relais",
   "THE ROOF Gammarth": "the-roof-gammarth"
  },
  "carte": [
@@ -92,6 +90,15 @@
    "ville": "tunis",
    "lat": 36.9057,
    "lon": 10.3116,
+   "n": 1
+  },
+  {
+   "slug": "molo",
+   "nom": "MOLO",
+   "type": "autre",
+   "ville": "tunis",
+   "lat": 36.92041,
+   "lon": 10.28933,
    "n": 1
   },
   {
