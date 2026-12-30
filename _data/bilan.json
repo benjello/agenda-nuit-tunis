@@ -332,9 +332,9 @@
  },
  {
   "semaine": "2026-S53",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "a_venir": 30,
-  "sept_jours": 27,
+  "sept_jours": 28,
   "sources_actives": 9,
   "sources_avec_evenements": 4,
   "sources_muettes": [
@@ -345,25 +345,24 @@
    "ig-rock-n-rolla"
   ],
   "par_ville": {
-   "tunis": 20,
+   "tunis": 22,
    "nabeul": 4,
    "monastir": 1,
-   "sfax": 1,
-   "sousse": 1
+   "sfax": 1
   },
   "par_categorie": {
-   "club": 18,
+   "club": 19,
    "concert": 8,
    "karaoke": 1
   },
   "par_genre": {
-   "agenda": 27
+   "agenda": 28
   },
   "par_source": {
-   "teskerti": 13,
-   "tunis-events": 11,
-   "resident-advisor": 2,
-   "recurrentes": 1
+   "tunis-events": 14,
+   "teskerti": 12,
+   "recurrentes": 1,
+   "resident-advisor": 1
   }
  }
 ]

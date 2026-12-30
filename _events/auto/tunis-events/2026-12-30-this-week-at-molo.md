@@ -1,6 +1,6 @@
 ---
 title: "This week at MOLO"
-date: 2026-12-29 18:00
+date: 2026-12-30 18:00
 end_time: "23:59"
 venue: "MOLO"
 address: "Le Cap Gammarth, Tunis, Gammarth"
@@ -10,7 +10,7 @@ link: "https://tunis.events/events/8vQV43/this-week-at-molo-molo"
 source: "tunis-events"
 source_name: "tunis.events (agenda)"
 image: "assets/images/c4d4e92df458.jpg"
-ajoute: "2026-12-29"
+ajoute: "2026-12-30"
 auto: true
 ---
 

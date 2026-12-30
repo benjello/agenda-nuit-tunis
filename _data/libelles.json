@@ -34,11 +34,6 @@
   "fr": "17 approches de gendre, Aryan",
   "en": "17 son-in-law approaches, Aryan"
  },
- "2036 La Soukra": {
-  "de": "fr",
-  "ar": "2036 The Sukra",
-  "en": "2036 The Sukra"
- },
  "24 نهج الديمقراطية, تونس": {
   "de": "ar",
   "fr": "24 Approches de démocratisation, Tunisie",
@@ -119,6 +114,11 @@
   "ar": "جداول الأعمال والتذاكر",
   "en": "Agendas and ticketing"
  },
+ "Ala Trabelsi": {
+  "de": "fr",
+  "ar": "Ala Trabelsi",
+  "en": "Ala Trabelsi"
+ },
  "Alianza Live Band": {
   "de": "en",
   "fr": "Groupe Alianza Live",
@@ -183,16 +183,6 @@
   "de": "fr",
   "ar": "Teboulbi Avenue",
   "en": "Teboulbi Avenue"
- },
- "Avenue de l'UMA": {
-  "de": "fr",
-  "ar": "UMA Avenue",
-  "en": "UMA Avenue"
- },
- "Avenue de l'UMA, 2036 La Soukra": {
-  "de": "fr",
-  "ar": "Avenue de l'UMA, 2036 La Soukra",
-  "en": "Avenue de l'UMA, 2036 La Soukra"
  },
  "Avenue de la Promenade les côtes de CARTHAGE": {
   "de": "fr",
@@ -364,6 +354,11 @@
   "ar": "الملاهي الليلية العامة، مساءات المواضيع، الفنادق والمنتجعات",
   "en": "General nightclubs, theme evenings, hotels and resorts"
  },
+ "Brasserie Cycliste": {
+  "de": "fr",
+  "ar": "Brewery Cycliste",
+  "en": "Brewery Cycliste"
+ },
  "Breeze on Pool": {
   "de": "fr",
   "ar": "بريز على الصوف",
@@ -509,16 +504,6 @@
   "ar": "التجمعات والجمعيات ورجال الدين والفنانين",
   "en": "Collectives, associations, DJs and artists"
  },
- "Complexe Le Relais - La Marsa": {
-  "de": "fr",
-  "ar": "Le Relais Complex - La Marsa",
-  "en": "Le Relais Complex - La Marsa"
- },
- "Complexe Le Relais - La Marsa, La Marsa": {
-  "de": "fr",
-  "ar": "Complex Le Relais - La Marsa, La Marsa",
-  "en": "Complex Le Relais - La Marsa, La Marsa"
- },
  "Complexe sportif Miami": {
   "de": "fr",
   "ar": "Miami Sports Complex",
@@ -608,6 +593,16 @@
   "de": "fr",
   "ar": "الرمز",
   "en": "Discotheque"
+ },
+ "Downtown Tunis": {
+  "de": "fr",
+  "ar": "وسط المدينة، تونس",
+  "en": "Downtown Tunis"
+ },
+ "Downtown Tunis, Tunis": {
+  "de": "fr",
+  "ar": "مدينة تونس، تونس",
+  "en": "Downtown Tunis, Tunis"
  },
  "DÎNER GALA – RÉVEILLON 2027 à Sfax": {
   "de": "fr",
@@ -729,11 +724,6 @@
   "ar": "المهرجانات الكهربائية، الهواء المفتوح، حفلات يومية",
   "en": "Festivals electro, open air, day parties"
  },
- "Firas Zayoud Live Performance": {
-  "de": "en",
-  "fr": "Firas Zayoud Performance en direct",
-  "ar": "Firas Zayoud Live Performance"
- },
  "First TV": {
   "de": "fr",
   "ar": "التلفزيون الأول",
@@ -798,11 +788,6 @@
   "de": "fr",
   "ar": "Golf Bräu",
   "en": "Golf Bräu"
- },
- "Golf Résidence Hôtel": {
-  "de": "fr",
-  "ar": "Golf Residence Hotel",
-  "en": "Golf Residence Hotel"
  },
  "Grand Italia": {
   "de": "fr",
@@ -869,11 +854,6 @@
   "ar": "Toskana World Hotel - TANFOUS",
   "en": "Toskana World Hotel - TANFOUS"
  },
- "IIHF WORLD JUNIOR CHAMPIONSHIP LIVE STREAMING TV CHANNEL": {
-  "de": "en",
-  "fr": "IIHF JUNIOR JAMPIONSHIP LIVE STREAMING TÉLÉVISION CHANNEL",
-  "ar": "IHF WORLD CHAMPIONSHIP LIVE STREAMING TV CHANNEL"
- },
  "IT'S FRIDAY THE 13TH IDO 7AGUI KROLIK ORLOK SHAKIRA YASMIN SUN NOV 13 10PM - 4AM STEPS SOUSSE TICKETS LINK IN BIO ARTWORK NXOITXA": {
   "de": "en",
   "fr": "C'est le VENDREDI 13ème IDO 7AGUI KROLIK ORLOK SHAKIRA YASMIN SUN NOV 13 10h - 4H ÉTAPES SOUVENT LES TIQUETS LIEN DANS BIO ARTVORK NXOITXA",
@@ -894,6 +874,11 @@
   "ar": "International, French, Mediterranean",
   "en": "International, French, Mediterranean"
  },
+ "JUST CUE – INDOOR EDITION": {
+  "de": "fr",
+  "ar": "فقط كونى - تحدي غير رسمي",
+  "en": "JUST CUE – INDOOR EDITION"
+ },
  "Japanese, sushi": {
   "de": "fr",
   "ar": "ياباني، سوشي",
@@ -903,6 +888,16 @@
   "de": "fr",
   "ar": "Jobi Beach Hammamet",
   "en": "Jobi Beach Hammamet"
+ },
+ "Jolene": {
+  "de": "fr",
+  "ar": "جولين",
+  "en": "Jolene"
+ },
+ "Jolene Idol Karaoke": {
+  "de": "fr",
+  "ar": "Jolene Idol Karaoke",
+  "en": "Jolene Idol Karaoke"
  },
  "Journaux": {
   "de": "fr",
@@ -923,11 +918,6 @@
   "de": "fr",
   "ar": "Kairouan",
   "en": "Kairouan"
- },
- "Karaoke by Karima": {
-  "de": "en",
-  "fr": "Karaoké de Karima",
-  "ar": "كاريما"
  },
  "Karaoké": {
   "de": "fr",
@@ -978,6 +968,11 @@
   "de": "fr",
   "ar": "La Marsa 2070",
   "en": "La Marsa 2070"
+ },
+ "La Marsa, Tunis, La Marsa": {
+  "de": "fr",
+  "ar": "La Marsa, Tunis, La Marsa",
+  "en": "La Marsa, Tunis, La Marsa"
  },
  "La Perla Beach": {
   "de": "fr",
@@ -1089,6 +1084,11 @@
   "ar": "\"البريستول\"",
   "en": "The Bristol"
  },
+ "Le Cap": {
+  "de": "fr",
+  "ar": "كيب تاون",
+  "en": "Cape Town"
+ },
  "Le Cap Gammarth": {
   "de": "fr",
   "ar": "Cape Gammarth",
@@ -1098,6 +1098,11 @@
   "de": "fr",
   "ar": "Cap Gammarth, Tunis, Gammarth",
   "en": "Cap Gammarth, Tunis, Gammarth"
+ },
+ "Le Cap, Gammarth 2070, Gammarth": {
+  "de": "fr",
+  "ar": "كيب تاون، جامارث 2070، جامارث",
+  "en": "Cape Town, Gammarth 2070, Gammarth"
  },
  "Le Duplex": {
   "de": "fr",
@@ -1224,6 +1229,11 @@
   "ar": "الأماكن",
   "en": "Places"
  },
+ "Live Solo Zied Bagga": {
+  "de": "en",
+  "fr": "Live Solo Zied Bagga",
+  "ar": "Live Solo Zied Bagga"
+ },
  "MOLO": {
   "de": "fr",
   "ar": "MOLO",
@@ -1329,6 +1339,11 @@
   "ar": "Nomad Lounge",
   "en": "Nomad Lounge"
  },
+ "Noubet Lemhayer with Ala Trabelsi": {
+  "de": "en",
+  "fr": "Noubet Lemhayer avec Ala Trabelsi",
+  "ar": "Noubet Lemhayer with Ala Trabelsi"
+ },
  "Noura Benmahmoud": {
   "de": "fr",
   "ar": "Noura Benmahmoud",
@@ -1369,15 +1384,10 @@
   "ar": "الطائر الأزرق",
   "en": "Blue bird"
  },
- "Ora Club - Le Relais": {
+ "Ora Club - Complexe Le Relais": {
   "de": "fr",
-  "ar": "نادي أورا - لي ريلاي",
-  "en": "Ora Club - Le Relais"
- },
- "Oriental & Occidental Show": {
-  "de": "fr",
-  "ar": "Oriental &quot; Occidental Show",
-  "en": "Oriental & Occidental Show"
+  "ar": "نادي أورا - معقد لي ريلاييس",
+  "en": "Ora Club - Complex Le Relais"
  },
  "Osiris Club Djerba": {
   "de": "fr",
@@ -1473,6 +1483,11 @@
   "de": "fr",
   "ar": "Ramy Ayach",
   "en": "Ramy Ayach"
+ },
+ "Rana Zarrouk at Jolene": {
+  "de": "en",
+  "fr": "Rana Zarrouk à Jolene",
+  "ar": "رانا زروق في جولين"
  },
  "Regency Tunis Hôtel": {
   "de": "fr",
@@ -1608,11 +1623,6 @@
   "de": "en",
   "fr": "Rywa Bande en direct",
   "ar": "Rywa Live Band"
- },
- "Réveillon 2027 - Hôtel Golf Résidence Kantaoui": {
-  "de": "fr",
-  "ar": "Réveillon 2027 - Hotel Golf Residence Kantaoui",
-  "en": "Réveillon 2027 - Hotel Golf Residence Kantaoui"
  },
  "Réveillon 2027 au Sous-Sol": {
   "de": "fr",
@@ -1794,6 +1804,11 @@
   "ar": "TBA - Secret Rental",
   "en": "TBA - Secret Rental"
  },
+ "THE ROOF GAMMARTH": {
+  "de": "en",
+  "fr": "LE RÔLE DE GAMMARTH",
+  "ar": "ROOF GAMMARTH"
+ },
  "THE ROOF Gammarth": {
   "de": "en",
   "fr": "LE ROI Gammarth",
@@ -1854,11 +1869,6 @@
   "fr": "Le Club de la famille Sunset",
   "ar": "نادي عائلة (سنت)"
  },
- "The View Bistrot Marin": {
-  "de": "en",
-  "fr": "La vue Bistrot Marin",
-  "ar": "The View Bistrot Marin"
- },
  "This week": {
   "de": "fr",
   "ar": "هذا الأسبوع",
@@ -1888,16 +1898,6 @@
   "de": "fr",
   "ar": "ToNight Tunis: the agenda of the night المساهمة في تنمية البنجيلو/البدلة من جدول الأعمال عن طريق إنشاء حساب عن جيت هوب.",
   "en": "ToNight Tunis: the agenda of the night. Contribute to benjello/agenda-nuit-tunis development by creating an account on GitHub."
- },
- "Tool's - Club 71": {
-  "de": "fr",
-  "ar": "-نادي 71",
-  "en": "Tool's - Club 71"
- },
- "Touristic Zone Port El Kantaoui 4086 Port El Kantaoui": {
-  "de": "fr",
-  "ar": "Touristic Zone Port El Kantaoui 4086 Port El Kantaoui",
-  "en": "Touristic Zone Port El Kantaoui 4086 Port El Kantaoui"
  },
  "Tozeriana Restaurant - café": {
   "de": "fr",
@@ -2183,6 +2183,11 @@
   "de": "ar",
   "fr": "La rue Habib, Burgabat.",
   "en": "Habib Street, Burgabat."
+ },
+ "شارع الحمراء": {
+  "de": "ar",
+  "fr": "La rue Rouge.",
+  "en": "Red Street."
  },
  "شارع الطيب المهيري": {
   "de": "ar",

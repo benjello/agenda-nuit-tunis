@@ -20,41 +20,41 @@
    "fr": "Festival en ligne",
    "ar": "خط المهرجان الكامل"
   },
-  "Firas Zayoud Live Performance": {
-   "fr": "Firas Zayoud Performance en direct",
-   "ar": "Firas Zayoud Live Performance"
+  "JUST CUE – INDOOR EDITION": {
+   "ar": "فقط كونى - تحدي غير رسمي",
+   "en": "JUST CUE – INDOOR EDITION"
   },
-  "IIHF WORLD JUNIOR CHAMPIONSHIP LIVE STREAMING TV CHANNEL": {
-   "fr": "IIHF JUNIOR JAMPIONSHIP LIVE STREAMING TÉLÉVISION CHANNEL",
-   "ar": "IHF WORLD CHAMPIONSHIP LIVE STREAMING TV CHANNEL"
+  "Jolene Idol Karaoke": {
+   "ar": "Jolene Idol Karaoke",
+   "en": "Jolene Idol Karaoke"
   },
-  "Karaoke by Karima": {
-   "fr": "Karaoké de Karima",
-   "ar": "كاريما"
+  "Live Solo Zied Bagga": {
+   "fr": "Live Solo Zied Bagga",
+   "ar": "Live Solo Zied Bagga"
   },
   "New Year's Eve avec Ask Live Band": {
    "ar": "عشية السنة الجديدة مع \"إسألي لايف باند\"",
    "en": "New Year's Eve with Ask Live Band"
   },
+  "Noubet Lemhayer with Ala Trabelsi": {
+   "fr": "Noubet Lemhayer avec Ala Trabelsi",
+   "ar": "Noubet Lemhayer with Ala Trabelsi"
+  },
   "OUTCST X RAVOLT - NYE": {
    "ar": "OUTCST X RAVOLT - NYE",
    "en": "OUTCST X RAVOLT - NYE"
-  },
-  "Oriental & Occidental Show": {
-   "ar": "Oriental &quot; Occidental Show",
-   "en": "Oriental & Occidental Show"
   },
   "Ramy Ayach": {
    "ar": "Ramy Ayach",
    "en": "Ramy Ayach"
   },
+  "Rana Zarrouk at Jolene": {
+   "fr": "Rana Zarrouk à Jolene",
+   "ar": "رانا زروق في جولين"
+  },
   "Rywa Live Band": {
    "fr": "Rywa Bande en direct",
    "ar": "Rywa Live Band"
-  },
-  "Réveillon 2027 - Hôtel Golf Résidence Kantaoui": {
-   "ar": "Réveillon 2027 - Hotel Golf Residence Kantaoui",
-   "en": "Réveillon 2027 - Hotel Golf Residence Kantaoui"
   },
   "Réveillon 2027 au Sous-Sol": {
    "ar": "عشية السنة الجديدة 2027 في سوس - سول",
@@ -103,14 +103,13 @@
   "Weekly Lineup": {
    "ar": "خط أسبوعي",
    "en": "Weekly Lineup"
+  },
+  "شارع الحمراء": {
+   "fr": "La rue Rouge.",
+   "en": "Red Street."
   }
  },
  "notices": {
-  "_events/auto/recurrentes/2026-12-30-rywa-live-band.md": {
-   "cle": "58a3b23bf707",
-   "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
-   "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on beers until 9:00 p.m. Reservation recommended."
-  },
   "_events/auto/recurrentes/2027-01-06-rywa-live-band.md": {
    "cle": "58a3b23bf707",
    "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
@@ -120,11 +119,6 @@
    "cle": "6280c6f3e317",
    "fr": "Organisé par Ben G\nOUTCST X RAVOLT - NYE 31.12.26 , DE 9h00 TILL LATE , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
    "ar": "Organisé par Ben G\nOUTCST X RAVOLT - NYE 31.12.26 <unk> from 9P.M TILL LATE <unk> <unk> GUESTLIST ONLY DM FOR CODE<unk> SECRET LOCATION - TUNIS"
-  },
-  "_events/auto/resident-advisor/2027-01-02-iihf-world-junior-championship-live-streaming-tv-channel.md": {
-   "cle": "8cfbc5561811",
-   "fr": "IIHF JUNIOR JAMPIONSHIP LIVE STREAMING TÉLÉVISION CHANNEL",
-   "ar": "IHF WORLD CHAMPIONSHIP LIVE STREAMING TV CHANNEL"
   },
   "_events/auto/teskerti/2026-12-31-akram-mag-en-concert.md": {
    "cle": "4e28a6071c9a",
@@ -136,44 +130,54 @@
    "ar": "الاحتفال بعشية العام الجديد 2027 مع (سيوريت إيفنس)\nليلة عائلية، إحتفالية وغير كحولية، محاكاة من قبل فنانين رائعين ومفاجئات جميلة.\nاستمتعوا بحفلة عشاء رويالية موقعة من قِبل طاهينا: مداخل الغورمت، طبقين من الإختيار، و حلوى لذيذة.\nالموسيقى و الفلك و العاطفة للترحيب بالعام الجديد في الجمال",
    "en": "Celebrate New Year's Eve 2027 with SEURETTE EVENTS!\nA family evening, festive and non-alcoholic, animated by great artists and beautiful surprises.\nEnjoy a Royal Dinner signed by our chef: gourmet entrances, two dishes of choice and a delicious dessert.\nMusic, gastronomy and conviviality to welcome the new year in beauty!"
   },
-  "_events/auto/tunis-events/2026-12-29-boombastic.md": {
-   "cle": "ce809956117a",
-   "fr": "DJ Dawsser sur les ponts pour une soirée explosive. Bonne heure jusqu'à 23h.",
-   "ar": "DJ Dawsser على سطح السفينة لليلة متفجرة. ساعة سعيدة حتى الساعة 23"
+  "_events/auto/tunis-events/2026-12-30-evenement-bee-hive-club.md": {
+   "cle": "1493b0dec693",
+   "fr": "Une soirée de danse du ventre (فوازير) au Bee Hive Club, Gammarth. 50% de réduction sur les bières, Smirnoff 1L et Johnnie Walker 1L jusqu'à 23h.",
+   "ar": "\"ليلة رقص بطنية في نادي (بي هيف) في \"غامارث 50% من الجعة، سميرنوف 1L وجوني ووكر 1L حتى 11 مساءً"
   },
-  "_events/auto/tunis-events/2026-12-29-firas-zayoud-live-performance.md": {
-   "cle": "926b1b18dead",
-   "fr": "Performance en direct de Firas Zayoud, avec le Hechek Bechek Show. 50% de réduction sur les bières, Smirnoff 1L et Johnnie Walker 1L jusqu'à 23h.",
-   "ar": "(أداء مباشر من قبل (فيراس زايد مع برنامج (هيشيك بيتشيك 50% من الجعة، سميرنوف 1L وجوني ووكر 1L حتى 11 مساءً"
+  "_events/auto/tunis-events/2026-12-30-evenement.md": {
+   "cle": "6590dcc00cd7",
+   "fr": "Une nuit 100% libanaise avec l'heure heureuse jusqu'à 23h, animée par DJ Dawsser.",
+   "ar": "ليلة لبنانية بنسبة 100 في المائة مع ساعة سعيدة حتى الساعة 23: 00، تستضيفها DJ Dawsser."
   },
-  "_events/auto/tunis-events/2026-12-29-interlude.md": {
-   "cle": "565cb863fb0a",
-   "fr": "En direct avec Zied Bagga, Sam et Kombass. Entrée 10DT.",
-   "ar": "(على خط مباشر مع (زيد باجا) و(سام) و(كومباس أدخل 10DT."
+  "_events/auto/tunis-events/2026-12-30-frequency-002.md": {
+   "cle": "54671827def5",
+   "fr": "BSF prend les ponts pour une nuit de musique et de bonnes vibrations. Une nuit, une fréquence.",
+   "ar": "BSF يَأْخذُ المزمارَ لa ليل مِنْ الموسيقى واليقظةِ الجيدةِ. ليلة واحدة، تردد واحد."
   },
-  "_events/auto/tunis-events/2026-12-29-karaoke-by-karima.md": {
-   "cle": "81761b5725fe",
-   "fr": "Soirée de karaoké avec Karima. Réservation fortement recommandée, avec une bière happy hour jusqu'à 21h.",
-   "ar": "(افتحي ليلة (مايك كاراوكي) مع (كارما الحجز يوصى به بشدة، مع جعة ساعة سعيدة حتى الـ21"
+  "_events/auto/tunis-events/2026-12-30-jolene-idol-karaoke.md": {
+   "cle": "62a62f7d57eb",
+   "fr": "Soirée Karaoke animée par Karim Ghariani à Jolene. Attrape le micro et chante ton cœur.",
+   "ar": "ليلة كاروكي تستضيفها كريم غهاري في جولين. إلتقطي الميكروفون و غنّي قلبك"
   },
-  "_events/auto/tunis-events/2026-12-29-oriental-occidental-show.md": {
-   "cle": "597779f5066b",
-   "fr": "Spectacle oriental et occidental avec Bassem Zekri live, musique de DJ Sam. Bonnes heures jusqu'à minuit, ouvert de 19:00 à 04:00.",
-   "ar": "العرض الشرقي والرئيسي مع باسيم زيكري على قيد الحياة، الموسيقى من قبل دي جي سام. ساعات سعيدة حتى منتصف الليل، مفتوحة من الساعة 19: 00 إلى الساعة 04: 00."
+  "_events/auto/tunis-events/2026-12-30-just-cue-indoor-edition.md": {
+   "cle": "667ad4c2d9d8",
+   "fr": "Sur le pont : Joss, Yoübi, Ben Jad et Daa, avec un bon moment toute la soirée. Réserves sur 94 746 866 ou 94 337 302.",
+   "ar": "على سطح السفينة: جوس، يوبي، بن جاد، دا، مع ساعة سعيدة طوال المساء. التحفظات على 866 746 94 أو 337 302 94"
   },
-  "_events/auto/tunis-events/2026-12-29-this-week-at-molo.md": {
+  "_events/auto/tunis-events/2026-12-30-live-solo-zied-bagga.md": {
+   "cle": "94965ac82692",
+   "ar": "عش منفرداً من زيد باجا Reservation highly desired at 28 306 587.",
+   "en": "Live solo by Zied Bagga. Reservation highly desired at 28 306 587."
+  },
+  "_events/auto/tunis-events/2026-12-30-noubet-lemhayer-with-ala-trabelsi.md": {
+   "cle": "2d230ae71240",
+   "fr": "Live nouba avec la chanteuse Ala Trabelsi, musique de DJ Sam. Bonnes heures jusqu'à minuit.",
+   "ar": "عش نوبا مع المغني (ألا ترافلزي) الموسيقى من قبل (دي جي سام) ساعات سعيدة حتى منتصف الليل"
+  },
+  "_events/auto/tunis-events/2026-12-30-this-week-at-molo.md": {
    "cle": "534958111441",
    "fr": "mardi 29 décembre : Déjà Vu x Picnic.\nmercredi 30 décembre : Vinyl Only.\njeudi 31 décembre : Nuit Blanche.\nvendredi 1 janvier : Musique de Mokrani.\nsamedi 2 janvier : Else.",
    "ar": "mardi 29 décembre : Déjà Vu x Picnic.\nmercredi 30 décembre : Vinyl only.\njeudi 31 décembre : Nuit Blanche.\nvendredi 1 janvier : Music by Mokrani.\nنفسدي 2 جانفيير: إلس."
   },
-  "_events/auto/tunis-events/2026-12-29-this-week.md": {
+  "_events/auto/tunis-events/2026-12-30-this-week.md": {
    "cle": "203fd82f10c6",
    "fr": "lundi 28 décembre : lundi Funday.\nmardi 29 décembre : Karaoké Night.\nmercredi 30 décembre : The Throwback Time Machine 90's & 2000's.",
-   "ar": "lundi 28 décembre : Monday Funday.\nmardi 29 décembre : Karaoké night.\n\"مرسيدي 30 قزم\" \"الساعة الـ 90\" 2000\""
+   "ar": "lundi 28 décembre : Monday Funday.\nmardi 29 décembre : Karaoké night.\n\"مسيرة الـ30 مُقدّمة\" \"الساعة الـ90\" عام 2000\""
   },
-  "_events/auto/tunis-events/2026-12-29-weekly-lineup.md": {
+  "_events/auto/tunis-events/2026-12-30-weekly-lineup.md": {
    "cle": "69d467a1052a",
-   "fr": "lundi 28 décembre : DJ Adel.\nmardi 29 décembre : Bossa Nova Jazz Night.\nmercredi 30 décembre : Live Sounds DJ Set.",
+   "fr": "lundi 28 décembre : French Fresh DJ Adel.\nmardi 29 décembre : Bossa Nova Jazz Night.\nmercredi 30 décembre : Live Sounds DJ Set.",
    "ar": "lundi 28 décembre : French Fresh DJ Adel.\nmardi 29 décembre : Bossa Nova Jazz night.\nmercredi 30 décembre : Live voice DJ Set."
   },
   "_events/auto/tunis-events/2026-12-31-new-year-s-eve-avec-ask-live-band.md": {
@@ -190,6 +194,11 @@
    "cle": "ba1ab3a0b406",
    "fr": "Soirée explosive avec le groupe live Alianza, hébergé par Dadik. Réservations par téléphone.",
    "ar": "ليلة متفجرة مع الفرقة الحية أليسانزا التي يستضيفها داديك الحجز بالهاتف."
+  },
+  "_events/auto/tunis-events/2027-01-02-rana-zarrouk-at-jolene.md": {
+   "cle": "4cde3b19c7d6",
+   "fr": "Performance en direct de Rana Zarrouk à Jolene. Charge de couverture 40 DT.",
+   "ar": "أداء مباشر من قبل رانا زاروك في جولين. غطّي 40 دي تي."
   }
  }
 }

@@ -2,7 +2,6 @@
  "index": {
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
   "TBA - Secret Location": "tba-secret-location",
-  "Tool's - Club 71": "tool-s-club-71",
   "Malibu café restaurant": "malibu-cafe-restaurant",
   "La Perle du Lac": "la-perle-du-lac",
   "Le PALACE – Complexe Miami": "le-palace-complexe-miami",
@@ -10,23 +9,24 @@
   "Hotel Regency Hammamet": "hotel-regency-hammamet",
   "Hôtel Toskana World - TANFOUS": "hotel-toskana-world-tanfous",
   "El Mouradi Hammamet": "el-mouradi-hammamet",
-  "Golf Résidence Hôtel": "golf-residence-hotel",
   "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
   "complexe le relais": "complexe-le-relais",
   "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
   "Phebus Gammarth Resort and Spa": "phebus-gammarth-resort-and-spa",
   "Regency Tunis Hôtel": "regency-tunis-hotel",
-  "Moods Club Gammarth": "moods-club-gammarth",
   "Bee Hive Club": "bee-hive-club",
-  "The View Bistrot Marin": "the-view-bistrot-marin",
+  "Moods Club Gammarth": "moods-club-gammarth",
+  "Brasserie Cycliste": "brasserie-cycliste",
+  "Jolene": "jolene",
+  "THE ROOF GAMMARTH": "the-roof-gammarth",
+  "THE ROOF Gammarth": "the-roof-gammarth",
   "Rock N Rolla by Hotel Lido": "rock-n-rolla-by-hotel-lido",
-  "Ora Club - Le Relais": "ora-club-le-relais",
+  "Ora Club - Complexe Le Relais": "ora-club-complexe-le-relais",
   "MOLO": "molo",
   "Les Dunes": "les-dunes",
   "Nomad Lounge": "nomad-lounge",
   "Manzo": "manzo",
-  "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
-  "THE ROOF Gammarth": "the-roof-gammarth"
+  "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto"
  },
  "carte": [
   {
@@ -72,15 +72,6 @@
    "ville": "nabeul",
    "lat": 36.36779,
    "lon": 10.53735,
-   "n": 1
-  },
-  {
-   "slug": "golf-residence-hotel",
-   "nom": "Golf Résidence Hôtel",
-   "type": "autre",
-   "ville": "sousse",
-   "lat": 35.88953,
-   "lon": 10.59305,
    "n": 1
   },
   {
