@@ -9,16 +9,6 @@
   "fr": "1 approche Salih bin Mahmoud",
   "en": "1 Salih bin Mahmoud approach"
  },
- "130 Avenue Taieb Mhiri Marsa": {
-  "de": "fr",
-  "ar": "130 Avenue Taieb Mhiri Marsa",
-  "en": "130 Avenue Taieb Mhiri Marsa"
- },
- "130 Avenue Taieb Mhiri Marsa, La Marsa": {
-  "de": "fr",
-  "ar": "130 Avenue Taieb Mhiri Marsa, La Marsa",
-  "en": "130 Avenue Taieb Mhiri Marsa, La Marsa"
- },
  "141 شارع الحرية, تونس": {
   "de": "ar",
   "fr": "141 rue Freedom, Tunisie",
@@ -99,25 +89,15 @@
   "ar": "AKRAM MAG في حفل موسيقي",
   "en": "AKRAM MAG in concert"
  },
- "Acquaviva Gammarth": {
-  "de": "fr",
-  "ar": "Acquaviva Gammarth",
-  "en": "Acquaviva Gammarth"
- },
- "Acquaviva Gammarth, Gammarth": {
-  "de": "fr",
-  "ar": "Acquaviva Gammarth, Gammarth",
-  "en": "Acquaviva Gammarth, Gammarth"
- },
  "Agendas et billetteries": {
   "de": "fr",
   "ar": "جداول الأعمال والتذاكر",
   "en": "Agendas and ticketing"
  },
- "Ala Trabelsi": {
+ "Aina Gammarth": {
   "de": "fr",
-  "ar": "Ala Trabelsi",
-  "en": "Ala Trabelsi"
+  "ar": "Aina Gammarth",
+  "en": "Aina Gammarth"
  },
  "Alianza Live Band": {
   "de": "en",
@@ -354,11 +334,6 @@
   "ar": "الملاهي الليلية العامة، مساءات المواضيع، الفنادق والمنتجعات",
   "en": "General nightclubs, theme evenings, hotels and resorts"
  },
- "Brasserie Cycliste": {
-  "de": "fr",
-  "ar": "Brewery Cycliste",
-  "en": "Brewery Cycliste"
- },
  "Breeze on Pool": {
   "de": "fr",
   "ar": "بريز على الصوف",
@@ -408,6 +383,16 @@
   "de": "fr",
   "ar": "Carpe Diem",
   "en": "Carpe Diem"
+ },
+ "Centre Culturel Menzah 6": {
+  "de": "fr",
+  "ar": "مركز مينزاه الثقافي ٦",
+  "en": "Menzah Cultural Centre 6"
+ },
+ "Centre Culturel et Sportif de la Jeunesse d'el menzah 6": {
+  "de": "fr",
+  "ar": "مركز الشباب الثقافي والألعاب الرياضية في المنضة",
+  "en": "Youth Cultural and Sport Centre in El menzah 6"
  },
  "Centre culturel": {
   "de": "fr",
@@ -504,6 +489,11 @@
   "ar": "التجمعات والجمعيات ورجال الدين والفنانين",
   "en": "Collectives, associations, DJs and artists"
  },
+ "Comedy Double Shot": {
+  "de": "fr",
+  "ar": "الكوميديا مزدوجة الطلقة",
+  "en": "Comedy Double Shot"
+ },
  "Complexe sportif Miami": {
   "de": "fr",
   "ar": "Miami Sports Complex",
@@ -593,16 +583,6 @@
   "de": "fr",
   "ar": "الرمز",
   "en": "Discotheque"
- },
- "Downtown Tunis": {
-  "de": "fr",
-  "ar": "وسط المدينة، تونس",
-  "en": "Downtown Tunis"
- },
- "Downtown Tunis, Tunis": {
-  "de": "fr",
-  "ar": "مدينة تونس، تونس",
-  "en": "Downtown Tunis, Tunis"
  },
  "DÎNER GALA – RÉVEILLON 2027 à Sfax": {
   "de": "fr",
@@ -834,6 +814,11 @@
   "ar": "South Hammamet",
   "en": "South Hammamet"
  },
+ "Happy New Year 2027 with CHIVU": {
+  "de": "en",
+  "fr": "Bonne année 2027 avec le CHIVU",
+  "ar": "السنة الجديدة السعيدة 2027 مع الشعب الصيني"
+ },
  "Havana Club": {
   "de": "fr",
   "ar": "نادي هافانا",
@@ -848,6 +833,16 @@
   "de": "fr",
   "ar": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar.",
   "en": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar."
+ },
+ "Hôtel Acqua Viva": {
+  "de": "fr",
+  "ar": "Hotel Acqua Viva",
+  "en": "Hotel Acqua Viva"
+ },
+ "Hôtel Acqua Viva, Gammarth, Gammarth": {
+  "de": "fr",
+  "ar": "Acqua Viva Hotel, Gammarth, Gammarth",
+  "en": "Acqua Viva Hotel, Gammarth, Gammarth"
  },
  "Hôtel Toskana World - TANFOUS": {
   "de": "fr",
@@ -874,11 +869,6 @@
   "ar": "International, French, Mediterranean",
   "en": "International, French, Mediterranean"
  },
- "JUST CUE – INDOOR EDITION": {
-  "de": "fr",
-  "ar": "فقط كونى - تحدي غير رسمي",
-  "en": "JUST CUE – INDOOR EDITION"
- },
  "Japanese, sushi": {
   "de": "fr",
   "ar": "ياباني، سوشي",
@@ -893,11 +883,6 @@
   "de": "fr",
   "ar": "جولين",
   "en": "Jolene"
- },
- "Jolene Idol Karaoke": {
-  "de": "fr",
-  "ar": "Jolene Idol Karaoke",
-  "en": "Jolene Idol Karaoke"
  },
  "Journaux": {
   "de": "fr",
@@ -1179,6 +1164,11 @@
   "ar": "The Tunis Municipal Theatre is the main scene in Tunis (Tunisia) and the mostknown scene in modern Tunisia.",
   "en": "The Tunis Municipal Theatre is the main theatre in Tunis (Tunisia) and the most famous theatre in modern Tunisia."
  },
+ "Le Twenty Eight Lafayette": {
+  "de": "fr",
+  "ar": "The Twenty Eight Lafayette",
+  "en": "The Twenty Eight Lafayette"
+ },
  "Le Vieux Port": {
   "de": "fr",
   "ar": "الميناء القديم",
@@ -1209,11 +1199,6 @@
   "ar": "Carthage Cotes",
   "en": "Carthage Cotes"
  },
- "Les Dunes": {
-  "de": "fr",
-  "ar": "دن",
-  "en": "Dunes"
- },
  "Lieu": {
   "de": "fr",
   "ar": "الموقع",
@@ -1228,11 +1213,6 @@
   "de": "fr",
   "ar": "الأماكن",
   "en": "Places"
- },
- "Live Solo Zied Bagga": {
-  "de": "en",
-  "fr": "Live Solo Zied Bagga",
-  "ar": "Live Solo Zied Bagga"
  },
  "MOLO": {
   "de": "fr",
@@ -1279,10 +1259,10 @@
   "ar": "الدير",
   "en": "Monastir"
  },
- "Moods Club Gammarth": {
+ "Moods Club": {
   "de": "fr",
-  "ar": "نادي المودز غام مارث",
-  "en": "Moods Club Gammarth"
+  "ar": "نادي المواد الغذائية",
+  "en": "Moods Club"
  },
  "Musée": {
   "de": "fr",
@@ -1334,16 +1314,6 @@
   "ar": "الباب القادم",
   "en": "Next Door"
  },
- "Nomad Lounge": {
-  "de": "fr",
-  "ar": "Nomad Lounge",
-  "en": "Nomad Lounge"
- },
- "Noubet Lemhayer with Ala Trabelsi": {
-  "de": "en",
-  "fr": "Noubet Lemhayer avec Ala Trabelsi",
-  "ar": "Noubet Lemhayer with Ala Trabelsi"
- },
  "Noura Benmahmoud": {
   "de": "fr",
   "ar": "Noura Benmahmoud",
@@ -1374,20 +1344,25 @@
   "ar": "ليالي في المدينة",
   "en": "Nights in the Medina"
  },
+ "ORA Club – Complexe Le Relais": {
+  "de": "fr",
+  "ar": "أورا - نادي لي ريليس",
+  "en": "ORA Club – Le Relais Complex"
+ },
  "OUTCST X RAVOLT - NYE": {
   "de": "fr",
   "ar": "OUTCST X RAVOLT - NYE",
   "en": "OUTCST X RAVOLT - NYE"
  },
+ "OUTCST x RAVOLT - NYC Secret location": {
+  "de": "fr",
+  "ar": "OUTCST x RAVOLT - NYC Secret Rental",
+  "en": "OUTCST x RAVOLT - NYC Secret Rental"
+ },
  "Oiseau Bleu": {
   "de": "fr",
   "ar": "الطائر الأزرق",
   "en": "Blue bird"
- },
- "Ora Club - Complexe Le Relais": {
-  "de": "fr",
-  "ar": "نادي أورا - معقد لي ريلاييس",
-  "en": "Ora Club - Complex Le Relais"
  },
  "Osiris Club Djerba": {
   "de": "fr",
@@ -1448,6 +1423,11 @@
   "de": "fr",
   "ar": "Popeye Lounge",
   "en": "Popeye Lounge"
+ },
+ "Prêt(e) à passer du rire jaune au fou rire ? Rendez-vous le samedi 9 janvier 2027 au Centre Culturel et Sportif de la Jeunesse d’El Menzah 6 pour découvrir deux créations signées Mohamed Ali Damak.\nDans un instant d’absurde, les maisons sombrent dans le silence et le cadenas de fer devient la nouvelle loi.": {
+  "de": "fr",
+  "ar": "هل أنت مستعد للذهاب من الصفراء إلى الضحك المجنون؟\nيوم السبت، 9 يناير 2027، ستجتمعون في المركز الثقافي والرياضي لـ(الجنزة 6) لاكتشاف مؤسستين موقعتين على (محمد علي داماك).\nوفي لحظة سخيفة، تقع المنازل في صمت، ويصبح القفل الحديدي القانون الجديد.",
+  "en": "Ready to go from yellow to crazy laugh?\nOn Saturday, January 9, 2027, you will meet at the Centre Culturel et Sportif de la Jeunesse d'El Menzah 6 to discover two creations signed Mohamed Ali Damak.\nIn an absurd moment, the houses fall into silence and the iron lock becomes the new law."
  },
  "Puca Irish Pub": {
   "de": "fr",
@@ -1534,11 +1514,6 @@
   "ar": "مطعم تون تون",
   "en": "Ton Ton Restaurant"
  },
- "Rock N Rolla by Hotel Lido": {
-  "de": "en",
-  "fr": "Rock N Rolla par Hôtel Lido",
-  "ar": "روك نرولا، فندق ليدو"
- },
  "Rock'n'Rolla": {
   "de": "fr",
   "ar": "روك رون رولا",
@@ -1624,6 +1599,11 @@
   "fr": "Rywa Bande en direct",
   "ar": "Rywa Live Band"
  },
+ "Réveillon 2027 au Moods": {
+  "de": "fr",
+  "ar": "عشية السنة الجديدة 2027 في المودز",
+  "en": "New Year's Eve 2027 at the Moods"
+ },
  "Réveillon 2027 au Sous-Sol": {
   "de": "fr",
   "ar": "عشية السنة الجديدة 2027 في سوس - سول",
@@ -1643,6 +1623,11 @@
   "de": "fr",
   "ar": "ليلة رأس السنة 2027 في فندق (توسكانا) العالمي",
   "en": "New Year's Eve 2027 at the Toskana World Hotel"
+ },
+ "Réveillon 2027 – Dîner Gala": {
+  "de": "fr",
+  "ar": "عشية السنة الجديدة 2027 - عشاء غالا",
+  "en": "New Year's Eve 2027 – Gala Dinner"
  },
  "Réveillon chic - Golden Carthage": {
   "de": "fr",
@@ -1708,6 +1693,11 @@
   "de": "fr",
   "ar": "Smashburgers\nMutuelleville - La Marsa - Utopia\nOPEN 7/7, 11.30 a.m.-00 a.m.\nGLOVO - KOOL - YASSIR\nأفضل برجر 2024",
   "en": "Smashburgers\nMutuelleville - La Marsa - Utopia\nOPEN 7/7 , 11.30 a.m.-00 a.m.\nGLOVO - KOOL - YASSIR\nBest Burger 2024"
+ },
+ "Social Groove Company": {
+  "de": "fr",
+  "ar": "Social Groove Company",
+  "en": "Social Groove Company"
  },
  "Soirée Réveillon - Regency tunis": {
   "de": "fr",
@@ -1804,11 +1794,6 @@
   "ar": "TBA - Secret Rental",
   "en": "TBA - Secret Rental"
  },
- "THE ROOF GAMMARTH": {
-  "de": "en",
-  "fr": "LE RÔLE DE GAMMARTH",
-  "ar": "ROOF GAMMARTH"
- },
  "THE ROOF Gammarth": {
   "de": "en",
   "fr": "LE ROI Gammarth",
@@ -1869,11 +1854,6 @@
   "fr": "Le Club de la famille Sunset",
   "ar": "نادي عائلة (سنت)"
  },
- "This week": {
-  "de": "fr",
-  "ar": "هذا الأسبوع",
-  "en": "This week"
- },
  "This week at MOLO": {
   "de": "en",
   "fr": "Cette semaine à MOLO",
@@ -1913,6 +1893,11 @@
   "de": "fr",
   "ar": "تونس",
   "en": "Tunis"
+ },
+ "Tunis, Tunis": {
+  "de": "fr",
+  "ar": "تونس، تونس",
+  "en": "Tunis, Tunis"
  },
  "Tunisian, seafood, pasta, fish, noodles, octopus": {
   "de": "fr",
@@ -1978,11 +1963,6 @@
   "de": "fr",
   "ar": "W7R2+5GW, Les Cotes De Carthage, Tunis, 2070, Gammarth 2070",
   "en": "W7R2+5GW, Les Cotes De Carthage, Tunis, 2070, Gammarth 2070"
- },
- "Weekly Lineup": {
-  "de": "fr",
-  "ar": "خط أسبوعي",
-  "en": "Weekly Lineup"
  },
  "Yasmine Hammamet 8050": {
   "de": "fr",
@@ -2183,11 +2163,6 @@
   "de": "ar",
   "fr": "La rue Habib, Burgabat.",
   "en": "Habib Street, Burgabat."
- },
- "شارع الحمراء": {
-  "de": "ar",
-  "fr": "La rue Rouge.",
-  "en": "Red Street."
  },
  "شارع الطيب المهيري": {
   "de": "ar",

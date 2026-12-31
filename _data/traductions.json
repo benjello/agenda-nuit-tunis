@@ -8,6 +8,10 @@
    "fr": "Groupe Alianza Live",
    "ar": "Alianza Live Band"
   },
+  "Comedy Double Shot": {
+   "ar": "الكوميديا مزدوجة الطلقة",
+   "en": "Comedy Double Shot"
+  },
   "DÎNER GALA – RÉVEILLON 2027 à Sfax": {
    "ar": "DINER GALA - REVEILLON 2027 in Sfax",
    "en": "DINER GALA – REVEILLON 2027 in Sfax"
@@ -20,29 +24,21 @@
    "fr": "Festival en ligne",
    "ar": "خط المهرجان الكامل"
   },
-  "JUST CUE – INDOOR EDITION": {
-   "ar": "فقط كونى - تحدي غير رسمي",
-   "en": "JUST CUE – INDOOR EDITION"
-  },
-  "Jolene Idol Karaoke": {
-   "ar": "Jolene Idol Karaoke",
-   "en": "Jolene Idol Karaoke"
-  },
-  "Live Solo Zied Bagga": {
-   "fr": "Live Solo Zied Bagga",
-   "ar": "Live Solo Zied Bagga"
+  "Happy New Year 2027 with CHIVU": {
+   "fr": "Bonne année 2027 avec le CHIVU",
+   "ar": "السنة الجديدة السعيدة 2027 مع الشعب الصيني"
   },
   "New Year's Eve avec Ask Live Band": {
    "ar": "عشية السنة الجديدة مع \"إسألي لايف باند\"",
    "en": "New Year's Eve with Ask Live Band"
   },
-  "Noubet Lemhayer with Ala Trabelsi": {
-   "fr": "Noubet Lemhayer avec Ala Trabelsi",
-   "ar": "Noubet Lemhayer with Ala Trabelsi"
-  },
   "OUTCST X RAVOLT - NYE": {
    "ar": "OUTCST X RAVOLT - NYE",
    "en": "OUTCST X RAVOLT - NYE"
+  },
+  "OUTCST x RAVOLT - NYC Secret location": {
+   "ar": "OUTCST x RAVOLT - NYC Secret Rental",
+   "en": "OUTCST x RAVOLT - NYC Secret Rental"
   },
   "Ramy Ayach": {
    "ar": "Ramy Ayach",
@@ -55,6 +51,10 @@
   "Rywa Live Band": {
    "fr": "Rywa Bande en direct",
    "ar": "Rywa Live Band"
+  },
+  "Réveillon 2027 au Moods": {
+   "ar": "عشية السنة الجديدة 2027 في المودز",
+   "en": "New Year's Eve 2027 at the Moods"
   },
   "Réveillon 2027 au Sous-Sol": {
    "ar": "عشية السنة الجديدة 2027 في سوس - سول",
@@ -72,9 +72,17 @@
    "ar": "ليلة رأس السنة 2027 في فندق (توسكانا) العالمي",
    "en": "New Year's Eve 2027 at the Toskana World Hotel"
   },
+  "Réveillon 2027 – Dîner Gala": {
+   "ar": "عشية السنة الجديدة 2027 - عشاء غالا",
+   "en": "New Year's Eve 2027 – Gala Dinner"
+  },
   "Réveillon chic - Golden Carthage": {
    "ar": "\"عشية السنة الجديدة\"",
    "en": "Chic New Year's Eve - Golden Carthage"
+  },
+  "Social Groove Company": {
+   "ar": "Social Groove Company",
+   "en": "Social Groove Company"
   },
   "Soirée Réveillon - Regency tunis": {
    "ar": "السنة الجديدة - التون الاحتياط",
@@ -92,25 +100,18 @@
    "ar": "المساء إعادة التصفير",
    "en": "Evening reveillon"
   },
-  "This week": {
-   "ar": "هذا الأسبوع",
-   "en": "This week"
-  },
   "This week at MOLO": {
    "fr": "Cette semaine à MOLO",
    "ar": "هذا الأسبوع في (مولو)"
-  },
-  "Weekly Lineup": {
-   "ar": "خط أسبوعي",
-   "en": "Weekly Lineup"
-  },
-  "شارع الحمراء": {
-   "fr": "La rue Rouge.",
-   "en": "Red Street."
   }
  },
  "notices": {
   "_events/auto/recurrentes/2027-01-06-rywa-live-band.md": {
+   "cle": "58a3b23bf707",
+   "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
+   "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on the beers until 9:00 p.m. Reservation recommended."
+  },
+  "_events/auto/recurrentes/2027-01-13-rywa-live-band.md": {
    "cle": "58a3b23bf707",
    "ar": "الفرقة الحية كل يوم أربعاء في روكين رولا ساعة سعيدة على البيرة حتى الساعة التاسعة مساء التحفظ الموصى به",
    "en": "Live band every Wednesday at Rock'n'Rolla, happy hour on the beers until 9:00 p.m. Reservation recommended."
@@ -130,65 +131,60 @@
    "ar": "الاحتفال بعشية العام الجديد 2027 مع (سيوريت إيفنس)\nليلة عائلية، إحتفالية وغير كحولية، محاكاة من قبل فنانين رائعين ومفاجئات جميلة.\nاستمتعوا بحفلة عشاء رويالية موقعة من قِبل طاهينا: مداخل الغورمت، طبقين من الإختيار، و حلوى لذيذة.\nالموسيقى و الفلك و العاطفة للترحيب بالعام الجديد في الجمال",
    "en": "Celebrate New Year's Eve 2027 with SEURETTE EVENTS!\nA family evening, festive and non-alcoholic, animated by great artists and beautiful surprises.\nEnjoy a Royal Dinner signed by our chef: gourmet entrances, two dishes of choice and a delicious dessert.\nMusic, gastronomy and conviviality to welcome the new year in beauty!"
   },
-  "_events/auto/tunis-events/2026-12-30-evenement-bee-hive-club.md": {
-   "cle": "1493b0dec693",
-   "fr": "Une soirée de danse du ventre (فوازير) au Bee Hive Club, Gammarth. 50% de réduction sur les bières, Smirnoff 1L et Johnnie Walker 1L jusqu'à 23h.",
-   "ar": "\"ليلة رقص بطنية في نادي (بي هيف) في \"غامارث 50% من الجعة، سميرنوف 1L وجوني ووكر 1L حتى 11 مساءً"
+  "_events/auto/teskerti/2027-01-09-comedy-double-shot.md": {
+   "cle": "b732be486ff4",
+   "ar": "هل أنت مستعد للذهاب من الصفراء إلى الضحك المجنون؟\nيوم السبت، 9 يناير 2027، ستجتمعون في المركز الثقافي والرياضي لـ(الجنزة 6) لاكتشاف مؤسستين موقعتين على (محمد علي داماك).\nوفي لحظة سخيفة، تقع المنازل في صمت، ويصبح القفل الحديدي القانون الجديد.",
+   "en": "Ready to go from yellow to crazy laugh?\nOn Saturday, January 9, 2027, you will meet at the Centre Culturel et Sportif de la Jeunesse d'El Menzah 6 to discover two creations signed Mohamed Ali Damak.\nIn an absurd moment, the houses fall into silence and the iron lock becomes the new law."
   },
-  "_events/auto/tunis-events/2026-12-30-evenement.md": {
-   "cle": "6590dcc00cd7",
-   "fr": "Une nuit 100% libanaise avec l'heure heureuse jusqu'à 23h, animée par DJ Dawsser.",
-   "ar": "ليلة لبنانية بنسبة 100 في المائة مع ساعة سعيدة حتى الساعة 23: 00، تستضيفها DJ Dawsser."
+  "_events/auto/tunis-events/2026-12-31-afrodisiac.md": {
+   "cle": "1f7fcb1e0fd0",
+   "fr": "Une nuit de percussions puissantes, de grooves et de rythmes hypnotiques, avec Mati et Alibi apportant leur énergie à la scène. Jeu de DJ.",
+   "ar": "ليلة من الإرتجاج القوي، التنويم المغناطيسي، الإيقاعات، مع ماتي وألبي جلب طاقتهما إلى المسرح. (دي جي) جاهز"
   },
-  "_events/auto/tunis-events/2026-12-30-frequency-002.md": {
-   "cle": "54671827def5",
-   "fr": "BSF prend les ponts pour une nuit de musique et de bonnes vibrations. Une nuit, une fréquence.",
-   "ar": "BSF يَأْخذُ المزمارَ لa ليل مِنْ الموسيقى واليقظةِ الجيدةِ. ليلة واحدة، تردد واحد."
+  "_events/auto/tunis-events/2026-12-31-happy-new-year-2027-with-chivu.md": {
+   "cle": "94235aa62538",
+   "fr": "Performance en direct et DJ mis en scène par CVIHU pour glisser dans la nouvelle année. Mangez, buvez, dansez et cocktails.",
+   "ar": "الأداء الحي و الدي جي الذي حدده الشيفيو لينزلق في السنة الجديدة كُلّ، شراب، رقص و كوكتيلات."
   },
-  "_events/auto/tunis-events/2026-12-30-jolene-idol-karaoke.md": {
-   "cle": "62a62f7d57eb",
-   "fr": "Soirée Karaoke animée par Karim Ghariani à Jolene. Attrape le micro et chante ton cœur.",
-   "ar": "ليلة كاروكي تستضيفها كريم غهاري في جولين. إلتقطي الميكروفون و غنّي قلبك"
-  },
-  "_events/auto/tunis-events/2026-12-30-just-cue-indoor-edition.md": {
-   "cle": "667ad4c2d9d8",
-   "fr": "Sur le pont : Joss, Yoübi, Ben Jad et Daa, avec un bon moment toute la soirée. Réserves sur 94 746 866 ou 94 337 302.",
-   "ar": "على سطح السفينة: جوس، يوبي، بن جاد، دا، مع ساعة سعيدة طوال المساء. التحفظات على 866 746 94 أو 337 302 94"
-  },
-  "_events/auto/tunis-events/2026-12-30-live-solo-zied-bagga.md": {
-   "cle": "94965ac82692",
-   "ar": "عش منفرداً من زيد باجا Reservation highly desired at 28 306 587.",
-   "en": "Live solo by Zied Bagga. Reservation highly desired at 28 306 587."
-  },
-  "_events/auto/tunis-events/2026-12-30-noubet-lemhayer-with-ala-trabelsi.md": {
-   "cle": "2d230ae71240",
-   "fr": "Live nouba avec la chanteuse Ala Trabelsi, musique de DJ Sam. Bonnes heures jusqu'à minuit.",
-   "ar": "عش نوبا مع المغني (ألا ترافلزي) الموسيقى من قبل (دي جي سام) ساعات سعيدة حتى منتصف الليل"
-  },
-  "_events/auto/tunis-events/2026-12-30-this-week-at-molo.md": {
-   "cle": "534958111441",
-   "fr": "mardi 29 décembre : Déjà Vu x Picnic.\nmercredi 30 décembre : Vinyl Only.\njeudi 31 décembre : Nuit Blanche.\nvendredi 1 janvier : Musique de Mokrani.\nsamedi 2 janvier : Else.",
-   "ar": "mardi 29 décembre : Déjà Vu x Picnic.\nmercredi 30 décembre : Vinyl only.\njeudi 31 décembre : Nuit Blanche.\nvendredi 1 janvier : Music by Mokrani.\nنفسدي 2 جانفيير: إلس."
-  },
-  "_events/auto/tunis-events/2026-12-30-this-week.md": {
-   "cle": "203fd82f10c6",
-   "fr": "lundi 28 décembre : lundi Funday.\nmardi 29 décembre : Karaoké Night.\nmercredi 30 décembre : The Throwback Time Machine 90's & 2000's.",
-   "ar": "lundi 28 décembre : Monday Funday.\nmardi 29 décembre : Karaoké night.\n\"مسيرة الـ30 مُقدّمة\" \"الساعة الـ90\" عام 2000\""
-  },
-  "_events/auto/tunis-events/2026-12-30-weekly-lineup.md": {
-   "cle": "69d467a1052a",
-   "fr": "lundi 28 décembre : French Fresh DJ Adel.\nmardi 29 décembre : Bossa Nova Jazz Night.\nmercredi 30 décembre : Live Sounds DJ Set.",
-   "ar": "lundi 28 décembre : French Fresh DJ Adel.\nmardi 29 décembre : Bossa Nova Jazz night.\nmercredi 30 décembre : Live voice DJ Set."
+  "_events/auto/tunis-events/2026-12-31-mahrajanet-soiree-reveillon.md": {
+   "cle": "0476a9891cc9",
+   "fr": "Une soirée spéciale du Nouvel An pour dire au revoir à 2026.",
+   "ar": "ليلة رأس السنة الجديدة الخاصة لتوديع 2026"
   },
   "_events/auto/tunis-events/2026-12-31-new-year-s-eve-avec-ask-live-band.md": {
    "cle": "2958f339fa90",
    "ar": "The Manzo Eve with ask (mit) Live Band: Hakim Hammami on sing, Mohamed Ktari on guitar, Firas Boubaker on percussion, Anas Hamrouni on keyboard. إسا دي جي مجموعة.",
    "en": "The Manzo Eve with Ask (عش的) Live Band: Hakim Hammami on singing, Mohamed Ktari on guitar, Firas Boubaker on percussion, Anas Hamrouni on keyboard. Issa DJ set."
   },
+  "_events/auto/tunis-events/2026-12-31-outcst-x-ravolt-nyc-secret-location.md": {
+   "cle": "c5409d37f210",
+   "fr": "RÉSULTATS X RAVOLT — NYE\nLIEU DU SECRET\nLes codes sont obtenus à partir de la page de l'Instagram uniquement : https://www.instagram.com/outcast__series/",
+   "ar": "OUTCAST X RAVOLT — NYE\nالموقع الرقابي\nتم الحصول على الرموز من صفحة Instagram فقط: https://www.instagram.com/outcast__series/"
+  },
+  "_events/auto/tunis-events/2026-12-31-reveillon-2027-au-moods.md": {
+   "cle": "5a89532848db",
+   "ar": "The passage to 2027 at the Moods Club with Alf Lila W Lila, Mahdi Baccouch and Zied Saiid.",
+   "en": "The passage to 2027 at the Moods Club with Alf Lila W Lila, Mahdi Baccouch and Zied Saiid."
+  },
   "_events/auto/tunis-events/2026-12-31-reveillon-2027-au-sous-sol.md": {
    "cle": "6a5ceb15d8de",
    "ar": "ماذا لو بدأنا عام 2027 بشكل مختلف؟\nمرحباً بكم في سوس سول، منطقة إحتفالية بدون كحول، للاحتفال عشية السنة الجديدة في جو ودود مليء بالمفاجآت!\nLOS\nOn the programme: KP a gourmet dinner Comedy Show with AKA Jme3a A live evening with ChichBich\nمساء واحد، ثلاثة لبس، والكثير من اليقظة الجيدة للترحيب بالسنة الجديدة!\n٣١ كانون الأول/ديسمبر - ٩ مساء\nأماكن محدودة!\nالحجز وشراء التذاكر فقط برسالة خاصة.\n\"الراهب\"",
    "en": "What if we start 2027 differently?\nWelcome to Sous-Sol, a festive area without alcohol, to celebrate New Year's Eve in a friendly atmosphere full of surprises!\n的\nOn the programme: 的 A gourmet dinner Comedy Show with AKA Jme3a A live evening with ChichBich\nOne evening, three ambiances and lots of good vibes to welcome the new year!\nDecember 31 – 9pm\nLimited places!\nReservations and ticket purchase exclusively by private message.\nThe Revei"
+  },
+  "_events/auto/tunis-events/2026-12-31-reveillon-2027-diner-gala.md": {
+   "cle": "bf04b875a38d",
+   "fr": "Dîner de gala du Nouvel An avec Mortadha Ftiti, Al Disco Al Arabi VIP, DJ Sam et le violoniste Souhaib Lazzem. Performances en direct et spectacles orientaux et occidentaux.",
+   "ar": "عشاء ليلة رأس السنة مع مورتادها فتيتي، و Al Disco Al Arabi VIP، و DJ Sam و violinist Souhaib Lazzem. عروض حية ومسلسلات عطرية وغربية."
+  },
+  "_events/auto/tunis-events/2026-12-31-reveillon-2027.md": {
+   "cle": "0f0b1b800173",
+   "fr": "Le réveillon du Nouvel An au Bee Hive Club, line-up sera annoncé.",
+   "ar": "ليلة رأس السنة في نادي (بي هيف) على وشك الإعلان"
+  },
+  "_events/auto/tunis-events/2026-12-31-this-week-at-molo.md": {
+   "cle": "534958111441",
+   "fr": "mardi 29 décembre : Déjà Vu x Picnic.\nmercredi 30 décembre : Vinyl Only.\njeudi 31 décembre : Nuit Blanche.\nvendredi 1 janvier : Musique de Mokrani.\nsamedi 2 janvier : Else.",
+   "ar": "mardi 29 décembre : Déjà Vu x Picnic.\nmercredi 30 décembre : Vinyl only.\njeudi 31 décembre : Nuit Blanche.\nvendredi 1 janvier : Music by Mokrani.\nنفسدي 2 جانفيير: إلس."
   },
   "_events/auto/tunis-events/2027-01-02-alianza-live-band.md": {
    "cle": "ba1ab3a0b406",
@@ -199,6 +195,11 @@
    "cle": "4cde3b19c7d6",
    "fr": "Performance en direct de Rana Zarrouk à Jolene. Charge de couverture 40 DT.",
    "ar": "أداء مباشر من قبل رانا زاروك في جولين. غطّي 40 دي تي."
+  },
+  "_events/auto/tunis-events/2027-01-04-social-groove-company.md": {
+   "cle": "6c33cc547ef9",
+   "fr": "Social Groove Company reprend la scène Le Vingt Huit avec Marwen Ouni, Nader Bargui et Ala Bejaoui.",
+   "ar": "Social Groove Company takes over the Le twenty Eight stage with Marwen Ouni, Nader Bargui and Ala Bejaoui."
   }
  }
 }

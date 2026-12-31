@@ -332,16 +332,15 @@
  },
  {
   "semaine": "2026-S53",
-  "date": "2026-12-30",
-  "a_venir": 30,
+  "date": "2026-12-31",
+  "a_venir": 31,
   "sept_jours": 28,
   "sources_actives": 9,
-  "sources_avec_evenements": 4,
+  "sources_avec_evenements": 5,
   "sources_muettes": [
    "ig-eddisco",
    "ig-habibi-downtown",
    "ig-hamdi-ryder",
-   "ig-kadhem",
    "ig-rock-n-rolla"
   ],
   "par_ville": {
@@ -351,16 +350,18 @@
    "sfax": 1
   },
   "par_categorie": {
-   "club": 19,
-   "concert": 8,
-   "karaoke": 1
+   "club": 20,
+   "concert": 7,
+   "festival": 1
   },
   "par_genre": {
-   "agenda": 28
+   "agenda": 27,
+   "collectif": 1
   },
   "par_source": {
-   "tunis-events": 14,
+   "tunis-events": 13,
    "teskerti": 12,
+   "ig-kadhem": 1,
    "recurrentes": 1,
    "resident-advisor": 1
   }
