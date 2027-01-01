@@ -64,16 +64,6 @@
   "fr": "78 couloir Muhamed V, Tunisie",
   "en": "78 Muhamed V corridor, Tunisia"
  },
- "8052 Yasmine Hammamet": {
-  "de": "fr",
-  "ar": "8052 Yasmine Hammamet",
-  "en": "8052 Yasmine Hammamet"
- },
- "8052 Yasmine Hammamet, Tunisie, Hammamet Sud 8052": {
-  "de": "fr",
-  "ar": "8052 Yasmine Hammamet, Tunisia, Hammamet South 8052",
-  "en": "8052 Yasmine Hammamet, Tunisia, Hammamet South 8052"
- },
  "93 شارع محمد الخامس, تونس": {
   "de": "ar",
   "fr": "93, rue Muhammad V, Tunisie",
@@ -84,35 +74,35 @@
   "fr": "98191329 Imam Muslam Al-Sabajaj",
   "en": "98191329 Imam Muslam Al-Sabajaj"
  },
- "AKRAM MAG en concert": {
+ "Acquaviva Gammarth": {
   "de": "fr",
-  "ar": "AKRAM MAG في حفل موسيقي",
-  "en": "AKRAM MAG in concert"
+  "ar": "Acquaviva Gammarth",
+  "en": "Acquaviva Gammarth"
+ },
+ "Acquaviva Gammarth, Gammarth": {
+  "de": "fr",
+  "ar": "Acquaviva Gammarth, Gammarth",
+  "en": "Acquaviva Gammarth, Gammarth"
  },
  "Agendas et billetteries": {
   "de": "fr",
   "ar": "جداول الأعمال والتذاكر",
   "en": "Agendas and ticketing"
  },
- "Aina Gammarth": {
+ "Al Disco Al Arabi VIP": {
   "de": "fr",
-  "ar": "Aina Gammarth",
-  "en": "Aina Gammarth"
+  "ar": "Al Disco Al Arabi VIP",
+  "en": "Al Disco Al Arabi VIP"
+ },
+ "Alf Lila W Lila with Mahdi Baccouch": {
+  "de": "en",
+  "fr": "Alf Lila W Lila avec Mahdi Baccouch",
+  "ar": "ألف ليلا وليلا مع مهدي باكوش"
  },
  "Alianza Live Band": {
   "de": "en",
   "fr": "Groupe Alianza Live",
   "ar": "Alianza Live Band"
- },
- "Ariana": {
-  "de": "fr",
-  "ar": "Ariana",
-  "en": "Ariana"
- },
- "Ask Live Band": {
-  "de": "en",
-  "fr": "Demandez à la bande en direct",
-  "ar": "إسأل فرقة الحياة"
  },
  "Autre soirée": {
   "de": "fr",
@@ -128,6 +118,16 @@
   "de": "fr",
   "ar": "مناطق أخرى",
   "en": "Other regions"
+ },
+ "Avenue 10 Décembre 1948": {
+  "de": "fr",
+  "ar": "10 كانون الأول/ديسمبر 1948",
+  "en": "Avenue 10 December 1948"
+ },
+ "Avenue 10 Décembre 1948, Menzah 4, 1004 Tunis, Tunis": {
+  "de": "fr",
+  "ar": "الجادة 10 كانون الأول/ديسمبر 1948، منزة 4، 1004 تونس، تونس",
+  "en": "Avenue 10 December 1948, Menzah 4, 1004 Tunis, Tunis"
  },
  "Avenue Fattouma Bourguiba": {
   "de": "fr",
@@ -149,30 +149,10 @@
   "ar": "Hedi Nouira Avenue, Ennasr 2",
   "en": "Hedi Nouira Avenue, Ennasr 2"
  },
- "Avenue Mohamed V": {
-  "de": "fr",
-  "ar": "Mohamed V Avenue",
-  "en": "Mohamed V Avenue"
- },
- "Avenue Mohamed V, Place Des Droits De L'Homme, 1001 Tunis": {
-  "de": "fr",
-  "ar": "Avenue Mohamed V, Place Des Droits De L'Homme, 1001 Tunis",
-  "en": "Avenue Mohamed V, Place Des Droits De L'Homme, 1001 Tunis"
- },
  "Avenue Teboulbi": {
   "de": "fr",
   "ar": "Teboulbi Avenue",
   "en": "Teboulbi Avenue"
- },
- "Avenue de la Promenade les côtes de CARTHAGE": {
-  "de": "fr",
-  "ar": "Avenue de la Promenade the coasts of CARTHAGE",
-  "en": "Avenue de la Promenade the coasts of CARTHAGE"
- },
- "Avenue de la Promenade les côtes de CARTHAGE, Marsa 2078": {
-  "de": "fr",
-  "ar": "Avenue de la Promenade the coasts of CARTHAGE, Marsa 2078",
-  "en": "Avenue de la Promenade the coasts of CARTHAGE, Marsa 2078"
  },
  "Avenue du 14 Janvier": {
   "de": "fr",
@@ -183,11 +163,6 @@
   "de": "fr",
   "ar": "(أكسل دي) Bodega",
   "en": "Axel D. Bodega"
- },
- "B.P 705 – 2078 Gammarth, La Marsa": {
-  "de": "fr",
-  "ar": "B.P 705 — 2078 Gammarth, La Marsa",
-  "en": "B.P 705 – 2078 Gammarth, La Marsa"
  },
  "BERMUDA RESTAURANT": {
   "de": "fr",
@@ -259,16 +234,6 @@
   "ar": "حانات الموسيقى، حانات، صقور، أسطح، بعد الألعاب",
   "en": "Music bars, pubs, lounges, rooftops, afterworks"
  },
- "Bd Cheikh Zayed": {
-  "de": "fr",
-  "ar": "Bd Sheikh Zayed",
-  "en": "Bd Sheikh Zayed"
- },
- "Bd Cheikh Zayed, Tunis 1053": {
-  "de": "fr",
-  "ar": "Bd Sheikh Zayed, Tunis 1053",
-  "en": "Bd Sheikh Zayed, Tunis 1053"
- },
  "Beach Bar": {
   "de": "fr",
   "ar": "Beach Bar",
@@ -278,6 +243,11 @@
   "de": "fr",
   "ar": "بيب باهر",
   "en": "Beb Bhar"
+ },
+ "Bee Hive": {
+  "de": "fr",
+  "ar": "Bee Hive",
+  "en": "Bee Hive"
  },
  "Bee Hive Club": {
   "de": "fr",
@@ -454,6 +424,16 @@
   "ar": "Cinemas",
   "en": "Cinemas"
  },
+ "Cité de la Culture": {
+  "de": "fr",
+  "ar": "Cité de la Culture",
+  "en": "Cité de la Culture"
+ },
+ "Cité de la Culture, Tunis": {
+  "de": "fr",
+  "ar": "مدينة الثقافة، تونس",
+  "en": "City of Culture, Tunis"
+ },
  "Club": {
   "de": "fr",
   "ar": "نادي",
@@ -494,15 +474,20 @@
   "ar": "الكوميديا مزدوجة الطلقة",
   "en": "Comedy Double Shot"
  },
- "Complexe sportif Miami": {
+ "Complexe Le Relais": {
   "de": "fr",
-  "ar": "Miami Sports Complex",
-  "en": "Miami Sports Complex"
+  "ar": "Le Relais Complex",
+  "en": "Le Relais Complex"
  },
- "Complexe sportif Miami, Route de Sidi Mansour Km 2, Sfax 3094": {
+ "Complexe Le Relais, La Marsa, La Marsa": {
   "de": "fr",
-  "ar": "Miami Sports Complex, Sidi Mansour Road Km 2, Sfax 3094",
-  "en": "Miami Sports Complex, Sidi Mansour Road Km 2, Sfax 3094"
+  "ar": "Le Relais Complex, La Marsa, La Marsa",
+  "en": "Le Relais Complex, La Marsa, La Marsa"
+ },
+ "Concert du Nouvel An": {
+  "de": "fr",
+  "ar": "حفل العام الجديد",
+  "en": "New Year's Concert"
  },
  "Concert live": {
   "de": "en",
@@ -584,20 +569,10 @@
   "ar": "الرمز",
   "en": "Discotheque"
  },
- "DÎNER GALA – RÉVEILLON 2027 à Sfax": {
-  "de": "fr",
-  "ar": "DINER GALA - REVEILLON 2027 in Sfax",
-  "en": "DINER GALA – REVEILLON 2027 in Sfax"
- },
  "Délégations régionales de la culture": {
   "de": "fr",
   "ar": "الوفود الإقليمية للثقافة",
   "en": "Regional delegations of culture"
- },
- "Dîner Gala 2027 | familiale et sans alcool": {
-  "de": "fr",
-  "ar": "Gala 2027-Family Alcohol-Free Dinner",
-  "en": "Gala 2027-Family Alcohol-Free Dinner"
  },
  "Eddisco Records (Instagram)": {
   "de": "fr",
@@ -619,6 +594,11 @@
   "ar": "El Capo Pizza",
   "en": "El Capo Pizza"
  },
+ "El Carnaval": {
+  "de": "fr",
+  "ar": "El Carnival",
+  "en": "El Carnival"
+ },
  "El Catador Tapis Bar": {
   "de": "fr",
   "ar": "El Catador Carpet Bar",
@@ -628,11 +608,6 @@
   "de": "fr",
   "ar": "El Guitoune",
   "en": "El Guitoune"
- },
- "El Mouradi Hammamet": {
-  "de": "fr",
-  "ar": "El Mouradi Hammamet",
-  "en": "El Mouradi Hammamet"
  },
  "El Pacha Club": {
   "de": "fr",
@@ -729,11 +704,6 @@
   "ar": "Frida Bar",
   "en": "Frida Bar"
  },
- "GOLDEN CARTHAGE TUNIS": {
-  "de": "fr",
-  "ar": "غنّت (توني)",
-  "en": "GOLDEN TUNIS CARTHAGE"
- },
  "Galerie": {
   "de": "fr",
   "ar": "معرض",
@@ -784,6 +754,16 @@
   "ar": "تونس الكبرى (باردو، الوردية، العمران، الموروج)",
   "en": "Greater Tunis (Bardo, El Ouardia, El Omrane, El Mourouj...)"
  },
+ "Grande salle de l'Opéra": {
+  "de": "fr",
+  "ar": "قاعة الأوبرا الكبيرة",
+  "en": "Large Opera Hall"
+ },
+ "Grande salle de l'Opéra, Théâtre de l'Opéra de Tunis": {
+  "de": "fr",
+  "ar": "قاعة أوبرا كبيرة، مسرح أوبرا تونس",
+  "en": "Large Opera Hall, Tunis Opera Theatre"
+ },
  "HOPE Festival returns on 28 November 2026 at Carthage Thalasso, Gammarth, for a new edition.\nAlongside the live music, guests can explore a photography exhibition showcasing selected tunisian photographers’ perspectives, as well as an exhibition space featuring independent brands.": {
   "de": "en",
   "fr": "HOPE Festival revient le 28 novembre 2026 à Carthage Thalasso, Gammarth, pour une nouvelle édition.\nEn plus de la musique live, vous pourrez découvrir une exposition de photographie présentant des perspectives tunisiennes sélectionnées, ainsi qu'un espace d'exposition avec des marques indépendantes.",
@@ -804,50 +784,20 @@
   "ar": "حمدي ريدير (Instagram)",
   "en": "Hamdi RydEr (Instagram)"
  },
- "Hammamet Sud 8052": {
+ "Happy Vibes": {
   "de": "fr",
-  "ar": "Hammamet South 8052",
-  "en": "Hammamet South 8052"
- },
- "Hammamet sud": {
-  "de": "fr",
-  "ar": "South Hammamet",
-  "en": "South Hammamet"
- },
- "Happy New Year 2027 with CHIVU": {
-  "de": "en",
-  "fr": "Bonne année 2027 avec le CHIVU",
-  "ar": "السنة الجديدة السعيدة 2027 مع الشعب الصيني"
+  "ar": "(فيبي) السعيدة",
+  "en": "Happy Vibes"
  },
  "Havana Club": {
   "de": "fr",
   "ar": "نادي هافانا",
   "en": "Havana Club"
  },
- "Hotel Regency Hammamet": {
-  "de": "fr",
-  "ar": "Hotel Regency Hammamet",
-  "en": "Hotel Regency Hammamet"
- },
  "Hugo Rafael Martínez Poveda, né en 1941 à Moniquirá et mort le 22 mars 2020 à Bogota, est un policier colombien, directeur de l’unité spéciale Bloc de recherche, créée à la fin des années 80 pour abattre le narcotrafiquant colombien Pablo Escobar.": {
   "de": "fr",
   "ar": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar.",
   "en": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar."
- },
- "Hôtel Acqua Viva": {
-  "de": "fr",
-  "ar": "Hotel Acqua Viva",
-  "en": "Hotel Acqua Viva"
- },
- "Hôtel Acqua Viva, Gammarth, Gammarth": {
-  "de": "fr",
-  "ar": "Acqua Viva Hotel, Gammarth, Gammarth",
-  "en": "Acqua Viva Hotel, Gammarth, Gammarth"
- },
- "Hôtel Toskana World - TANFOUS": {
-  "de": "fr",
-  "ar": "Toskana World Hotel - TANFOUS",
-  "en": "Toskana World Hotel - TANFOUS"
  },
  "IT'S FRIDAY THE 13TH IDO 7AGUI KROLIK ORLOK SHAKIRA YASMIN SUN NOV 13 10PM - 4AM STEPS SOUSSE TICKETS LINK IN BIO ARTWORK NXOITXA": {
   "de": "en",
@@ -858,6 +808,11 @@
   "de": "fr",
   "ar": "هو (فورنو)",
   "en": "He Forno"
+ },
+ "Imed Aziz & Heshk Beshk – The Show": {
+  "de": "en",
+  "fr": "Imed Aziz & Heshk Beshk – Le spectacle",
+  "ar": "Imed Aziz &quot; Heshk Beshk - The Show"
  },
  "Instituts et centres culturels": {
   "de": "fr",
@@ -884,15 +839,30 @@
   "ar": "جولين",
   "en": "Jolene"
  },
+ "Jolene Idol Karaoke": {
+  "de": "fr",
+  "ar": "Jolene Idol Karaoke",
+  "en": "Jolene Idol Karaoke"
+ },
  "Journaux": {
   "de": "fr",
   "ar": "الصحف",
   "en": "Newspapers"
  },
+ "Joïa": {
+  "de": "fr",
+  "ar": "Joia",
+  "en": "Joia"
+ },
  "Jus de fruits frais Nabeul": {
   "de": "fr",
   "ar": "عصير الفواكه الطازجة",
   "en": "Fresh fruit juices Nabeul"
+ },
+ "KASO Showcase": {
+  "de": "fr",
+  "ar": "KASO Showcase",
+  "en": "KASO Showcase"
  },
  "Kadhem (Instagram)": {
   "de": "fr",
@@ -949,11 +919,6 @@
   "ar": "La Marsa",
   "en": "La Marsa"
  },
- "La Marsa 2070": {
-  "de": "fr",
-  "ar": "La Marsa 2070",
-  "en": "La Marsa 2070"
- },
  "La Marsa, Tunis, La Marsa": {
   "de": "fr",
   "ar": "La Marsa, Tunis, La Marsa",
@@ -963,11 +928,6 @@
   "de": "fr",
   "ar": "\"بيولا بيتش\"",
   "en": "The Perla Beach"
- },
- "La Perle du Lac": {
-  "de": "fr",
-  "ar": "لؤلؤة البحيرة",
-  "en": "The Pearl of the Lake"
  },
  "La Piazza": {
   "de": "fr",
@@ -994,20 +954,10 @@
   "ar": "\"السوفا\"",
   "en": "The Sofra"
  },
- "La Soukra": {
-  "de": "fr",
-  "ar": "Sourka",
-  "en": "Sourka"
- },
  "La Suite du Farfalle": {
   "de": "fr",
   "ar": "The Farfalle Suite",
   "en": "The Farfalle Suite"
- },
- "La Verrière (Le sous-sol)- Café Resto": {
-  "de": "fr",
-  "ar": "La Verrière (The basement) - Café Resto",
-  "en": "La Verrière (The basement) - Café Resto"
  },
  "La Villa Beach": {
   "de": "fr",
@@ -1058,11 +1008,6 @@
   "de": "fr",
   "ar": "لحم البقر على السطح",
   "en": "The Beef on the Roof"
- },
- "Le Boeuf sur le Toit, La Soukra, La Soukra": {
-  "de": "fr",
-  "ar": "لحم البقر على السطح، الـ(سوكرا)، الـ(سكرا)",
-  "en": "The Beef on the Roof, The Sokra, The Sokra"
  },
  "Le Bristol": {
   "de": "fr",
@@ -1134,11 +1079,6 @@
   "ar": "البحر الأبيض المتوسط",
   "en": "The Mediterranean"
  },
- "Le PALACE – Complexe Miami": {
-  "de": "fr",
-  "ar": "PLACE - Miami Complex",
-  "en": "The PALACE – Miami Complex"
- },
  "Le Pub Gentleman": {
   "de": "fr",
   "ar": "\"الرجل النبيل\"",
@@ -1194,11 +1134,6 @@
   "ar": "The Berges du Lac 2",
   "en": "The Berges du Lac 2"
  },
- "Les Cotes De Carthage": {
-  "de": "fr",
-  "ar": "Carthage Cotes",
-  "en": "Carthage Cotes"
- },
  "Lieu": {
   "de": "fr",
   "ar": "الموقع",
@@ -1219,25 +1154,15 @@
   "ar": "MOLO",
   "en": "MOLO"
  },
- "Mahdia": {
+ "Mahdi Baccouch": {
   "de": "fr",
-  "ar": "Mahdia",
-  "en": "Mahdia"
+  "ar": "Mahdi Baccouch",
+  "en": "Mahdi Baccouch"
  },
  "Maison Bleue": {
   "de": "fr",
   "ar": "البيت الأزرق",
   "en": "Blue House"
- },
- "Malibu café restaurant": {
-  "de": "fr",
-  "ar": "مطعم قهوة ماليبو",
-  "en": "Malibu coffee restaurant"
- },
- "Manzo": {
-  "de": "fr",
-  "ar": "Manzo",
-  "en": "Manzo"
  },
  "Maya Club": {
   "de": "fr",
@@ -1258,11 +1183,6 @@
   "de": "fr",
   "ar": "الدير",
   "en": "Monastir"
- },
- "Moods Club": {
-  "de": "fr",
-  "ar": "نادي المواد الغذائية",
-  "en": "Moods Club"
  },
  "Musée": {
   "de": "fr",
@@ -1304,11 +1224,6 @@
   "ar": "نابول وحمممت",
   "en": "Nabeul and Hammamet"
  },
- "New Year's Eve avec Ask Live Band": {
-  "de": "fr",
-  "ar": "عشية السنة الجديدة مع \"إسألي لايف باند\"",
-  "en": "New Year's Eve with Ask Live Band"
- },
  "Next Door": {
   "de": "fr",
   "ar": "الباب القادم",
@@ -1344,25 +1259,20 @@
   "ar": "ليالي في المدينة",
   "en": "Nights in the Medina"
  },
- "ORA Club – Complexe Le Relais": {
-  "de": "fr",
-  "ar": "أورا - نادي لي ريليس",
-  "en": "ORA Club – Le Relais Complex"
- },
- "OUTCST X RAVOLT - NYE": {
-  "de": "fr",
-  "ar": "OUTCST X RAVOLT - NYE",
-  "en": "OUTCST X RAVOLT - NYE"
- },
- "OUTCST x RAVOLT - NYC Secret location": {
-  "de": "fr",
-  "ar": "OUTCST x RAVOLT - NYC Secret Rental",
-  "en": "OUTCST x RAVOLT - NYC Secret Rental"
- },
  "Oiseau Bleu": {
   "de": "fr",
   "ar": "الطائر الأزرق",
   "en": "Blue bird"
+ },
+ "Ora Club": {
+  "de": "fr",
+  "ar": "نادي أورا",
+  "en": "Ora Club"
+ },
+ "Ora Club - Complexe Le Relais": {
+  "de": "fr",
+  "ar": "Ora Club - Le Relais Complex",
+  "en": "Ora Club - Le Relais Complex"
  },
  "Osiris Club Djerba": {
   "de": "fr",
@@ -1384,11 +1294,6 @@
   "ar": "Pasta Cosi",
   "en": "Pasta Cosi"
  },
- "Phebus Gammarth Resort and Spa": {
-  "de": "en",
-  "fr": "Phebus Gammarth Resort et Spa",
-  "ar": "Phebus Gammarth Resort and Spa"
- },
  "Pinky Bistro": {
   "de": "fr",
   "ar": "Pinky Bistro",
@@ -1398,11 +1303,6 @@
   "de": "fr",
   "ar": "Pizza Hot Sousse",
   "en": "Pizza Hot Sousse"
- },
- "Place Des Droits De L'Homme": {
-  "de": "fr",
-  "ar": "ميدان حقوق الإنسان",
-  "en": "Human Rights Square"
  },
  "Plancha Avenue": {
   "de": "fr",
@@ -1449,30 +1349,15 @@
   "ar": "قناديل رمضان",
   "en": "Qanadil Ramadan"
  },
- "Radisson Blu Tunis": {
-  "de": "fr",
-  "ar": "Radisson Blu Tunis",
-  "en": "Radisson Blu Tunis"
- },
  "Ramadan du Beït ech-chaâr": {
   "de": "fr",
   "ar": "Ramadan of the Beitech-chaar",
   "en": "Ramadan of the Beitech-chaar"
  },
- "Ramy Ayach": {
-  "de": "fr",
-  "ar": "Ramy Ayach",
-  "en": "Ramy Ayach"
- },
  "Rana Zarrouk at Jolene": {
   "de": "en",
   "fr": "Rana Zarrouk à Jolene",
   "ar": "رانا زروق في جولين"
- },
- "Regency Tunis Hôtel": {
-  "de": "fr",
-  "ar": "Regency Tunis Hotel",
-  "en": "Regency Tunis Hotel"
  },
  "Resident Advisor (Tunisie)": {
   "de": "fr",
@@ -1559,21 +1444,6 @@
   "ar": "Route de Gabes",
   "en": "Route de Gabes"
  },
- "Route de Gammarth": {
-  "de": "fr",
-  "ar": "Gammarth Road",
-  "en": "Gammarth Road"
- },
- "Route de Gammarth, La Marsa 2070": {
-  "de": "fr",
-  "ar": "Gammarth Road, La Marsa 2070",
-  "en": "Gammarth Road, La Marsa 2070"
- },
- "Route de Sidi Mansour Km 2": {
-  "de": "fr",
-  "ar": "Sidi Mansour Road Km 2",
-  "en": "Sidi Mansour Road Km 2"
- },
  "Route de Tunis": {
   "de": "fr",
   "ar": "طريق تونس",
@@ -1598,41 +1468,6 @@
   "de": "en",
   "fr": "Rywa Bande en direct",
   "ar": "Rywa Live Band"
- },
- "Réveillon 2027 au Moods": {
-  "de": "fr",
-  "ar": "عشية السنة الجديدة 2027 في المودز",
-  "en": "New Year's Eve 2027 at the Moods"
- },
- "Réveillon 2027 au Sous-Sol": {
-  "de": "fr",
-  "ar": "عشية السنة الجديدة 2027 في سوس - سول",
-  "en": "New Year's Eve 2027 at the Sous-Sol"
- },
- "Réveillon 2027 | el mouradi hammamet": {
-  "de": "fr",
-  "ar": "ليلة رأس السنة 2027",
-  "en": "New Year's Eve 2027"
- },
- "Réveillon 2027 à l'Hôtel Regency Hammamet": {
-  "de": "fr",
-  "ar": "Revelion 2027 at the Hotel Regency Hammamet",
-  "en": "Revelion 2027 at the Hotel Regency Hammamet"
- },
- "Réveillon 2027 à l'Hôtel Toskana World": {
-  "de": "fr",
-  "ar": "ليلة رأس السنة 2027 في فندق (توسكانا) العالمي",
-  "en": "New Year's Eve 2027 at the Toskana World Hotel"
- },
- "Réveillon 2027 – Dîner Gala": {
-  "de": "fr",
-  "ar": "عشية السنة الجديدة 2027 - عشاء غالا",
-  "en": "New Year's Eve 2027 – Gala Dinner"
- },
- "Réveillon chic - Golden Carthage": {
-  "de": "fr",
-  "ar": "\"عشية السنة الجديدة\"",
-  "en": "Chic New Year's Eve - Golden Carthage"
  },
  "Salsa Disco Djerba": {
   "de": "fr",
@@ -1698,26 +1533,6 @@
   "de": "fr",
   "ar": "Social Groove Company",
   "en": "Social Groove Company"
- },
- "Soirée Réveillon - Regency tunis": {
-  "de": "fr",
-  "ar": "السنة الجديدة - التون الاحتياط",
-  "en": "Evening New Year - Regency tunis"
- },
- "Soirée Réveillon 2027 Saphir Palace": {
-  "de": "fr",
-  "ar": "عشية السنة الجديدة 2027 قصر سابهير",
-  "en": "New Year's Eve 2027 Sapphire Palace"
- },
- "Soirée reveillon 2027 | ora club": {
-  "de": "fr",
-  "ar": "Evening reveillon 2027",
-  "en": "Evening reveillon 2027"
- },
- "Soirée reveillon | Hotel Phébus gammarth": {
-  "de": "fr",
-  "ar": "المساء إعادة التصفير",
-  "en": "Evening reveillon"
  },
  "Soirées DJ : électro, house, techno, afro, hip-hop…": {
   "de": "fr",
@@ -1789,11 +1604,6 @@
   "ar": "Sunset Beach Bar Djerba",
   "en": "Sunset Beach Bar Djerba"
  },
- "TBA - Secret Location": {
-  "de": "fr",
-  "ar": "TBA - Secret Rental",
-  "en": "TBA - Secret Rental"
- },
  "THE ROOF Gammarth": {
   "de": "en",
   "fr": "LE ROI Gammarth",
@@ -1844,6 +1654,11 @@
   "fr": "Le bar du jardin des palmiers",
   "ar": "حانة \"بالم غاردين\""
  },
+ "The Roof": {
+  "de": "en",
+  "fr": "Le toit",
+  "ar": "(رووف)"
+ },
  "The Secret Garden": {
   "de": "en",
   "fr": "Le jardin secret",
@@ -1863,6 +1678,11 @@
   "de": "fr",
   "ar": "المسرح",
   "en": "Theatre"
+ },
+ "Théâtre de l'Opéra de Tunis": {
+  "de": "fr",
+  "ar": "مسرح أوبرا تونس",
+  "en": "Tunis Opera Theatre"
  },
  "Théâtres et opéra": {
   "de": "fr",
@@ -1894,20 +1714,10 @@
   "ar": "تونس",
   "en": "Tunis"
  },
- "Tunis, Tunis": {
-  "de": "fr",
-  "ar": "تونس، تونس",
-  "en": "Tunis, Tunis"
- },
  "Tunisian, seafood, pasta, fish, noodles, octopus": {
   "de": "fr",
   "ar": "تونسي، المأكولات البحرية، المعكرونة، الأسماك، النبلاء، الأخطبوط",
   "en": "Tunisian, seafood, pasta, fish, nobles, octopus"
- },
- "Tunisie": {
-  "de": "fr",
-  "ar": "تونس",
-  "en": "Tunisia"
  },
  "Twist Tunisia": {
   "de": "fr",
@@ -1929,11 +1739,6 @@
   "fr": "Unidos Club par El Pacha",
   "ar": "نادي (إل باشا)"
  },
- "V532+42X, Ariana, Ariana": {
-  "de": "fr",
-  "ar": "V532+42X, Ariana, Ariana",
-  "en": "V532+42X, Ariana, Ariana"
- },
  "Vape - Store": {
   "de": "fr",
   "ar": "Vape - Store",
@@ -1954,21 +1759,6 @@
   "ar": "Via Mercato",
   "en": "Via Mercato"
  },
- "Vincci Saphir Palace & Spa": {
-  "de": "fr",
-  "ar": "Vincci Sapphire Palace Spa",
-  "en": "Vincci Sapphire Palace & Spa"
- },
- "W7R2+5GW, Les Cotes De Carthage, Tunis, 2070, Gammarth 2070": {
-  "de": "fr",
-  "ar": "W7R2+5GW, Les Cotes De Carthage, Tunis, 2070, Gammarth 2070",
-  "en": "W7R2+5GW, Les Cotes De Carthage, Tunis, 2070, Gammarth 2070"
- },
- "Yasmine Hammamet 8050": {
-  "de": "fr",
-  "ar": "Yasmine Hammamet 8050",
-  "en": "Yasmine Hammamet 8050"
- },
  "Yasmine Hammamet Bar": {
   "de": "fr",
   "ar": "Yasmine Hammamet Bar",
@@ -1983,11 +1773,6 @@
   "de": "fr",
   "ar": "يوكا تونس",
   "en": "Yüka Tunis"
- },
- "Zone touristique Hammamet sud": {
-  "de": "fr",
-  "ar": "منطقة السياحة حمممت جنوبا",
-  "en": "Tourist area Hammamet South"
  },
  "burgers, chicken, fish, Italian, italian pizza, kebab, Mediterranean": {
   "de": "fr",
@@ -2018,11 +1803,6 @@
   "de": "fr",
   "ar": "شطائر، شطائر",
   "en": "burgers, sandwiches"
- },
- "complexe le relais": {
-  "de": "fr",
-  "ar": "عمليات النقل المعقدة",
-  "en": "complex relay"
  },
  "crêpes, breakfast, French": {
   "de": "fr",

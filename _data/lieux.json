@@ -1,31 +1,18 @@
 {
  "index": {
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
-  "TBA - Secret Location": "tba-secret-location",
-  "Malibu café restaurant": "malibu-cafe-restaurant",
-  "La Perle du Lac": "la-perle-du-lac",
-  "Le PALACE – Complexe Miami": "le-palace-complexe-miami",
-  "Radisson Blu Tunis": "radisson-blu-tunis",
-  "Hotel Regency Hammamet": "hotel-regency-hammamet",
-  "Hôtel Toskana World - TANFOUS": "hotel-toskana-world-tanfous",
-  "El Mouradi Hammamet": "el-mouradi-hammamet",
-  "GOLDEN CARTHAGE TUNIS": "golden-carthage-tunis",
-  "complexe le relais": "complexe-le-relais",
-  "Vincci Saphir Palace & Spa": "vincci-saphir-palace-spa",
-  "Phebus Gammarth Resort and Spa": "phebus-gammarth-resort-and-spa",
-  "Regency Tunis Hôtel": "regency-tunis-hotel",
   "Centre Culturel Menzah 6": "centre-culturel-menzah-6",
-  "Le Twenty Eight Lafayette": "le-twenty-eight-lafayette",
-  "Ô Pub": "o-pub",
-  "Aina Gammarth": "aina-gammarth",
-  "Manzo": "manzo",
-  "Moods Club": "moods-club",
-  "La Verrière (Le sous-sol)- Café Resto": "la-verriere-le-sous-sol-cafe-resto",
-  "ORA Club – Complexe Le Relais": "ora-club-complexe-le-relais",
-  "Bee Hive Club": "bee-hive-club",
+  "Ora Club": "ora-club",
+  "The Roof": "the-roof",
+  "Grande salle de l'Opéra, Théâtre de l'Opéra de Tunis": "grande-salle-de-l-opera-theatre-de-l-opera-de-tunis",
+  "Bee Hive": "bee-hive",
+  "Jolene": "jolene",
   "MOLO": "molo",
   "THE ROOF Gammarth": "the-roof-gammarth",
-  "Jolene": "jolene"
+  "Ora Club - Complexe Le Relais": "ora-club-complexe-le-relais",
+  "Joïa": "joia",
+  "Bee Hive Club": "bee-hive-club",
+  "Le Twenty Eight Lafayette": "le-twenty-eight-lafayette"
  },
  "carte": [
   {
@@ -36,60 +23,6 @@
    "lat": 36.81597,
    "lon": 10.30597,
    "n": 2
-  },
-  {
-   "slug": "la-perle-du-lac",
-   "nom": "La Perle du Lac",
-   "type": "autre",
-   "ville": "tunis",
-   "lat": 36.84707,
-   "lon": 10.27254,
-   "n": 1
-  },
-  {
-   "slug": "radisson-blu-tunis",
-   "nom": "Radisson Blu Tunis",
-   "type": "autre",
-   "ville": "tunis",
-   "lat": 36.40266,
-   "lon": 10.63912,
-   "n": 1
-  },
-  {
-   "slug": "hotel-regency-hammamet",
-   "nom": "Hotel Regency Hammamet",
-   "type": "autre",
-   "ville": "nabeul",
-   "lat": 36.39916,
-   "lon": 10.57302,
-   "n": 1
-  },
-  {
-   "slug": "el-mouradi-hammamet",
-   "nom": "El Mouradi Hammamet",
-   "type": "autre",
-   "ville": "nabeul",
-   "lat": 36.36779,
-   "lon": 10.53735,
-   "n": 1
-  },
-  {
-   "slug": "golden-carthage-tunis",
-   "nom": "GOLDEN CARTHAGE TUNIS",
-   "type": "autre",
-   "ville": "tunis",
-   "lat": 36.9057,
-   "lon": 10.3116,
-   "n": 1
-  },
-  {
-   "slug": "o-pub",
-   "nom": "Ô Pub",
-   "type": "club",
-   "ville": "tunis",
-   "lat": 36.40581,
-   "lon": 10.60382,
-   "n": 1
   },
   {
    "slug": "molo",
