@@ -332,36 +332,36 @@
  },
  {
   "semaine": "2026-S53",
-  "date": "2027-01-01",
-  "a_venir": 17,
-  "sept_jours": 14,
+  "date": "2027-01-02",
+  "a_venir": 19,
+  "sept_jours": 16,
   "sources_actives": 9,
-  "sources_avec_evenements": 3,
+  "sources_avec_evenements": 4,
   "sources_muettes": [
    "ig-eddisco",
    "ig-habibi-downtown",
    "ig-hamdi-ryder",
    "ig-rock-n-rolla",
-   "resident-advisor",
-   "teskerti"
+   "resident-advisor"
   ],
   "par_ville": {
-   "tunis": 14
+   "tunis": 16
   },
   "par_categorie": {
-   "concert": 6,
+   "concert": 7,
    "club": 6,
-   "festival": 1,
-   "karaoke": 1
+   "humour": 2,
+   "festival": 1
   },
   "par_genre": {
-   "agenda": 13,
+   "agenda": 15,
    "collectif": 1
   },
   "par_source": {
-   "tunis-events": 12,
+   "tunis-events": 13,
    "ig-kadhem": 1,
-   "recurrentes": 1
+   "recurrentes": 1,
+   "teskerti": 1
   }
  }
 ]

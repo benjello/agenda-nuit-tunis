@@ -65,7 +65,7 @@
   "https://teskerti.tn/evenement/comedy-double-shot": {
    "texte": "Prêt(e) à passer du rire jaune au fou rire ? Rendez-vous le samedi 9 janvier 2027 au Centre Culturel et Sportif de la Jeunesse d’El Menzah 6 pour découvrir deux créations signées Mohamed Ali Damak.\nDans un instant d’absurde, les maisons sombrent dans le silence et le cadenas de fer devient la nouvelle loi.",
    "verifie": "2026-12-31",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "https://teskerti.tn/evenement/dhamoiz-2512-10h30-12h30": {
    "texte": "",
@@ -579,7 +579,7 @@
   },
   "collectifs:eddisco-records": {
    "verifie": "2026-12-09",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "collectifs:evenements-facebook": {
    "verifie": "2026-12-09",
@@ -591,11 +591,11 @@
   },
   "collectifs:habibi-downtown": {
    "verifie": "2026-12-09",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "collectifs:hamdi-ryder": {
    "verifie": "2026-12-09",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "collectifs:jaou-tunis": {
    "verifie": "2026-12-09",
@@ -603,7 +603,7 @@
   },
   "collectifs:kadhem": {
    "verifie": "2026-12-09",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "collectifs:nf-event": {
    "verifie": "2026-12-10",
@@ -615,14 +615,14 @@
   },
   "collectifs:rock-n-rolla-la-goulette": {
    "verifie": "2026-12-09",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "collectifs:soirees-de-chaque-semaine": {
    "source": "site officiel",
    "texte": "ToNight Tunis : l'agenda de la nuit. Contribute to benjello/agenda-nuit-tunis development by creating an account on GitHub.",
    "url": "https://github.com/benjello/agenda-nuit-tunis/blob/main/_data/recurrentes.yml",
    "verifie": "2026-11-18",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "collectifs:steppers-sound-system": {
    "verifie": "2026-12-09",
@@ -637,14 +637,14 @@
    "texte": "Concerts, Festivals, Expositions, Sport ▻ Réservez vos places sur Teskerti ! Le n°1 du E-ticket en Tunisie - Paiement 100% sécurisé.",
    "url": "https://teskerti.tn/",
    "verifie": "2026-11-08",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "collectifs:tunis-events": {
    "source": "site officiel",
    "texte": "IT'S FRIDAY THE 13TH IDO 7AGUI KROLIK ORLOK SHAKIRA YASMIN SUN NOV 13 10PM - 4AM STEPS SOUSSE TICKETS LINK IN BIO ARTWORK NXOITXA",
    "url": "https://tunis.events/nightlife",
    "verifie": "2026-11-08",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "collectifs:tunisia-comedy-festival": {
    "verifie": "2026-12-09",
@@ -663,7 +663,7 @@
   },
   "lieux:aina": {
    "verifie": "2026-12-18",
-   "vu": "2026-12-27"
+   "vu": "2027-01-02"
   },
   "lieux:aina-gammarth": {
    "verifie": "2026-12-27",
@@ -695,7 +695,7 @@
   },
   "lieux:bee-hive-club": {
    "verifie": "2026-12-24",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "lieux:brasserie-cycliste": {
    "verifie": "2026-12-21",
@@ -707,7 +707,7 @@
   },
   "lieux:centre-culturel-menzah-6": {
    "verifie": "2026-12-31",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "lieux:cite-de-la-culture": {
    "langue": "fr",
@@ -739,7 +739,7 @@
   },
   "lieux:el-firma": {
    "verifie": "2026-12-23",
-   "vu": "2026-12-26"
+   "vu": "2027-01-02"
   },
   "lieux:el-fuego": {
    "verifie": "2026-12-21",
@@ -752,6 +752,10 @@
   "lieux:espace-artea": {
    "verifie": "2026-12-25",
    "vu": "2026-12-26"
+  },
+  "lieux:espace-gamra": {
+   "verifie": "2027-01-02",
+   "vu": "2027-01-02"
   },
   "lieux:foll-amour": {
    "verifie": "2026-12-23",
@@ -793,6 +797,10 @@
    "verifie": "2026-11-22",
    "vu": "2026-11-27"
   },
+  "lieux:hotel-golden-carthage": {
+   "verifie": "2027-01-02",
+   "vu": "2027-01-02"
+  },
   "lieux:hotel-regency-hammamet": {
    "verifie": "2026-12-10",
    "vu": "2026-12-31"
@@ -811,7 +819,7 @@
   },
   "lieux:joia": {
    "verifie": "2027-01-01",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "lieux:joia-indoor": {
    "verifie": "2026-12-22",
@@ -819,7 +827,7 @@
   },
   "lieux:jolene": {
    "verifie": "2026-12-23",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "lieux:kaffa-space": {
    "verifie": "2026-12-24",
@@ -855,7 +863,7 @@
   },
   "lieux:le-twenty-eight-lafayette": {
    "verifie": "2026-12-21",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "lieux:les-dunes": {
    "verifie": "2026-12-27",
@@ -875,7 +883,7 @@
   },
   "lieux:molo": {
    "verifie": "2026-12-23",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "lieux:montreal": {
    "verifie": "2026-11-08",
@@ -887,7 +895,7 @@
   },
   "lieux:moods-club-gammarth": {
    "verifie": "2026-12-28",
-   "vu": "2026-12-30"
+   "vu": "2027-01-02"
   },
   "lieux:nlp-boost-8-avenue-de-l-universite": {
    "verifie": "2026-11-08",
@@ -915,7 +923,7 @@
   },
   "lieux:ora-club-complexe-le-relais": {
    "verifie": "2026-12-23",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "lieux:ora-club-le-relais": {
    "verifie": "2026-12-25",
@@ -955,11 +963,11 @@
   },
   "lieux:rock-n-rolla": {
    "verifie": "2026-12-20",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "lieux:rock-n-rolla-by-hotel-lido": {
    "verifie": "2026-12-22",
-   "vu": "2026-12-30"
+   "vu": "2027-01-02"
   },
   "lieux:russian-house": {
    "verifie": "2026-11-23",
@@ -999,7 +1007,7 @@
   },
   "lieux:the-roof-gammarth": {
    "verifie": "2026-12-26",
-   "vu": "2027-01-01"
+   "vu": "2027-01-02"
   },
   "lieux:the-view-bistrot-marin": {
    "verifie": "2026-12-21",
@@ -1043,7 +1051,7 @@
   },
   "lieux:zora-lounge": {
    "verifie": "2026-12-22",
-   "vu": "2026-12-22"
+   "vu": "2027-01-02"
   }
  }
 }

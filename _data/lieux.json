@@ -2,17 +2,20 @@
  "index": {
   "Rock'n'Rolla, La Goulette": "rock-n-rolla-la-goulette",
   "Centre Culturel Menzah 6": "centre-culturel-menzah-6",
-  "Ora Club": "ora-club",
-  "The Roof": "the-roof",
-  "Grande salle de l'Opéra, Théâtre de l'Opéra de Tunis": "grande-salle-de-l-opera-theatre-de-l-opera-de-tunis",
-  "Bee Hive": "bee-hive",
-  "Jolene": "jolene",
-  "MOLO": "molo",
+  "Moods Club Gammarth": "moods-club-gammarth",
   "THE ROOF Gammarth": "the-roof-gammarth",
+  "Zora Lounge": "zora-lounge",
   "Ora Club - Complexe Le Relais": "ora-club-complexe-le-relais",
   "Joïa": "joia",
+  "Rock N Rolla by Hotel Lido": "rock-n-rolla-by-hotel-lido",
   "Bee Hive Club": "bee-hive-club",
-  "Le Twenty Eight Lafayette": "le-twenty-eight-lafayette"
+  "Jolene": "jolene",
+  "MOLO": "molo",
+  "El Firma": "el-firma",
+  "Le Twenty Eight Lafayette": "le-twenty-eight-lafayette",
+  "AÏNA": "aina",
+  "Espace \"Gamra\"": "espace-gamra",
+  "Hôtel Golden Carthage": "hotel-golden-carthage"
  },
  "carte": [
   {
@@ -31,6 +34,24 @@
    "ville": "tunis",
    "lat": 36.92041,
    "lon": 10.28933,
+   "n": 1
+  },
+  {
+   "slug": "el-firma",
+   "nom": "El Firma",
+   "type": "autre",
+   "ville": "tunis",
+   "lat": 37.00333,
+   "lon": 9.1001,
+   "n": 1
+  },
+  {
+   "slug": "hotel-golden-carthage",
+   "nom": "Hôtel Golden Carthage",
+   "type": "autre",
+   "ville": "tunis",
+   "lat": 36.9057,
+   "lon": 10.3116,
    "n": 1
   }
  ]

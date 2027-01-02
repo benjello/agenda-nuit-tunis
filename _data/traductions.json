@@ -1,24 +1,24 @@
 {
  "titres": {
-  "Al Disco Al Arabi VIP": {
-   "ar": "Al Disco Al Arabi VIP",
-   "en": "Al Disco Al Arabi VIP"
-  },
-  "Alf Lila W Lila with Mahdi Baccouch": {
-   "fr": "Alf Lila W Lila avec Mahdi Baccouch",
-   "ar": "ألف ليلا وليلا مع مهدي باكوش"
+  "Alf Lila W Lila": {
+   "ar": "ألف ليلا و ليلا",
+   "en": "Alf Lila W Lila"
   },
   "Alianza Live Band": {
    "fr": "Groupe Alianza Live",
    "ar": "Alianza Live Band"
   },
+  "Bassem Zekri Live Show": {
+   "fr": "Bassem Zekri Live Show",
+   "ar": "Bassem Zekri Live Show"
+  },
   "Comedy Double Shot": {
    "ar": "الكوميديا مزدوجة الطلقة",
    "en": "Comedy Double Shot"
   },
-  "Concert du Nouvel An": {
-   "ar": "حفل العام الجديد",
-   "en": "New Year's Concert"
+  "Crème de la Crème — Chapitre II": {
+   "ar": "كرام - الفصل الثاني",
+   "en": "Cream of the Cream — Chapter II"
   },
   "El Carnaval": {
    "ar": "El Carnival",
@@ -28,17 +28,21 @@
    "fr": "Festival en ligne",
    "ar": "خط المهرجان الكامل"
   },
+  "HaHa Comedy": {
+   "ar": "ها ها ها كوميدي",
+   "en": "HaHa Comedy"
+  },
   "Happy Vibes": {
    "ar": "(فيبي) السعيدة",
    "en": "Happy Vibes"
   },
-  "Imed Aziz & Heshk Beshk – The Show": {
-   "fr": "Imed Aziz & Heshk Beshk – Le spectacle",
-   "ar": "Imed Aziz &quot; Heshk Beshk - The Show"
+  "High Gain - Special Metallica": {
+   "ar": "عالية الغاين - خاصة ميتاليكا",
+   "en": "High Gain - Special Metallica"
   },
-  "Jolene Idol Karaoke": {
-   "ar": "Jolene Idol Karaoke",
-   "en": "Jolene Idol Karaoke"
+  "Jazz & Chess": {
+   "ar": "Jazz &apos; Ches",
+   "en": "Jazz & Chess"
   },
   "KASO Showcase": {
    "ar": "KASO Showcase",
@@ -77,40 +81,20 @@
    "ar": "هل أنت مستعد للذهاب من الصفراء إلى الضحك المجنون؟\nيوم السبت، 9 يناير 2027، ستجتمعون في المركز الثقافي والرياضي لـ(الجنزة 6) لاكتشاف مؤسستين موقعتين على (محمد علي داماك).\nوفي لحظة سخيفة، تقع المنازل في صمت، ويصبح القفل الحديدي القانون الجديد.",
    "en": "Ready to go from yellow to crazy laugh?\nOn Saturday, January 9, 2027, you will meet at the Centre Culturel et Sportif de la Jeunesse d'El Menzah 6 to discover two creations signed Mohamed Ali Damak.\nIn an absurd moment, the houses fall into silence and the iron lock becomes the new law."
   },
-  "_events/auto/tunis-events/2027-01-01-al-disco-al-arabi-vip.md": {
-   "cle": "3685053d0b51",
-   "fr": "Al Disco Al Arabi VIP avec l'invité Mortadha Chkioua live et musique de DJ Sam. Ouvert de 19 h à 04 h, heures heureuses jusqu'à 22 h.",
-   "ar": "Al Disco Al Arabi VIP with guest Mortadha Chkioua live and music by DJ Sam. افتحوا الساعة 19: 00 إلى الساعة الرابعة، ساعات سعيدة حتى الساعة 22: 00."
-  },
-  "_events/auto/tunis-events/2027-01-01-alf-lila-w-lila-with-mahdi-baccouch.md": {
-   "cle": "2cb14b67532a",
-   "ar": "Music, dance and festive atmosphere with Mahdi Baccouch and Alf Lila W Lila, hosted by DADIK. ساعة سعيدة حتى الساعة 11 على البيرة والكحول القوي.",
-   "en": "Music, dance and festive atmosphere with Mahdi Baccouch and Alf Lila W Lila, hosted by DADIK. Happy hour until 11:00 on beer and strong alcohol."
-  },
-  "_events/auto/tunis-events/2027-01-01-concert-du-nouvel-an.md": {
-   "cle": "dc40e3038712",
-   "ar": "\"أوركسترا\" التونسية \"سيمفونية\" \"موجهة من \"شادي قارفي\" مع \"باليت إننا بوشناك 85 فنان بين الموسيقيين والراقصين",
-   "en": "Tunisian Symphony Orchestra directed by Shady Garfi, with Ballet Inna Bouchnak, 85 artists between musicians and dancers."
-  },
-  "_events/auto/tunis-events/2027-01-01-imed-aziz-heshk-beshk-the-show.md": {
-   "cle": "aa7c87ec8d50",
-   "fr": "Suite du Nouvel An avec La superstar Imed Aziz et Heshk Beshk – The Show, dans une ambiance orientale chic et festive. 50 % de rabais sur les boissons sélectionnées jusqu'à 21 h 30.",
-   "ar": "استمرار السنة الجديدة مع (لا فارستار) (إيمد آيزيز) و(هيشك بيشك) العرض، في جو جذاب 50% من المشروبات المختاره حتى الـ 21: 30"
-  },
-  "_events/auto/tunis-events/2027-01-01-jolene-idol-karaoke.md": {
-   "cle": "f34b6a9c946f",
-   "fr": "Soirée Karaoke à Jolene, animée par Karim Ghariani, pour commencer la nouvelle année.",
-   "ar": "ليلة الكاريوكي في جولين، تستضيفها كريم غهاري، لبدء السنة الجديدة."
-  },
-  "_events/auto/tunis-events/2027-01-01-this-week-at-molo.md": {
-   "cle": "534958111441",
-   "fr": "mardi 29 décembre : Déjà Vu x Picnic.\nmercredi 30 décembre : Vinyl Only.\njeudi 31 décembre : Nuit Blanche.\nvendredi 1 janvier : Musique de Mokrani.\nsamedi 2 janvier : Else.",
-   "ar": "mardi 29 décembre : Déjà Vu x Picnic.\nmercredi 30 décembre : Vinyl only.\njeudi 31 décembre : Nuit Blanche.\nvendredi 1 janvier : Music by Mokrani.\nنفسدي 2 جانفيير: إلس."
+  "_events/auto/tunis-events/2027-01-02-alf-lila-w-lila.md": {
+   "cle": "344b9a2c3c0b",
+   "fr": "Une soirée inspirée par Mille et une nuits, avec DJ Dawsser. Réservations par téléphone au 98 706 763.",
+   "ar": "ليلة مستوحاة من (ثوساند) وليلة واحدة مع (دي جي داوسر) التحفظات بالهاتف في 763 706 98"
   },
   "_events/auto/tunis-events/2027-01-02-alianza-live-band.md": {
    "cle": "ba1ab3a0b406",
    "fr": "Soirée explosive avec le groupe live Alianza, hébergé par Dadik. Réservations par téléphone.",
    "ar": "ليلة متفجرة مع الفرقة الحية أليسانزا التي يستضيفها داديك الحجز بالهاتف."
+  },
+  "_events/auto/tunis-events/2027-01-02-bassem-zekri-live-show.md": {
+   "cle": "a7d7739d9401",
+   "fr": "Spectacle en direct avec Bassem Zekri au Zora Lounge le samedi 2 janvier. Heure heureuse de 18h à 21h; le lieu est ouvert de 18h à 2h du matin.",
+   "ar": "عرض حي مع (باسم زيكري) في (زورا لونج) يوم السبت 2 كانون الثاني/يناير ساعة سعيدة من الساعة الثامنة عشرة إلى الساعة الحادية والعشرين؛ والمكان مفتوح من الساعة السادسة مساء إلى الساعة الثانية صباحاً."
   },
   "_events/auto/tunis-events/2027-01-02-el-carnaval.md": {
    "cle": "6121d64d4015",
@@ -122,6 +106,11 @@
    "fr": "Premier semedi de 2027 avec une bonne musique, des sourires et une ambiance de bien-être. Réserves: +216 24 521 000.",
    "ar": "الرئيس (سودي دي 2027) مع الموسيقى الجيدة، الإبتسامات، وجو جيد. التحفظات: +216 24 521 000."
   },
+  "_events/auto/tunis-events/2027-01-02-high-gain-special-metallica.md": {
+   "cle": "3c65d2137e8f",
+   "fr": "High Gain live, une soirée spéciale Metallica, avec des heures de bonheur sur les bières jusqu'à 21h. Réservation fortement recommandée sur 28 306 587.",
+   "ar": "(جاين) عالياً، ليلة خاصة في (ميتاليكا) مع ساعة سعيدة على البيرة حتى الساعة 21 Reservation strongly recommended on 28 306 587."
+  },
   "_events/auto/tunis-events/2027-01-02-kaso-showcase.md": {
    "cle": "e0e77b9ed614",
    "fr": "Présentation en direct de KASO au Bee Hive Club à Gammarth. Les réservations sont faites par le biais du lien dans le poste, ou en appelant l'infoligne 20 910 000.",
@@ -132,10 +121,35 @@
    "fr": "Performance en direct de Rana Zarrouk à Jolene. Charge de couverture 40 DT.",
    "ar": "أداء مباشر من قبل رانا زاروك في جولين. غطّي 40 دي تي."
   },
+  "_events/auto/tunis-events/2027-01-02-this-week-at-molo.md": {
+   "cle": "534958111441",
+   "fr": "mardi 29 décembre : Déjà Vu x Picnic.\nmercredi 30 décembre : Vinyl Only.\njeudi 31 décembre : Nuit Blanche.\nvendredi 1 janvier : Musique de Mokrani.\nsamedi 2 janvier : Else.",
+   "ar": "mardi 29 décembre : Déjà Vu x Picnic.\nmercredi 30 décembre : Vinyl only.\njeudi 31 décembre : Nuit Blanche.\nvendredi 1 janvier : Music by Mokrani.\nنفسدي 2 جانفيير: إلس."
+  },
+  "_events/auto/tunis-events/2027-01-04-jazz-chess.md": {
+   "cle": "a2346da1aa18",
+   "fr": "Soirée jazz et échecs avec Hedi Fahem (guitare), Ahmed Ajabi (saxophone), Wassim Benrhouma (contrebasse) et Mohammed Khachnaoui (batterie). Tous niveaux, strictement +23.",
+   "ar": "ليل الجاز والشطرنج مع هيدي فحم )غيتار(، وأحمد عجابي )ساكسفون(، واسم بنرهوما )بصاخ مزدوج(، ومحمد خشناوي )الدرامات(. جميع المستويات، تماماً +23."
+  },
   "_events/auto/tunis-events/2027-01-04-social-groove-company.md": {
    "cle": "6c33cc547ef9",
    "fr": "Social Groove Company reprend la scène Le Vingt Huit avec Marwen Ouni, Nader Bargui et Ala Bejaoui.",
    "ar": "Social Groove Company takes over the Le twenty Eight stage with Marwen Ouni, Nader Bargui and Ala Bejaoui."
+  },
+  "_events/auto/tunis-events/2027-01-09-connivences-09-01-26.md": {
+   "cle": "017dd0ea808a",
+   "fr": "Ouverture des congrès en 2027 à Tunis.\nUn nouveau chapitre à Aïna, qui rassemble des textures subtiles, des rainures hypnotiques et une connexion pure dancefloor.\nSam. 9 janvier 22:00–04:00 , Aïna Tunis\nLigne (A–Z)\nACHOUR BIBI\nÉMINE\nMELKART\nSOOHIGHL\nRSVP via un lien dans bio.\nConnivences est une série de musique électronique indépendante dédiée à la création d'expériences de dancefloor à proximité et à la mise en valeur d'authentiques sélecteurs locaux et internationaux.\nPour garder l'ambiance intime, la capacité à Aïna Tunis est stri",
+   "ar": "Connivences opens 2027 in Tunis.\nفصل جديد في آينا يجمع بين المنسوجات الخفية، والغطاء المغناطيسي، وربطة الراقص النقية.\nSAT <unk> January 9 <unk> 22:00-04:00 <unk> Aïna Tunis\nرتب )ألف - ز(\nBIBI ACHOUR\nEMINE\nMELKART\nSOOHIGHL\nRSVP عن طريق وصلة في الحيوي.\nإن المواثيق عبارة عن سلسلة موسيقية إلكترونية مستقلة مكرسة لخلق تجارب راقصة قريبة من الركب وتسليط الضوء على المختارين المحليين والدوليين الحقيقيين.\nللحفاظ على اليقظة، القدرة في أينا تونس هي ضربة قوية"
+  },
+  "_events/auto/tunis-events/2027-01-09-haha-comedy.md": {
+   "cle": "fc9664d16268",
+   "ar": "كوميدي ها ها هي عرض مستقيم يجمع بين 4 كوميديين\nمهدي آيد، MC\nSahar Louati, Standupper\nسيف منسار، الناظر\nMehdi Chetila, Standupper\nمن خلال ممرات فردية تتبع في إيقاع ديناميكي، كل فنان يتشارك في كونه، وهزته على المجتمع، وخبراته في الحياة مع هدف مشترك: الضحك في الوقت الذي يخلق فيه قرباً حقيقياً من الجمهور.",
+   "en": "The Haha Comedy is a stand-up show bringing together 4 comedians, line up:\nMehdi Ayed, MC\nSahar Louati, Standupper\nSaif Mansar, Standupper\nMehdi Chetila, Standupper\nThrough individual passages that follow in a dynamic rhythm, each artist shares his universe, his anecdotes, his gaze on society and his experiences of life with a common goal: to make laugh while creating an authentic proximity to the public."
+  },
+  "_events/auto/tunis-events/2027-01-23-creme-de-la-creme-chapitre-ii.md": {
+   "cle": "b7fc123ac715",
+   "ar": "مساء ثان بعد الافتتاح، مع الزايد خالد الأردني، الفرقة الحية في باريس سيليكت، زاهر في الحفلات الموسيقية، بوثايانا نابولي، أكرم سيدكاوي، وديجس عادل جابوني ومهدي ماهراوي، بالإضافة إلى برنامج &quot; عرض بيغست &quot; . Reservation on IJA or 26 91 21 21.",
+   "en": "Second evening after The Opening, with Jordanian singer Zaid Khaled, live band Paris Select, Zaher in concert, Bouthaina Nabouli, Akram Sedkaoui and DJs Adel Jabnouni and Mehdi Maghraoui, plus the show \"The Biggest Show\". Reservation on IJA or 26 91 21 21."
   }
  }
 }

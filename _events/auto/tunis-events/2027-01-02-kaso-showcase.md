@@ -10,8 +10,8 @@ source: "tunis-events"
 source_name: "tunis.events (agenda)"
 image: "assets/images/ec5f0c64703f.jpg"
 ajoute: "2027-01-01"
-reservation: "+216 20 910 000"
 auto: true
+reservation: "+216 20 910 000"
 ---
 
 KASO live showcase at Bee Hive Club in Gammarth. Reservations are made through the link in the post, or by calling the infoline 20 910 000.

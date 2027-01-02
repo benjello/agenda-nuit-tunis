@@ -1,7 +1,7 @@
 {
- "jour": "2027-01-01",
- "depense": 13.8,
+ "jour": "2027-01-02",
+ "depense": 0.05,
  "limite": 19.0,
- "pourcent": 73,
- "fin_cycle": "2027-01-01"
+ "pourcent": 0,
+ "fin_cycle": "2027-02-01"
 }

@@ -54,6 +54,26 @@
   "fr": "49, rue Habib, Burjebah",
   "en": "49 Habib Street, Burjebah"
  },
+ "58 Rue des Fruits - Choutrana III": {
+  "de": "fr",
+  "ar": "58 Rue des Fruits - Choutrana III",
+  "en": "58 Rue des Fruits - Choutrana III"
+ },
+ "58 Rue des Fruits - Choutrana III, La Soukra, La Soukra": {
+  "de": "fr",
+  "ar": "58 Rue des Fruits - Choutrana III, La Soukra, La Soukra",
+  "en": "58 Rue des Fruits - Choutrana III, La Soukra, La Soukra"
+ },
+ "63 bis Rue d'Iran": {
+  "de": "fr",
+  "ar": "63 مكررا شارع إيران",
+  "en": "63 bis Iran Street"
+ },
+ "63 bis Rue d'Iran, Tunis, Tunis": {
+  "de": "fr",
+  "ar": "63 مكررا شارع إيران، تونس، تونس",
+  "en": "63 bis Iran Street, Tunis, Tunis"
+ },
  "75 Av. Hédi Nouira, Ariana": {
   "de": "fr",
   "ar": "75 Av. Hedi Nouira, Ariana",
@@ -89,15 +109,10 @@
   "ar": "جداول الأعمال والتذاكر",
   "en": "Agendas and ticketing"
  },
- "Al Disco Al Arabi VIP": {
+ "Alf Lila W Lila": {
   "de": "fr",
-  "ar": "Al Disco Al Arabi VIP",
-  "en": "Al Disco Al Arabi VIP"
- },
- "Alf Lila W Lila with Mahdi Baccouch": {
-  "de": "en",
-  "fr": "Alf Lila W Lila avec Mahdi Baccouch",
-  "ar": "ألف ليلا وليلا مع مهدي باكوش"
+  "ar": "ألف ليلا و ليلا",
+  "en": "Alf Lila W Lila"
  },
  "Alianza Live Band": {
   "de": "en",
@@ -163,6 +178,11 @@
   "de": "fr",
   "ar": "(أكسل دي) Bodega",
   "en": "Axel D. Bodega"
+ },
+ "AÏNA": {
+  "de": "fr",
+  "ar": "AINA",
+  "en": "AINA"
  },
  "BERMUDA RESTAURANT": {
   "de": "fr",
@@ -234,6 +254,11 @@
   "ar": "حانات الموسيقى، حانات، صقور، أسطح، بعد الألعاب",
   "en": "Music bars, pubs, lounges, rooftops, afterworks"
  },
+ "Bassem Zekri Live Show": {
+  "de": "en",
+  "fr": "Bassem Zekri Live Show",
+  "ar": "Bassem Zekri Live Show"
+ },
  "Beach Bar": {
   "de": "fr",
   "ar": "Beach Bar",
@@ -243,11 +268,6 @@
   "de": "fr",
   "ar": "بيب باهر",
   "en": "Beb Bhar"
- },
- "Bee Hive": {
-  "de": "fr",
-  "ar": "Bee Hive",
-  "en": "Bee Hive"
  },
  "Bee Hive Club": {
   "de": "fr",
@@ -354,6 +374,11 @@
   "ar": "Carpe Diem",
   "en": "Carpe Diem"
  },
+ "Carthage": {
+  "de": "fr",
+  "ar": "Carthage",
+  "en": "Carthage"
+ },
  "Centre Culturel Menzah 6": {
   "de": "fr",
   "ar": "مركز مينزاه الثقافي ٦",
@@ -424,16 +449,6 @@
   "ar": "Cinemas",
   "en": "Cinemas"
  },
- "Cité de la Culture": {
-  "de": "fr",
-  "ar": "Cité de la Culture",
-  "en": "Cité de la Culture"
- },
- "Cité de la Culture, Tunis": {
-  "de": "fr",
-  "ar": "مدينة الثقافة، تونس",
-  "en": "City of Culture, Tunis"
- },
  "Club": {
   "de": "fr",
   "ar": "نادي",
@@ -474,21 +489,6 @@
   "ar": "الكوميديا مزدوجة الطلقة",
   "en": "Comedy Double Shot"
  },
- "Complexe Le Relais": {
-  "de": "fr",
-  "ar": "Le Relais Complex",
-  "en": "Le Relais Complex"
- },
- "Complexe Le Relais, La Marsa, La Marsa": {
-  "de": "fr",
-  "ar": "Le Relais Complex, La Marsa, La Marsa",
-  "en": "Le Relais Complex, La Marsa, La Marsa"
- },
- "Concert du Nouvel An": {
-  "de": "fr",
-  "ar": "حفل العام الجديد",
-  "en": "New Year's Concert"
- },
  "Concert live": {
   "de": "en",
   "fr": "Concert en direct",
@@ -513,6 +513,11 @@
   "de": "fr",
   "ar": "حانة مريحة",
   "en": "Cozy bar"
+ },
+ "Crème de la Crème — Chapitre II": {
+  "de": "fr",
+  "ar": "كرام - الفصل الثاني",
+  "en": "Cream of the Cream — Chapter II"
  },
  "Célébrez le Réveillon 2027 avec SOEURETTE EVENTS ! Une soirée familiale, festive et sans alcool, animée par de grands artistes et de belles surprises.\nSavourez un Dîner Royal signé par notre chef : des entrées gourmandes, deux plats au choix et un délicieux dessert.\nMusique, gastronomie et convivialité pour accueillir la nouvelle année en beauté !": {
   "de": "fr",
@@ -604,6 +609,11 @@
   "ar": "El Catador Carpet Bar",
   "en": "El Catador Carpet Bar"
  },
+ "El Firma": {
+  "de": "fr",
+  "ar": "El Firma",
+  "en": "El Firma"
+ },
  "El Guitoune": {
   "de": "fr",
   "ar": "El Guitoune",
@@ -623,6 +633,11 @@
   "de": "fr",
   "ar": "النحلة",
   "en": "El bey"
+ },
+ "Espace \"Gamra\"": {
+  "de": "fr",
+  "ar": "الفضاء \"غامرا\"",
+  "en": "Space \"Gamra\""
  },
  "Esskifa food": {
   "de": "fr",
@@ -754,20 +769,15 @@
   "ar": "تونس الكبرى (باردو، الوردية، العمران، الموروج)",
   "en": "Greater Tunis (Bardo, El Ouardia, El Omrane, El Mourouj...)"
  },
- "Grande salle de l'Opéra": {
-  "de": "fr",
-  "ar": "قاعة الأوبرا الكبيرة",
-  "en": "Large Opera Hall"
- },
- "Grande salle de l'Opéra, Théâtre de l'Opéra de Tunis": {
-  "de": "fr",
-  "ar": "قاعة أوبرا كبيرة، مسرح أوبرا تونس",
-  "en": "Large Opera Hall, Tunis Opera Theatre"
- },
  "HOPE Festival returns on 28 November 2026 at Carthage Thalasso, Gammarth, for a new edition.\nAlongside the live music, guests can explore a photography exhibition showcasing selected tunisian photographers’ perspectives, as well as an exhibition space featuring independent brands.": {
   "de": "en",
   "fr": "HOPE Festival revient le 28 novembre 2026 à Carthage Thalasso, Gammarth, pour une nouvelle édition.\nEn plus de la musique live, vous pourrez découvrir une exposition de photographie présentant des perspectives tunisiennes sélectionnées, ainsi qu'un espace d'exposition avec des marques indépendantes.",
   "ar": "HOPE Festival returns on 28 November 2026 at Carthage Thalasso, Gammarth, for a new edition.\nوإلى جانب الموسيقى الحية، يمكن للضيوف أن يستكشفوا معرضا للصور الفوتوغرافية يعرض مناظير مصورين تونيزيين مختارة، فضلا عن فضاء للمعارضة يشمل علامات تجارية مستقلة."
+ },
+ "HaHa Comedy": {
+  "de": "fr",
+  "ar": "ها ها ها كوميدي",
+  "en": "HaHa Comedy"
  },
  "Habibi Downtown": {
   "de": "fr",
@@ -794,10 +804,20 @@
   "ar": "نادي هافانا",
   "en": "Havana Club"
  },
+ "High Gain - Special Metallica": {
+  "de": "fr",
+  "ar": "عالية الغاين - خاصة ميتاليكا",
+  "en": "High Gain - Special Metallica"
+ },
  "Hugo Rafael Martínez Poveda, né en 1941 à Moniquirá et mort le 22 mars 2020 à Bogota, est un policier colombien, directeur de l’unité spéciale Bloc de recherche, créée à la fin des années 80 pour abattre le narcotrafiquant colombien Pablo Escobar.": {
   "de": "fr",
   "ar": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar.",
   "en": "Hugo Rafael Martínez Poveda, born in 1941 in Moniqirá and died on 22 March 2020 in Bogota, is a Colombian police officer, director of the special unit Bloc de recherche, created in the late 1980s to shoot down Colombian drug dealer Pablo Escobar."
+ },
+ "Hôtel Golden Carthage": {
+  "de": "fr",
+  "ar": "Golden Carthage Hotel",
+  "en": "Golden Carthage Hotel"
  },
  "IT'S FRIDAY THE 13TH IDO 7AGUI KROLIK ORLOK SHAKIRA YASMIN SUN NOV 13 10PM - 4AM STEPS SOUSSE TICKETS LINK IN BIO ARTWORK NXOITXA": {
   "de": "en",
@@ -808,11 +828,6 @@
   "de": "fr",
   "ar": "هو (فورنو)",
   "en": "He Forno"
- },
- "Imed Aziz & Heshk Beshk – The Show": {
-  "de": "en",
-  "fr": "Imed Aziz & Heshk Beshk – Le spectacle",
-  "ar": "Imed Aziz &quot; Heshk Beshk - The Show"
  },
  "Instituts et centres culturels": {
   "de": "fr",
@@ -829,6 +844,11 @@
   "ar": "ياباني، سوشي",
   "en": "Japanese, sushi"
  },
+ "Jazz & Chess": {
+  "de": "fr",
+  "ar": "Jazz &apos; Ches",
+  "en": "Jazz & Chess"
+ },
  "Jobi Beach Hammamet": {
   "de": "fr",
   "ar": "Jobi Beach Hammamet",
@@ -838,11 +858,6 @@
   "de": "fr",
   "ar": "جولين",
   "en": "Jolene"
- },
- "Jolene Idol Karaoke": {
-  "de": "fr",
-  "ar": "Jolene Idol Karaoke",
-  "en": "Jolene Idol Karaoke"
  },
  "Journaux": {
   "de": "fr",
@@ -953,6 +968,11 @@
   "de": "fr",
   "ar": "\"السوفا\"",
   "en": "The Sofra"
+ },
+ "La Soukra": {
+  "de": "fr",
+  "ar": "Sourka",
+  "en": "Sourka"
  },
  "La Suite du Farfalle": {
   "de": "fr",
@@ -1154,11 +1174,6 @@
   "ar": "MOLO",
   "en": "MOLO"
  },
- "Mahdi Baccouch": {
-  "de": "fr",
-  "ar": "Mahdi Baccouch",
-  "en": "Mahdi Baccouch"
- },
  "Maison Bleue": {
   "de": "fr",
   "ar": "البيت الأزرق",
@@ -1183,6 +1198,11 @@
   "de": "fr",
   "ar": "الدير",
   "en": "Monastir"
+ },
+ "Moods Club Gammarth": {
+  "de": "fr",
+  "ar": "نادي المودز غام مارث",
+  "en": "Moods Club Gammarth"
  },
  "Musée": {
   "de": "fr",
@@ -1263,11 +1283,6 @@
   "de": "fr",
   "ar": "الطائر الأزرق",
   "en": "Blue bird"
- },
- "Ora Club": {
-  "de": "fr",
-  "ar": "نادي أورا",
-  "en": "Ora Club"
  },
  "Ora Club - Complexe Le Relais": {
   "de": "fr",
@@ -1398,6 +1413,11 @@
   "de": "fr",
   "ar": "مطعم تون تون",
   "en": "Ton Ton Restaurant"
+ },
+ "Rock N Rolla by Hotel Lido": {
+  "de": "en",
+  "fr": "Rock N Rolla par Hôtel Lido",
+  "ar": "روك نرولا، فندق ليدو"
  },
  "Rock'n'Rolla": {
   "de": "fr",
@@ -1654,11 +1674,6 @@
   "fr": "Le bar du jardin des palmiers",
   "ar": "حانة \"بالم غاردين\""
  },
- "The Roof": {
-  "de": "en",
-  "fr": "Le toit",
-  "ar": "(رووف)"
- },
  "The Secret Garden": {
   "de": "en",
   "fr": "Le jardin secret",
@@ -1678,11 +1693,6 @@
   "de": "fr",
   "ar": "المسرح",
   "en": "Theatre"
- },
- "Théâtre de l'Opéra de Tunis": {
-  "de": "fr",
-  "ar": "مسرح أوبرا تونس",
-  "en": "Tunis Opera Theatre"
  },
  "Théâtres et opéra": {
   "de": "fr",
@@ -1713,6 +1723,11 @@
   "de": "fr",
   "ar": "تونس",
   "en": "Tunis"
+ },
+ "Tunis, Carthage": {
+  "de": "fr",
+  "ar": "تونس العاصمة",
+  "en": "Tunis, Carthage"
  },
  "Tunisian, seafood, pasta, fish, noodles, octopus": {
   "de": "fr",
@@ -1759,6 +1774,11 @@
   "ar": "Via Mercato",
   "en": "Via Mercato"
  },
+ "W7CQ+4W5, Gammarth, Gammarth": {
+  "de": "fr",
+  "ar": "W7CQ+4W5, Gammarth, Gammarth",
+  "en": "W7CQ+4W5, Gammarth, Gammarth"
+ },
  "Yasmine Hammamet Bar": {
   "de": "fr",
   "ar": "Yasmine Hammamet Bar",
@@ -1773,6 +1793,11 @@
   "de": "fr",
   "ar": "يوكا تونس",
   "en": "Yüka Tunis"
+ },
+ "Zora Lounge": {
+  "de": "fr",
+  "ar": "Zora Lounge",
+  "en": "Zora Lounge"
  },
  "burgers, chicken, fish, Italian, italian pizza, kebab, Mediterranean": {
   "de": "fr",

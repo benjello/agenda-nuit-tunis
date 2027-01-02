@@ -10,8 +10,8 @@ source: "tunis-events"
 source_name: "tunis.events (agenda)"
 image: "assets/images/9c29d14fccec.jpg"
 ajoute: "2027-01-01"
-reservation: "+216 24 521 000"
 auto: true
+reservation: "+216 24 521 000"
 ---
 
 Premier samedi de 2027 with good music, smiles and a feel-good atmosphere. Reservations: +216 24 521 000.

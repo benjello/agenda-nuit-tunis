@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "corriges": 0,
  "a_verifier": [],
  "granularite": {
@@ -59,12 +59,17 @@
       "code": "sans_image",
       "texte": "image",
       "n": 1
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
+      "n": 1
      }
     ]
    },
    "tunis-events": {
-    "n": 12,
-    "precis": 12,
+    "n": 14,
+    "precis": 14,
     "pourcent": 100,
     "defauts": [],
     "manques": []
@@ -117,8 +122,8 @@
     ]
    },
    "tunis_events": {
-    "n": 12,
-    "precis": 12,
+    "n": 14,
+    "precis": 14,
     "pourcent": 100,
     "defauts": [],
     "manques": []
@@ -132,6 +137,11 @@
      {
       "code": "sans_image",
       "texte": "image",
+      "n": 1
+     },
+     {
+      "code": "sans_notice",
+      "texte": "notice",
       "n": 1
      }
     ]
